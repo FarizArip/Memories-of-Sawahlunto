@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5fb4032d43325d44fb1b358c212f384f
+guid: d516ffe4748e4c640b4a54962f27f5ff
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1179045880567253203
-    second: MenuBg_0
+      213: -2420529967764880672
+    second: Ball Mode@2x_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MenuBg_0
+      name: Ball Mode@2x_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 2300
-        height: 1080
+        width: 1700
+        height: 1701
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3d849154bffcc5010800000000000000
-      internalID: 1179045880567253203
+      spriteID: 0e2cf2f91dc886ed0800000000000000
+      internalID: -2420529967764880672
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      MenuBg_0: 1179045880567253203
+      Ball Mode@2x_0: -2420529967764880672
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
