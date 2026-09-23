@@ -30,3 +30,6 @@ MonoBehaviour:
   - dialogueText: NANI?!
     speakerName: Josuke Higashikata
     portrait: {fileID: 430172307595703956, guid: 0b9fc84ccbc593b4f8ae2fc9145be985, type: 3}
+  - dialogueText: 'KILLER QUEEN! '
+    speakerName: Yoshikage Kira
+    portrait: {fileID: 651527962236635275, guid: 5c40db5239d0c6b4caad5641a3f8d090, type: 3}

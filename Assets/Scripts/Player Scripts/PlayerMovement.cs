@@ -12,6 +12,7 @@ public class PlayerMovement : MonoBehaviour
 
     private Vector2 moveInput;
     private bool isGrounded;
+    private bool movementEnabled = true;
 
     private void Awake()
     {
@@ -34,6 +35,12 @@ public class PlayerMovement : MonoBehaviour
     private void Update()
     {
         moveInput = inputActions.Player.Move.ReadValue<Vector2>();
+
+        if (!movementEnabled)
+        {
+            moveInput = Vector2.zero;
+            return;
+        }
     }
 
     private void FixedUpdate()
@@ -42,10 +49,19 @@ public class PlayerMovement : MonoBehaviour
             moveInput.x * moveSpeed,
             rb.linearVelocity.y
         );
+
+        if (!movementEnabled)
+        {
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+            return;
+        }
     }
 
     private void OnJump(InputAction.CallbackContext context)
     {
+        if (!movementEnabled)
+        return;
+        
         if (!isGrounded)
             return;
 
@@ -68,6 +84,21 @@ public class PlayerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             isGrounded = false;
+        }
+    }
+
+    public void SetMovementEnabled(bool enabled)
+    {
+        movementEnabled = enabled;
+
+        if (!enabled)
+        {
+            moveInput = Vector2.zero;
+
+            rb.linearVelocity = new Vector2(
+                0f,
+                rb.linearVelocity.y
+            );
         }
     }
 }

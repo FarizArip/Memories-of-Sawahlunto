@@ -11,6 +11,7 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private Image portraitImage;
     [SerializeField] private TMP_Text nameText;
     [SerializeField] private TMP_Text dialogueText;
+    [SerializeField] private PlayerMovement playerMovement;
 
     private DialogueData currentDialogue;
     private int currentIndex;
@@ -39,6 +40,11 @@ public class DialogueManager : MonoBehaviour
         currentDialogue = dialogueData;
         currentIndex = 0;
         IsDialogueActive = true;
+
+        if (playerMovement != null)
+        {
+            playerMovement.SetMovementEnabled(false);
+        }
 
         dialoguePanel.SetActive(true);
 
@@ -103,6 +109,11 @@ public class DialogueManager : MonoBehaviour
         IsDialogueActive = false;
 
         dialoguePanel.SetActive(false);
+
+        if (playerMovement != null)
+        {
+            playerMovement.SetMovementEnabled(true);
+        }
 
         currentDialogue = null;
         currentIndex = 0;

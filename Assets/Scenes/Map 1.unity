@@ -347,6 +347,7 @@ MonoBehaviour:
   portraitImage: {fileID: 772672228}
   nameText: {fileID: 279211657}
   dialogueText: {fileID: 1841491629}
+  playerMovement: {fileID: 350891990}
 --- !u!4 &112714389
 Transform:
   m_ObjectHideFlags: 0
