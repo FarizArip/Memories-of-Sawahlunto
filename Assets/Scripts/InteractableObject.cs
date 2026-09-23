@@ -1,99 +1,40 @@
 using UnityEngine;
-using TMPro;
 
 public class InteractableObject : MonoBehaviour
 {
     [Header("Interaction")]
     [SerializeField] private GameObject interactionIndicator;
 
-    [Header("Dialogue")]
-    [SerializeField] private GameObject dialoguePanel;
-    [SerializeField] private TMP_Text[] dialogueTexts;
+    private NPCDialogue npcDialogue;
 
-    private int currentDialogueIndex = 0;
-    private bool dialogueActive = false;
-    private bool hasInteracted = false;
+    private void Awake()
+    {
+        npcDialogue = GetComponent<NPCDialogue>();
+    }
 
     private void Start()
     {
-        // Indicator aktif di awal
-        if (interactionIndicator != null)
-        {
-            interactionIndicator.SetActive(true);
-        }
-
-        // Panel dialog mati di awal
-        if (dialoguePanel != null)
-        {
-            dialoguePanel.SetActive(false);
-        }
-
-        // Semua dialog mati di awal
-        foreach (TMP_Text dialogue in dialogueTexts)
-        {
-            dialogue.gameObject.SetActive(false);
-        }
+        HideInteractionIndicator();
     }
 
     public void Interact()
     {
-        // Memulai dialog
-        if (!dialogueActive && !hasInteracted)
-        {
-            StartDialogue();
+        if (npcDialogue == null)
             return;
-        }
 
-        // Lanjut ke dialog berikutnya
-        if (dialogueActive)
+        npcDialogue.StartNPCDialogue();
+    }
+
+    public void ShowInteractionIndicator()
+    {
+        if (interactionIndicator != null)
         {
-            NextDialogue();
+            interactionIndicator.SetActive(true);
         }
     }
 
-    private void StartDialogue()
+    public void HideInteractionIndicator()
     {
-        dialogueActive = true;
-        currentDialogueIndex = 0;
-
-        dialoguePanel.SetActive(true);
-
-        ShowCurrentDialogue();
-    }
-
-    private void NextDialogue()
-    {
-        currentDialogueIndex++;
-
-        // Kalau sudah tidak ada dialog lagi
-        if (currentDialogueIndex >= dialogueTexts.Length)
-        {
-            EndDialogue();
-            return;
-        }
-
-        ShowCurrentDialogue();
-    }
-
-    private void ShowCurrentDialogue()
-    {
-        // Matikan semua text
-        foreach (TMP_Text dialogue in dialogueTexts)
-        {
-            dialogue.gameObject.SetActive(false);
-        }
-
-        // Nyalakan dialog yang sedang aktif
-        dialogueTexts[currentDialogueIndex].gameObject.SetActive(true);
-    }
-
-    private void EndDialogue()
-    {
-        dialogueActive = false;
-        hasInteracted = true;
-
-        dialoguePanel.SetActive(false);
-
         if (interactionIndicator != null)
         {
             interactionIndicator.SetActive(false);

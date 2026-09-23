@@ -15,21 +15,28 @@ public class PlayerInteraction : MonoBehaviour
     private void OnEnable()
     {
         inputActions.Player.Enable();
-
         inputActions.Player.Interact.performed += OnInteract;
     }
 
     private void OnDisable()
     {
         inputActions.Player.Interact.performed -= OnInteract;
-
         inputActions.Player.Disable();
     }
 
     private void OnInteract(InputAction.CallbackContext context)
     {
-        if (currentInteractable == null)
+        if (DialogueManager.Instance != null &&
+            DialogueManager.Instance.IsDialogueActive)
+        {
+            DialogueManager.Instance.NextDialogue();
             return;
+        }
+
+        if (currentInteractable == null)
+        {
+            return;
+        }
 
         currentInteractable.Interact();
     }
@@ -39,10 +46,12 @@ public class PlayerInteraction : MonoBehaviour
         InteractableObject interactable =
             other.GetComponentInParent<InteractableObject>();
 
-        if (interactable != null)
-        {
-            currentInteractable = interactable;
-        }
+        if (interactable == null)
+            return;
+
+        currentInteractable = interactable;
+
+        currentInteractable.ShowInteractionIndicator();
     }
 
     private void OnTriggerExit2D(Collider2D other)
@@ -50,8 +59,12 @@ public class PlayerInteraction : MonoBehaviour
         InteractableObject interactable =
             other.GetComponentInParent<InteractableObject>();
 
+        if (interactable == null)
+            return;
+
         if (interactable == currentInteractable)
         {
+            currentInteractable.HideInteractionIndicator();
             currentInteractable = null;
         }
     }

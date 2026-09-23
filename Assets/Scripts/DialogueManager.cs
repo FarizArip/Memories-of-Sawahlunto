@@ -1,0 +1,110 @@
+using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
+
+public class DialogueManager : MonoBehaviour
+{
+    public static DialogueManager Instance;
+
+    [Header("Dialogue UI")]
+    [SerializeField] private GameObject dialoguePanel;
+    [SerializeField] private Image portraitImage;
+    [SerializeField] private TMP_Text nameText;
+    [SerializeField] private TMP_Text dialogueText;
+
+    private DialogueData currentDialogue;
+    private int currentIndex;
+
+    public bool IsDialogueActive { get; private set; }
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+
+    private void Start()
+    {
+        dialoguePanel.SetActive(false);
+    }
+
+    public void StartDialogue(DialogueData dialogueData)
+    {
+        if (dialogueData == null ||
+            dialogueData.dialogueLines == null ||
+            dialogueData.dialogueLines.Length == 0)
+        {
+            return;
+        }
+
+        currentDialogue = dialogueData;
+        currentIndex = 0;
+        IsDialogueActive = true;
+
+        dialoguePanel.SetActive(true);
+
+        ShowCurrentLine();
+    }
+
+    public void NextDialogue()
+    {
+        if (!IsDialogueActive)
+            return;
+
+        currentIndex++;
+
+        if (currentIndex >= currentDialogue.dialogueLines.Length)
+        {
+            EndDialogue();
+            return;
+        }
+
+        ShowCurrentLine();
+    }
+
+    private void ShowCurrentLine()
+    {
+        DialogueLine line =
+            currentDialogue.dialogueLines[currentIndex];
+
+        // Nama
+        if (string.IsNullOrEmpty(line.speakerName))
+        {
+            nameText.text = currentDialogue.defaultSpeakerName;
+        }
+        else
+        {
+            nameText.text = line.speakerName;
+        }
+
+        // Portrait
+        Sprite portrait = line.portrait;
+
+        if (portrait == null)
+        {
+            portrait = currentDialogue.defaultPortrait;
+        }
+
+        if (portrait != null)
+        {
+            portraitImage.sprite = portrait;
+            portraitImage.enabled = true;
+        }
+        else
+        {
+            portraitImage.enabled = false;
+        }
+
+        // Dialog
+        dialogueText.text = line.dialogueText;
+    }
+
+    private void EndDialogue()
+    {
+        IsDialogueActive = false;
+
+        dialoguePanel.SetActive(false);
+
+        currentDialogue = null;
+        currentIndex = 0;
+    }
+}
