@@ -21,15 +21,12 @@ MonoBehaviour:
   - dialogueText: Aman aja pak
     speakerName: Rian
     portrait: {fileID: -4189086759518131520, guid: e581a0fe7397adf4fa3f104f3b28dee2, type: 3}
-  - dialogueText: 'My name is Yoshikage Kira. I''m 33 years old. My house is in the
-      northeast section of Morioh, where all the villas are, and I am not married.
-      I work as an employee for the Kame Yu department stores, and I get home every
-      day by 8 PM at the latest. '
-    speakerName: Yoshikage Kira
-    portrait: {fileID: 651527962236635275, guid: 5c40db5239d0c6b4caad5641a3f8d090, type: 3}
-  - dialogueText: NANI?!
-    speakerName: Josuke Higashikata
-    portrait: {fileID: 430172307595703956, guid: 0b9fc84ccbc593b4f8ae2fc9145be985, type: 3}
-  - dialogueText: 'KILLER QUEEN! '
-    speakerName: Yoshikage Kira
-    portrait: {fileID: 651527962236635275, guid: 5c40db5239d0c6b4caad5641a3f8d090, type: 3}
+  - dialogueText: Selanjutnya kamu bisa ke ...
+    speakerName: Pak Itam
+    portrait: {fileID: -2420529967764880672, guid: d516ffe4748e4c640b4a54962f27f5ff, type: 3}
+  - dialogueText: Siap pak
+    speakerName: Rian
+    portrait: {fileID: -4189086759518131520, guid: e581a0fe7397adf4fa3f104f3b28dee2, type: 3}
+  - dialogueText: Mantap
+    speakerName: Pak Itam
+    portrait: {fileID: -2420529967764880672, guid: d516ffe4748e4c640b4a54962f27f5ff, type: 3}

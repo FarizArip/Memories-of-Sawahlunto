@@ -6,10 +6,12 @@ public class InteractableObject : MonoBehaviour
     [SerializeField] private GameObject interactionIndicator;
 
     private NPCDialogue npcDialogue;
+    private PuzzleInteractable puzzleInteractable;
 
     private void Awake()
     {
         npcDialogue = GetComponent<NPCDialogue>();
+        puzzleInteractable = GetComponent<PuzzleInteractable>();
     }
 
     private void Start()
@@ -19,10 +21,23 @@ public class InteractableObject : MonoBehaviour
 
     public void Interact()
     {
-        if (npcDialogue == null)
+        if (DialogueManager.Instance != null &&
+            DialogueManager.Instance.IsDialogueActive)
+        {
             return;
+        }
 
-        npcDialogue.StartNPCDialogue();
+        if (npcDialogue != null)
+        {
+            npcDialogue.StartNPCDialogue();
+            return;
+        }
+
+        if (puzzleInteractable != null)
+        {
+            puzzleInteractable.StartPuzzle();
+            return;
+        }
     }
 
     public void ShowInteractionIndicator()
