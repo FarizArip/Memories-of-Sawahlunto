@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5c40db5239d0c6b4caad5641a3f8d090
+guid: de19695cbd37f714da5d5c784cf3d255
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 651527962236635275
-    second: KIRA_0
+      213: -4428608979427378907
+    second: Title Game_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: KIRA_0
+      name: Title Game_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 310
-        height: 346
+        width: 500
+        height: 200
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b88495eca31ba0900800000000000000
-      internalID: 651527962236635275
+      spriteID: 5293024d89b6a82c0800000000000000
+      internalID: -4428608979427378907
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      KIRA_0: 651527962236635275
+      Title Game_0: -4428608979427378907
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
