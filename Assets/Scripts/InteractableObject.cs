@@ -7,11 +7,13 @@ public class InteractableObject : MonoBehaviour
 
     private NPCDialogue npcDialogue;
     private PuzzleInteractable puzzleInteractable;
+    private HazardSequenceTrigger hazardSequenceTrigger;
 
     private void Awake()
     {
         npcDialogue = GetComponent<NPCDialogue>();
         puzzleInteractable = GetComponent<PuzzleInteractable>();
+        hazardSequenceTrigger = GetComponent<HazardSequenceTrigger>();
     }
 
     private void Start()
@@ -29,6 +31,11 @@ public class InteractableObject : MonoBehaviour
 
         if (npcDialogue != null)
         {
+            if (hazardSequenceTrigger != null)
+            {
+                hazardSequenceTrigger.PrepareHazardSequence();
+            }
+
             npcDialogue.StartNPCDialogue();
             return;
         }

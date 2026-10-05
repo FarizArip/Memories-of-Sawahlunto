@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class HazardSpawner : MonoBehaviour
@@ -17,17 +18,47 @@ public class HazardSpawner : MonoBehaviour
     [SerializeField] private float spawnInterval = 2f;
 
     private float spawnTimer;
+    private bool isSpawning = false;
+
+    private readonly List<GameObject> spawnedHazards = new List<GameObject>();
 
     private void Update()
     {
+        if (!isSpawning)
+            return;
+
         spawnTimer += Time.deltaTime;
 
         if (spawnTimer >= spawnInterval)
         {
             SpawnHazard();
-
             spawnTimer = 0f;
         }
+    }
+
+    public void StartSpawning()
+    {
+        isSpawning = true;
+        spawnTimer = 0f;
+    }
+
+    public void StopSpawning()
+    {
+        isSpawning = false;
+        spawnTimer = 0f;
+    }
+
+    public void ClearActiveHazards()
+    {
+        for (int i = spawnedHazards.Count - 1; i >= 0; i--)
+        {
+            if (spawnedHazards[i] != null)
+            {
+                Destroy(spawnedHazards[i]);
+            }
+        }
+
+        spawnedHazards.Clear();
     }
 
     private void SpawnHazard()
@@ -38,8 +69,11 @@ public class HazardSpawner : MonoBehaviour
         HazardData selectedHazard =
             hazards[Random.Range(0, hazards.Length)];
 
-        if (selectedHazard == null || selectedHazard.hazardPrefab == null)
+        if (selectedHazard == null ||
+            selectedHazard.hazardPrefab == null)
+        {
             return;
+        }
 
         Transform spawnPoint;
 
@@ -52,11 +86,16 @@ public class HazardSpawner : MonoBehaviour
             spawnPoint = rightSpawnPoint;
         }
 
+        if (spawnPoint == null)
+            return;
+
         GameObject newHazard = Instantiate(
             selectedHazard.hazardPrefab,
             spawnPoint.position,
             Quaternion.identity
         );
+
+        spawnedHazards.Add(newHazard);
 
         Hazard hazard = newHazard.GetComponent<Hazard>();
 

@@ -1,9 +1,13 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class PlayerHazardCollision : MonoBehaviour
 {
-    private bool isRestarting = false;
+    private HazardSequenceController hazardController;
+
+    private void Awake()
+    {
+        hazardController = FindFirstObjectByType<HazardSequenceController>();
+    }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -22,18 +26,12 @@ public class PlayerHazardCollision : MonoBehaviour
         if (hazard == null)
             return;
 
-        RestartLevel();
-    }
-
-    private void RestartLevel()
-    {
-        if (isRestarting)
+        if (hazardController == null)
             return;
 
-        isRestarting = true;
+        if (!hazardController.IsHazardActive)
+            return;
 
-        Scene currentScene = SceneManager.GetActiveScene();
-
-        SceneManager.LoadScene(currentScene.buildIndex);
+        hazardController.RespawnPlayer();
     }
 }

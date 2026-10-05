@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HazardData
   hazardName: Gerobak
   hazardPrefab: {fileID: 4352660916572674832, guid: 8915fc4db4666444aa044551b33e8d07, type: 3}
-  moveSpeed: 1.5
+  moveSpeed: 1
   moveRight: 1

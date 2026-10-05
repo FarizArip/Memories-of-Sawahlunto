@@ -1,10 +1,12 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using System;
 
 public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instance;
+    public static event Action OnDialogueFinished;
 
     [Header("Dialogue UI")]
     [SerializeField] private GameObject dialoguePanel;
@@ -115,6 +117,7 @@ public class DialogueManager : MonoBehaviour
             playerMovement.SetMovementEnabled(true);
         }
 
+        OnDialogueFinished?.Invoke();
         currentDialogue = null;
         currentIndex = 0;
     }

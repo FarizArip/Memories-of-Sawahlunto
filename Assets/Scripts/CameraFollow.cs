@@ -19,13 +19,10 @@ public class CameraFollow : MonoBehaviour
 
         float targetX = transform.position.x;
 
-        // Player melewati batas kanan
         if (player.position.x > transform.position.x + rightLimit)
         {
             targetX = player.position.x - rightLimit;
         }
-
-        // Player melewati batas kiri
         else if (player.position.x < transform.position.x + leftLimit)
         {
             targetX = player.position.x - leftLimit;
@@ -39,6 +36,15 @@ public class CameraFollow : MonoBehaviour
 
         transform.position = new Vector3(
             newX,
+            transform.position.y,
+            transform.position.z
+        );
+    }
+
+    public void SnapToPosition(Vector3 targetPosition)
+    {
+        transform.position = new Vector3(
+            targetPosition.x,
             transform.position.y,
             transform.position.z
         );
