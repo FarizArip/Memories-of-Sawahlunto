@@ -226,9 +226,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
   m_ComponentVersion: 1
-  m_AssetsPPU: 25
-  m_RefResolutionX: 480
-  m_RefResolutionY: 270
+  m_AssetsPPU: 64
+  m_RefResolutionX: 224
+  m_RefResolutionY: 126
   m_CropFrame: 0
   m_GridSnapping: 2
   m_FilterMode: 0

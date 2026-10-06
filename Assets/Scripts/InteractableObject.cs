@@ -8,12 +8,14 @@ public class InteractableObject : MonoBehaviour
     private NPCDialogue npcDialogue;
     private PuzzleInteractable puzzleInteractable;
     private HazardSequenceTrigger hazardSequenceTrigger;
+    private StoryCutsceneTrigger storyCutsceneTrigger;
 
     private void Awake()
     {
         npcDialogue = GetComponent<NPCDialogue>();
         puzzleInteractable = GetComponent<PuzzleInteractable>();
         hazardSequenceTrigger = GetComponent<HazardSequenceTrigger>();
+        storyCutsceneTrigger = GetComponent<StoryCutsceneTrigger>();
     }
 
     private void Start()
@@ -26,6 +28,14 @@ public class InteractableObject : MonoBehaviour
         if (DialogueManager.Instance != null &&
             DialogueManager.Instance.IsDialogueActive)
         {
+            return;
+        }
+
+        // Jika NPC memiliki StoryCutsceneTrigger,
+        // langsung jalankan cutscene.
+        if (storyCutsceneTrigger != null)
+        {
+            storyCutsceneTrigger.PlayCutscene();
             return;
         }
 

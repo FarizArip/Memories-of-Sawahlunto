@@ -371,7 +371,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6a1687b8a059374f8d0fe83948cf722, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  gameSceneName: Map 1
+  gameSceneName: Introduction
 --- !u!4 &1129591494
 Transform:
   m_ObjectHideFlags: 0
