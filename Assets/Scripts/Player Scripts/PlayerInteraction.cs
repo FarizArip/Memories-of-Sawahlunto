@@ -26,17 +26,22 @@ public class PlayerInteraction : MonoBehaviour
 
     private void OnInteract(InputAction.CallbackContext context)
     {
+        // Puzzle aktif → E tidak melakukan apa-apa
+        if (PuzzleManager.Instance != null &&
+            PuzzleManager.Instance.IsPuzzleActive)
+        {
+            return;
+        }
+
+        // Dialogue aktif → E tidak melakukan apa-apa
         if (DialogueManager.Instance != null &&
             DialogueManager.Instance.IsDialogueActive)
         {
-            DialogueManager.Instance.NextDialogue();
             return;
         }
 
         if (currentInteractable == null)
-        {
             return;
-        }
 
         currentInteractable.Interact();
     }
@@ -50,7 +55,6 @@ public class PlayerInteraction : MonoBehaviour
             return;
 
         currentInteractable = interactable;
-
         currentInteractable.ShowInteractionIndicator();
     }
 

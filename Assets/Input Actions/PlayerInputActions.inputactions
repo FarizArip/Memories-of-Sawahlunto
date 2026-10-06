@@ -43,9 +43,9 @@
                     "initialStateCheck": false
                 },
                 {
-                    "name": "Dialogue",
+                    "name": "Next",
                     "type": "Button",
-                    "id": "74d5c545-9426-45e7-9cde-9319e0c6d13e",
+                    "id": "50c612f4-a091-4490-bd39-9ebc48d37e8f",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -209,12 +209,12 @@
                 },
                 {
                     "name": "",
-                    "id": "5c925865-2d87-403a-8b0a-ec05a53eef66",
+                    "id": "518e181e-6fcc-47f0-935e-4c7b58b4e580",
                     "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Dialogue",
+                    "action": "Next",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.InputSystem;
 using System;
 
 public class DialogueManager : MonoBehaviour
@@ -18,16 +19,40 @@ public class DialogueManager : MonoBehaviour
     private DialogueData currentDialogue;
     private int currentIndex;
 
+    private PlayerInputActions inputActions;
+
     public bool IsDialogueActive { get; private set; }
 
     private void Awake()
     {
         Instance = this;
+
+        inputActions = new PlayerInputActions();
+    }
+
+    private void OnEnable()
+    {
+        inputActions.Player.Enable();
+        inputActions.Player.Next.performed += OnNextPerformed;
+    }
+
+    private void OnDisable()
+    {
+        inputActions.Player.Next.performed -= OnNextPerformed;
+        inputActions.Player.Disable();
     }
 
     private void Start()
     {
         dialoguePanel.SetActive(false);
+    }
+
+    private void OnNextPerformed(InputAction.CallbackContext context)
+    {
+        if (!IsDialogueActive)
+            return;
+
+        NextDialogue();
     }
 
     public void StartDialogue(DialogueData dialogueData)
@@ -118,6 +143,7 @@ public class DialogueManager : MonoBehaviour
         }
 
         OnDialogueFinished?.Invoke();
+
         currentDialogue = null;
         currentIndex = 0;
     }

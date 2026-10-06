@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HazardData
   hazardName: Kerbau
   hazardPrefab: {fileID: 5242999492057906596, guid: 78de3e89c9e1de0408059c22fee6bef5, type: 3}
-  moveSpeed: 1.5
+  moveSpeed: 1.6
   moveRight: 0
