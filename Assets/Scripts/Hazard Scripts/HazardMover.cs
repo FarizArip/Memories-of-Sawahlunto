@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
@@ -11,11 +12,19 @@ public class HazardMover : MonoBehaviour
     [Header("Visual")]
     [SerializeField] private SpriteRenderer spriteRenderer;
 
+    [Tooltip("Centang jika sprite asli menghadap ke kiri.")]
+    [SerializeField] private bool spriteFacesLeft = false;
+
+    [Header("Patrol Settings")]
+    [Min(1)]
+    [SerializeField] private int patrolCyclesBeforeDespawn = 1;
+
     private Rigidbody2D rb;
     private Hazard hazard;
 
     private float moveSpeed;
     private int direction;
+    private int endpointHits;
 
     private void Awake()
     {
@@ -23,9 +32,7 @@ public class HazardMover : MonoBehaviour
         hazard = GetComponent<Hazard>();
 
         if (spriteRenderer == null)
-        {
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
-        }
     }
 
     public void Initialize(Transform left, Transform right)
@@ -33,8 +40,16 @@ public class HazardMover : MonoBehaviour
         leftPoint = left;
         rightPoint = right;
 
+        endpointHits = 0;
+
         if (hazard.Data == null)
+        {
+            Debug.LogWarning(
+                "Hazard Data belum diisi: " + gameObject.name,
+                this
+            );
             return;
+        }
 
         moveSpeed = hazard.Data.moveSpeed;
         direction = hazard.Data.moveRight ? 1 : -1;
@@ -47,7 +62,11 @@ public class HazardMover : MonoBehaviour
         if (leftPoint == null || rightPoint == null)
             return;
 
+        if (moveSpeed <= 0f || direction == 0)
+            return;
+
         Vector2 position = rb.position;
+        bool shouldDespawn = false;
 
         position.x += direction * moveSpeed * Time.fixedDeltaTime;
 
@@ -55,6 +74,7 @@ public class HazardMover : MonoBehaviour
         {
             position.x = rightPoint.position.x;
             direction = -1;
+            endpointHits++;
 
             UpdateVisualDirection();
         }
@@ -62,11 +82,22 @@ public class HazardMover : MonoBehaviour
         {
             position.x = leftPoint.position.x;
             direction = 1;
+            endpointHits++;
 
             UpdateVisualDirection();
         }
 
+        // Satu siklus penuh berarti menyentuh kedua ujung lintasan.
+        int requiredEndpointHits =
+            Mathf.Max(1, patrolCyclesBeforeDespawn) * 2;
+
+        if (endpointHits >= requiredEndpointHits)
+            shouldDespawn = true;
+
         rb.MovePosition(position);
+
+        if (shouldDespawn)
+            Destroy(gameObject);
     }
 
     private void UpdateVisualDirection()
@@ -74,8 +105,8 @@ public class HazardMover : MonoBehaviour
         if (spriteRenderer == null)
             return;
 
-        // direction 1 = kanan
-        // direction -1 = kiri
-        spriteRenderer.flipX = direction < 0;
+        spriteRenderer.flipX = spriteFacesLeft
+            ? direction > 0
+            : direction < 0;
     }
 }

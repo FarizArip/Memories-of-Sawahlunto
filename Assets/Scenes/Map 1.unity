@@ -1905,7 +1905,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &372192970
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5270,7 +5270,7 @@ MonoBehaviour:
   rightSpawnPoint: {fileID: 1020132257}
   leftMovementPoint: {fileID: 796271548}
   rightMovementPoint: {fileID: 1455769254}
-  spawnInterval: 5
+  spawnInterval: 7
 --- !u!4 &1617808491 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 735472711646570392, guid: ab06632d8e7a35544925520d6bee11ef, type: 3}
@@ -6459,7 +6459,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2023861350
 RectTransform:
   m_ObjectHideFlags: 0

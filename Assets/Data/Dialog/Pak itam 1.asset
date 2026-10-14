@@ -15,7 +15,10 @@ MonoBehaviour:
   defaultSpeakerName: Pak Itam
   defaultPortrait: {fileID: -2420529967764880672, guid: d516ffe4748e4c640b4a54962f27f5ff, type: 3}
   dialogueLines:
-  - dialogueText: Halo Rian! Terima kasih sudah membantu saya. Kamu Menggokil!
+  - dialogueText: 'Halo Rian! Terima kasih sudah membantu saya. Kamu Menggokil!
+
+      (Translasi
+      Tansi)'
     speakerName: Pak Itam
     portrait: {fileID: -2420529967764880672, guid: d516ffe4748e4c640b4a54962f27f5ff, type: 3}
   - dialogueText: Aman aja pak
