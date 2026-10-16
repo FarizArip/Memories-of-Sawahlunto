@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
 
@@ -18,6 +19,15 @@ public class StoryCutsceneManager : MonoBehaviour
 
     [Header("Player")]
     [SerializeField] private PlayerMovement playerMovement;
+
+    [Header("Automatic Cutscene")]
+    [SerializeField] private bool playCutsceneOnStart = false;
+    [SerializeField] private string autoPlayCutsceneID = "Intro_Prologue";
+
+    
+    [Header("Scene Transition")]
+    [SerializeField] private string nextSceneName = "Map1";
+
 
     private PlayerInputActions inputActions;
 
@@ -67,6 +77,15 @@ public class StoryCutsceneManager : MonoBehaviour
             return;
 
         NextLine();
+    }
+
+    private void Start()
+    {
+        if (playCutsceneOnStart &&
+            !string.IsNullOrWhiteSpace(autoPlayCutsceneID))
+        {
+            StartCutscene(autoPlayCutsceneID);
+        }
     }
 
     public void StartCutscene(string cutsceneID)
@@ -188,6 +207,12 @@ public class StoryCutsceneManager : MonoBehaviour
         if (cutscenePanel != null)
         {
             cutscenePanel.SetActive(false);
+        }
+
+        if (!string.IsNullOrWhiteSpace(nextSceneName))
+        {
+            SceneManager.LoadScene(nextSceneName);
+            return;
         }
 
         if (playerMovement != null)

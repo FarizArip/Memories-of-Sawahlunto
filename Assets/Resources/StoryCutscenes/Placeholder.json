@@ -1,0 +1,45 @@
+{
+  "cutsceneName": "Prolog",
+  "lines": [
+    {
+      "speaker": "Pak Itam",
+      "background": "intro-01",
+      "text": "Halo nak?"
+    },
+    {
+      "speaker": "Anak Pak Itam",
+      "background": "",
+      "text": "Iya pak, ada apa? Tumben nelpon malem-malem gini"
+    },
+    {
+      "speaker": "Pak Itam",
+      "background": "",
+      "text": "Nggak ada apa-apa nak, mau dengar suara kamu saja, sudah lumayan lama kamu tidak menelepon"
+    },
+    {
+      "speaker": "Anak Pak Itam",
+      "background": "",
+      "text": "Ohhhh iya pak, maaf ya, lagi banyak kerjaan yang aku urus. Bapak sehat kan disana?"
+    },
+    {
+      "speaker": "Pak Itam",
+      "background": "intro-02",
+      "text": "Sehat nak, cuma rindu sekali rasanya, lebaran kemarin kamu tidak pulang. Tahun kemarin juga tidak. Kapan kamu akan kembali nak."
+    },
+    {
+      "speaker":"Anak Pak Itam",
+      "background":"",
+      "text":"Aduh aku kayaknya tidak sempat deh pak untuk pulang, gada alasan kesana lagi. Lebih baik aku pakai waktu liburan aku untuk membangun koneksi dan hal lain disini. Kenapa ga bapak aja yang aku terbangin kesini, kita bisa bersuaka rindu disini."
+    },
+    {
+      "speaker":"Pak Itam",
+      "background":"intro-03",
+      "text":"..."
+    },
+    {
+      "speaker":"Pak Itam",
+      "background":"",
+      "text":"Ada nak, ada alasannya. Bapak menunggu disini, dan bapak ingin bertemu kamu disini. Tempat kita tumbuh."
+    }
+  ]
+}

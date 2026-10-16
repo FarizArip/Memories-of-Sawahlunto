@@ -19,3 +19,9 @@ MonoBehaviour:
     sprite: {fileID: -7336051027831747205, guid: c78745a3bf0c9ee419487598c31ec773, type: 3}
   - id: intro-03
     sprite: {fileID: 8831503209937151826, guid: 950e4f0f519e1ea4dbf9771e1bd63757, type: 3}
+  - id: Prolog 1
+    sprite: {fileID: -7539341612587802582, guid: a5986b7148e4f174b91582d24c77fea2, type: 3}
+  - id: Prolog 2
+    sprite: {fileID: 1179045880567253203, guid: 5fb4032d43325d44fb1b358c212f384f, type: 3}
+  - id: Prolog 3
+    sprite: {fileID: -961990212438608285, guid: 90eadece41a3a6d40a7510f33258e2fe, type: 3}

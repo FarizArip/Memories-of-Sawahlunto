@@ -3,7 +3,7 @@
   "lines": [
     {
       "speaker": "Pak Itam",
-      "background": "intro-01",
+      "background": "Prolog 2",
       "text": "Halo nak?"
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "speaker": "Pak Itam",
-      "background": "intro-02",
+      "background": "Prolog 1",
       "text": "Sehat nak, cuma rindu sekali rasanya, lebaran kemarin kamu tidak pulang. Tahun kemarin juga tidak. Kapan kamu akan kembali nak."
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "speaker":"Pak Itam",
-      "background":"intro-03",
+      "background":"",
       "text":"..."
     },
     {
