@@ -30,8 +30,8 @@ Transform:
   m_GameObject: {fileID: 5242999492057906596}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 18.7976, y: -1.5277, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 18.4136, y: -1.7392, z: 0}
+  m_LocalScale: {x: 1.1539265, y: 1.1539265, z: 1.1539265}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -187,3 +187,4 @@ MonoBehaviour:
   rightPoint: {fileID: 0}
   spriteRenderer: {fileID: 4486160239187285897}
   spriteFacesLeft: 1
+  patrolCyclesBeforeDespawn: 1

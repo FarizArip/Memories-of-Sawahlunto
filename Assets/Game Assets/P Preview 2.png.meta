@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8261df24f5b662443b7e8c4f4e8b7c48
+guid: f4f2ee6931e014f4eb63533a37ade491
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6863127468304874925
-    second: 5xRian_0
+      213: -3149769141252632977
+    second: Photo Preview 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -46,13 +46,13 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
-  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteBorder: {x: 57, y: 46, z: 57, w: 26}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
@@ -100,23 +100,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 5xRian_0
+      name: Photo Preview 1_0
       rect:
         serializedVersion: 2
-        x: 99
-        y: 0
-        width: 137
-        height: 281
+        x: 44
+        y: 15
+        width: 232
+        height: 152
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 35246731ee541c0a0800000000000000
-      internalID: -6863127468304874925
+      spriteID: f6e462b77a5c944d0800000000000000
+      internalID: -3149769141252632977
       vertices: []
       indices: 
       edges: []
@@ -125,8 +125,8 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
-    internalID: 0
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
     vertices: []
     indices: 
     edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      5xRian_0: -6863127468304874925
+      Photo Preview 1_0: -3149769141252632977
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

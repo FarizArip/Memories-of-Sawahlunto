@@ -1,4 +1,3 @@
-
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -15,6 +14,12 @@ public class PhotoCameraController : MonoBehaviour
     [SerializeField] private PlayerMovement playerMovement;
     [SerializeField] private bool lockMovementWhileCameraMode = true;
 
+    [Header("Player Visibility")]
+    [Tooltip("GameObject Player yang sprite-nya disembunyikan saat mode kamera aktif.")]
+    [SerializeField] private GameObject player;
+    private SpriteRenderer[] playerSprites;
+    private bool[] originalSpriteStates;
+
     [Header("UI References")]
     [SerializeField] private GameObject photoPrompt;
     [SerializeField] private GameObject cameraHUD;
@@ -25,6 +30,12 @@ public class PhotoCameraController : MonoBehaviour
     [Header("Settings")]
     [SerializeField, Min(0f)] private float flashDuration = 0.5f;
     [SerializeField] private bool pauseGameplayWhilePreview = true;
+
+    [Header("Camera Framing")]
+    [SerializeField] private Camera gameplayCamera;
+    [SerializeField, Min(0f)] private float photoCameraVerticalOffset = 2f;
+    private float originalCameraY;
+    private bool hasStoredCameraY;
 
     private readonly HashSet<PhotoZoneTrigger> activePhotoZones =
         new HashSet<PhotoZoneTrigger>();
@@ -46,6 +57,7 @@ public class PhotoCameraController : MonoBehaviour
 
     private void Awake()
     {
+        // Semua panel kamera mulai dalam keadaan tersembunyi.
         if (photoPrompt != null)
             photoPrompt.SetActive(false);
 
@@ -57,12 +69,42 @@ public class PhotoCameraController : MonoBehaviour
 
         if (photoPreviewPanel != null)
             photoPreviewPanel.SetActive(false);
+
+        // Simpan keadaan awal SpriteRenderer agar bisa dipulihkan persis.
+        if (player == null)
+        {
+            Debug.LogWarning("Player belum di-assign pada PhotoCameraController!", this);
+            return;
+        }
+
+        playerSprites = player.GetComponentsInChildren<SpriteRenderer>(true);
+        originalSpriteStates = new bool[playerSprites.Length];
+
+        for (int i = 0; i < playerSprites.Length; i++)
+        {
+            originalSpriteStates[i] = playerSprites[i].enabled;
+        }
+    }
+
+    // Menyembunyikan/menampilkan sprite saja, bukan menonaktifkan GameObject Player.
+    private void SetPlayerVisible(bool visible)
+    {
+        if (playerSprites == null || originalSpriteStates == null)
+            return;
+
+        for (int i = 0; i < playerSprites.Length; i++)
+        {
+            if (playerSprites[i] != null)
+            {
+                // Jika sprite memang nonaktif sejak awal, jangan aktifkan secara paksa.
+                playerSprites[i].enabled = visible && originalSpriteStates[i];
+            }
+        }
     }
 
     private void OnEnable()
     {
-        if (takePhotoAction != null &&
-            takePhotoAction.action != null)
+        if (takePhotoAction != null && takePhotoAction.action != null)
         {
             InputAction action = takePhotoAction.action;
             action.performed += OnTakePhoto;
@@ -75,11 +117,10 @@ public class PhotoCameraController : MonoBehaviour
         }
         else
         {
-            Debug.LogError("Photo Action belum dihubungkan!", this);
+            Debug.LogError("Photo Action belum dihubungkan pada Inspector!", this);
         }
 
-        if (closePhotoAction != null &&
-            closePhotoAction.action != null)
+        if (closePhotoAction != null && closePhotoAction.action != null)
         {
             InputAction action = closePhotoAction.action;
             action.performed += OnClosePhoto;
@@ -92,7 +133,7 @@ public class PhotoCameraController : MonoBehaviour
         }
         else
         {
-            Debug.LogError("Next Action belum dihubungkan!", this);
+            Debug.LogError("Next/Close Photo Action belum dihubungkan pada Inspector!", this);
         }
 
         UpdatePhotoPrompt();
@@ -100,8 +141,7 @@ public class PhotoCameraController : MonoBehaviour
 
     private void OnDisable()
     {
-        if (takePhotoAction != null &&
-            takePhotoAction.action != null)
+        if (takePhotoAction != null && takePhotoAction.action != null)
         {
             takePhotoAction.action.performed -= OnTakePhoto;
 
@@ -109,8 +149,7 @@ public class PhotoCameraController : MonoBehaviour
                 takePhotoAction.action.Disable();
         }
 
-        if (closePhotoAction != null &&
-            closePhotoAction.action != null)
+        if (closePhotoAction != null && closePhotoAction.action != null)
         {
             closePhotoAction.action.performed -= OnClosePhoto;
 
@@ -135,7 +174,9 @@ public class PhotoCameraController : MonoBehaviour
         isBusy = false;
 
         RestoreTimeScale();
+        RestoreCameraVerticalPosition();
         RestorePlayerMovement();
+        SetPlayerVisible(true); // Pastikan sprite Player pulih jika controller dinonaktifkan.
         ReleaseCapturedTexture();
 
         if (photoPrompt != null)
@@ -151,9 +192,8 @@ public class PhotoCameraController : MonoBehaviour
             photoPreviewPanel.SetActive(false);
     }
 
-    // Dipanggil saat Player masuk atau keluar PhotoZone.
-    public void SetPhotoZonePresence(
-        PhotoZoneTrigger zone, bool isInside)
+    // Dipanggil oleh PhotoZoneTrigger saat Player masuk atau keluar zona foto.
+    public void SetPhotoZonePresence(PhotoZoneTrigger zone, bool isInside)
     {
         if (zone == null)
             return;
@@ -167,9 +207,8 @@ public class PhotoCameraController : MonoBehaviour
             activePhotoZones.Remove(zone);
         }
 
-        // Keluar dari seluruh zona akan menutup mode kamera.
-        if (activePhotoZones.Count == 0 &&
-            isCameraModeActive)
+        // Keluar dari semua zona foto akan menutup mode kamera.
+        if (activePhotoZones.Count == 0 && isCameraModeActive)
         {
             ExitCameraMode(false);
         }
@@ -184,17 +223,12 @@ public class PhotoCameraController : MonoBehaviour
         if (photoPrompt == null)
             return;
 
-        // Petunjuk hanya muncul di zona foto saat
-        // mode kamera belum terbuka.
-        bool shouldShowPrompt =
-            activePhotoZones.Count > 0 &&
-            !isCameraModeActive;
-
+        // Petunjuk hanya muncul di zona foto saat mode kamera belum dibuka.
+        bool shouldShowPrompt = activePhotoZones.Count > 0 && !isCameraModeActive;
         photoPrompt.SetActive(shouldShowPrompt);
     }
 
-    private void OnTakePhoto(
-        InputAction.CallbackContext context)
+    private void OnTakePhoto(InputAction.CallbackContext context)
     {
         // F tidak berfungsi di luar PhotoZone.
         if (activePhotoZones.Count == 0)
@@ -203,26 +237,24 @@ public class PhotoCameraController : MonoBehaviour
         if (isBusy || isPreviewOpen)
             return;
 
-        if (cameraHUD == null ||
-            flashOverlay == null ||
-            photoPreviewPanel == null ||
-            capturedPhotoImage == null)
+        if (cameraHUD == null || flashOverlay == null ||
+            photoPreviewPanel == null || capturedPhotoImage == null)
         {
-            Debug.LogError(
-                "Periksa referensi UI Photo Camera di Inspector.",
-                this
-            );
+            Debug.LogError("Periksa referensi UI Photo Camera di Inspector.", this);
             return;
         }
 
-        // F pertama membuka kamera.
+        // ================================================================
+        // BAGIAN 1 - MEMBUKA MODE KAMERA
+        // Tekan F pertama kali: jalankan OpenCameraMode().
+        // Tekan F berikutnya: ambil foto lewat CapturePhotoRoutine().
+        // ================================================================
         if (!isCameraModeActive)
         {
             OpenCameraMode();
             return;
         }
 
-        // F berikutnya mengambil foto.
         if (captureCoroutine == null)
             captureCoroutine = StartCoroutine(CapturePhotoRoutine());
     }
@@ -231,42 +263,102 @@ public class PhotoCameraController : MonoBehaviour
     {
         isCameraModeActive = true;
 
+        MoveCameraUpForPhoto();
+
+        // Player yang memegang kamera tidak tampak di layar.
+        // GameObject Player tetap aktif agar komponen dan input tidak rusak.
+        SetPlayerVisible(false);
+
         if (cameraHUD != null)
             cameraHUD.SetActive(true);
 
         UpdatePhotoPrompt();
 
-        if (lockMovementWhileCameraMode &&
-            playerMovement != null)
+        // Kunci gerakan Player selama mode kamera jika opsi ini aktif.
+        if (lockMovementWhileCameraMode && playerMovement != null)
         {
             playerMovement.SetMovementEnabled(false);
             playerMovementLockedByPhoto = true;
         }
     }
 
+    private void MoveCameraUpForPhoto()
+    {
+        if (gameplayCamera == null)
+            gameplayCamera = Camera.main;
+
+        if (gameplayCamera == null)
+        {
+            Debug.LogWarning("Main Camera belum ditemukan!", this);
+            return;
+        }
+
+        // Simpan posisi Y awal hanya sekali.
+        if (!hasStoredCameraY)
+        {
+            originalCameraY = gameplayCamera.transform.position.y;
+            hasStoredCameraY = true;
+        }
+
+        // Naikkan kamera sesuai offset tanpa mengubah posisi X dan Z.
+        Vector3 cameraPosition = gameplayCamera.transform.position;
+        cameraPosition.y = originalCameraY + photoCameraVerticalOffset;
+        gameplayCamera.transform.position = cameraPosition;
+    }
+
+    private void RestoreCameraVerticalPosition()
+    {
+        if (!hasStoredCameraY)
+            return;
+
+        if (gameplayCamera != null)
+        {
+            Vector3 cameraPosition = gameplayCamera.transform.position;
+            cameraPosition.y = originalCameraY;
+            gameplayCamera.transform.position = cameraPosition;
+        }
+
+        hasStoredCameraY = false;
+    }
+
     private IEnumerator CapturePhotoRoutine()
     {
         isBusy = true;
 
-        // Sembunyikan elemen UI agar tidak ikut terfoto.
-        cameraHUD.SetActive(false);
-        flashOverlay.SetActive(false);
-        photoPreviewPanel.SetActive(false);
+        // Sembunyikan UI kamera/preview/flash supaya tidak ikut masuk ke foto.
+        if (cameraHUD != null)
+            cameraHUD.SetActive(false);
 
+        if (flashOverlay != null)
+            flashOverlay.SetActive(false);
+
+        if (photoPreviewPanel != null)
+            photoPreviewPanel.SetActive(false);
+
+        // Tunggu sampai UI selesai diperbarui sebelum menangkap layar.
         yield return new WaitForEndOfFrame();
 
-        Texture2D rawTexture =
-            ScreenCapture.CaptureScreenshotAsTexture();
+        Texture2D rawTexture = ScreenCapture.CaptureScreenshotAsTexture();
 
         if (rawTexture == null)
         {
-            cameraHUD.SetActive(true);
+            if (cameraHUD != null)
+                cameraHUD.SetActive(true);
+
             isBusy = false;
             captureCoroutine = null;
             yield break;
         }
 
-        // Mempertahankan penanganan warna hasil capture.
+        // ================================================================
+        // BAGIAN 2 - MEMPERTAHANKAN WARNA FOTO
+        // Salin pixel ke Texture2D RGB24, alih-alih langsung memakai tekstur
+        // capture mentah. Ini adalah penanganan warna yang sudah dipakai
+        // pada versi sebelumnya untuk menghindari preview yang pudar.
+        // ================================================================
+        if (capturedTexture != null)
+            Destroy(capturedTexture);
+
         capturedTexture = new Texture2D(
             rawTexture.width,
             rawTexture.height,
@@ -281,17 +373,29 @@ public class PhotoCameraController : MonoBehaviour
 
         Destroy(rawTexture);
 
-        // Flash putih selama 0,5 detik.
-        flashOverlay.SetActive(true);
+        // ================================================================
+        // BAGIAN 3 - FLASH PUTIH
+        // Overlay putih ditampilkan setelah gambar berhasil ditangkap.
+        // Durasi diatur lewat Flash Duration pada Inspector (default 0,5 detik).
+        // ================================================================
+        if (flashOverlay != null)
+            flashOverlay.SetActive(true);
 
         yield return new WaitForSecondsRealtime(flashDuration);
 
-        flashOverlay.SetActive(false);
+        if (flashOverlay != null)
+            flashOverlay.SetActive(false);
 
-        // Preview menggunakan gambar yang telah ditangkap.
+        // ================================================================
+        // BAGIAN 4 - MENAMPILKAN PREVIEW FOTO
+        // Foto hasil tangkapan dipasang ke RawImage, lalu panel preview dibuka.
+        // ================================================================
         capturedPhotoImage.texture = capturedTexture;
-        photoPreviewPanel.SetActive(true);
 
+        // Pastikan RawImage tidak memberi tint warna pada foto.
+        capturedPhotoImage.color = Color.white;
+
+        photoPreviewPanel.SetActive(true);
         isPreviewOpen = true;
 
         if (pauseGameplayWhilePreview)
@@ -305,13 +409,17 @@ public class PhotoCameraController : MonoBehaviour
         captureCoroutine = null;
     }
 
-    private void OnClosePhoto(
-        InputAction.CallbackContext context)
+    private void OnClosePhoto(InputAction.CallbackContext context)
     {
+        // Space tidak melakukan apa pun jika mode kamera belum aktif atau
+        // saat animasi flash/pengambilan foto sedang berlangsung.
         if (!isCameraModeActive || isBusy)
             return;
 
-        // Space menutup preview dan keluar dari mode kamera.
+        // ================================================================
+        // BAGIAN 5 - MENUTUP PREVIEW DAN MODE KAMERA
+        // Space menutup preview dan HUD kamera, lalu menampilkan Player lagi.
+        // ================================================================
         ExitCameraMode(true);
     }
 
@@ -342,18 +450,21 @@ public class PhotoCameraController : MonoBehaviour
         if (photoPreviewPanel != null)
             photoPreviewPanel.SetActive(false);
 
+        // Player ditampilkan kembali saat keluar dari mode kamera.
+        RestoreCameraVerticalPosition();
+        SetPlayerVisible(true);
+
         ReleaseCapturedTexture();
         RestoreTimeScale();
 
-        // Petunjuk kembali jika Player masih di zona foto.
+        // Petunjuk muncul kembali jika Player masih berada di zona foto.
         UpdatePhotoPrompt();
 
         if (playerMovementLockedByPhoto)
         {
             if (deferMovementRestore)
             {
-                movementRestoreCoroutine =
-                    StartCoroutine(RestoreMovementNextFrame());
+                movementRestoreCoroutine = StartCoroutine(RestoreMovementNextFrame());
             }
             else
             {
