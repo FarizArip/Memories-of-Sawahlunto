@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5690665462801993046}
   - component: {fileID: 4501009711375130659}
   m_Layer: 5
-  m_Name: Dialog Panel
+  m_Name: Cutscene Dialog Panel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -167,7 +167,7 @@ GameObject:
   - component: {fileID: 8918246607717339949}
   - component: {fileID: 1903239951942564006}
   m_Layer: 5
-  m_Name: Name Text
+  m_Name: Cutscene Name
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -406,7 +406,7 @@ GameObject:
   - component: {fileID: 7081690284959041967}
   - component: {fileID: 2362128893132051158}
   m_Layer: 5
-  m_Name: Next Dialog Hint
+  m_Name: Cutscene Next Dialog
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -543,7 +543,7 @@ GameObject:
   - component: {fileID: 813680855619429965}
   - component: {fileID: 135069410216331754}
   m_Layer: 5
-  m_Name: Dialog Text
+  m_Name: Cutscene Dialog
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

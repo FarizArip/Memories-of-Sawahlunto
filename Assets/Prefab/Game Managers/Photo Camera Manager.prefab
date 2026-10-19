@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &274081053858328907
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2964206298734756314}
+  - component: {fileID: 1978773089893138472}
+  m_Layer: 0
+  m_Name: Photo Camera Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2964206298734756314
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274081053858328907}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -692.1385, y: -235.837, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1978773089893138472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274081053858328907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6fea70286018594c81f99e0debb5b1e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhotoCameraController
+  takePhotoAction: {fileID: -7251369957059417688, guid: f92dc86df68f5b247b9ec7d33a46be4e, type: 3}
+  closePhotoAction: {fileID: 8706556681002787966, guid: f92dc86df68f5b247b9ec7d33a46be4e, type: 3}
+  playerMovement: {fileID: 0}
+  lockMovementWhileCameraMode: 1
+  player: {fileID: 0}
+  photoPrompt: {fileID: 0}
+  cameraHUD: {fileID: 0}
+  flashOverlay: {fileID: 0}
+  photoPreviewPanel: {fileID: 0}
+  capturedPhotoImage: {fileID: 0}
+  flashDuration: 0.1
+  pauseGameplayWhilePreview: 1
+  gameplayCamera: {fileID: 0}
+  photoCameraVerticalOffset: 0.37

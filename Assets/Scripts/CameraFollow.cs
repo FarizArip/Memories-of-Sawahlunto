@@ -6,11 +6,11 @@ public class CameraFollow : MonoBehaviour
     [SerializeField] private Transform player;
 
     [Header("Camera Bounds")]
-    [SerializeField] private float leftLimit = -3f;
-    [SerializeField] private float rightLimit = 3f;
+    [SerializeField] private float leftLimit = -0.2f;
+    [SerializeField] private float rightLimit = 0.2f;
 
     [Header("Camera Movement")]
-    [SerializeField] private float smoothSpeed = 5f;
+    [SerializeField] private float smoothSpeed = 2f;
 
     private void LateUpdate()
     {

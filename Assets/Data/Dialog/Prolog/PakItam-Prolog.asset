@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
+  m_Name: PakItam-Prolog
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultSpeakerName: 
+  defaultPortrait: {fileID: 0}
+  dialogueLines:
+  - dialogueText: Pak Itam, saya datang. Ada apa katanya kemarin mendesak?
+    speakerName: Rian
+    portrait: {fileID: 3911717013191650214, guid: 8d758257defd1574781bee3e24bb4025, type: 3}
+  - dialogueText: Pak ireng
+    speakerName: Rian
+    portrait: {fileID: 3911717013191650214, guid: 8d758257defd1574781bee3e24bb4025, type: 3}
