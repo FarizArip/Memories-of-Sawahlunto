@@ -55,6 +55,8 @@ public class PlayerInteraction : MonoBehaviour
             return;
 
         currentInteractable = interactable;
+
+        // InteractableObject akan menentukan apakah indikator boleh tampil.
         currentInteractable.ShowInteractionIndicator();
     }
 

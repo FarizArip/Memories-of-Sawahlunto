@@ -1,12 +1,10 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-
-
 public class PersistentRoot : MonoBehaviour
 {
     private static PersistentRoot instance;
-    [SerializeField] private string initialSceneName = "MainMenu";
+    [SerializeField] private string initialSceneName = "";
 
     private void Awake()
     {

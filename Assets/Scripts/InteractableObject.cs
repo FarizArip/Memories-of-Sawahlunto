@@ -31,6 +31,17 @@ public class InteractableObject : MonoBehaviour
             return;
         }
 
+        if (IsCompletedQuestNPC())
+        {
+            HideInteractionIndicator();
+            return;
+        }
+
+        if (interactionIndicator != null)
+        {
+            interactionIndicator.SetActive(true);
+        }
+
         // Jika NPC memiliki StoryCutsceneTrigger,
         // langsung jalankan cutscene.
         if (storyCutsceneTrigger != null)
@@ -59,6 +70,9 @@ public class InteractableObject : MonoBehaviour
 
     public void ShowInteractionIndicator()
     {
+        if (IsCompletedQuestNPC())
+            return;
+
         if (interactionIndicator != null)
         {
             interactionIndicator.SetActive(true);
@@ -71,5 +85,13 @@ public class InteractableObject : MonoBehaviour
         {
             interactionIndicator.SetActive(false);
         }
+    }
+
+    private bool IsCompletedQuestNPC()
+    {
+        return npcDialogue != null &&
+            hazardSequenceTrigger == null &&
+            storyCutsceneTrigger == null &&
+            npcDialogue.IsQuestInteractionCompleted;
     }
 }

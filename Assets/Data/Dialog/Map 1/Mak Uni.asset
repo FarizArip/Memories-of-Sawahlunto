@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
+  m_Name: Mak Uni
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultSpeakerName: Mak Uni
+  defaultPortrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
+  dialogueLines:
+  - dialogueText: Aduh, muda sekali ini. Tidak biasa saya lihat wajah ini di pasar
+      sini. Siapa nama kamu, Nak?
+    speakerName: Mak Uni
+    portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
+  - dialogueText: Nama saya Rian, Mak. Saya diminta Pak Itam ke sini, buat ambil
+      foto pasar ini.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Pak Itam? Aduh... sudah lama sekali saya tidak dengar nama itu.
+      Dia teman lama saya, sama-sama besar disini dulu.
+    speakerName: Mak Uni
+    portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
+  - dialogueText: Beneran, Mak? Pak Itam sering cerita soal pasar ini, tapi nggak
+      pernah detail siapa aja temannya dulu.
+    speakerName: RIan
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Dia dulu paling suka tertawa kalau lihat anaknya main sama kerbau
+      lepas. Aduh, tiap hari ributnya, tapi lucu.
+    speakerName: Mak Uni
+    portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
+  - dialogueText: Jadi itu beneran kejadian nyata... Pak Itam sampai simpan fotonya
+      di rumah, Mak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Ya pantas disimpan. Itu kenangan yang tidak akan kembali lagi.
+      Pasar ini sudah berubah, tapi rasa ributnya, masih serupa.
+    speakerName: Mak Uni
+    portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}

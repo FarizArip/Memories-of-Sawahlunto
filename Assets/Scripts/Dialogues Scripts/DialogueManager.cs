@@ -18,7 +18,7 @@ public class DialogueManager : MonoBehaviour
 
     private DialogueData currentDialogue;
     private int currentIndex;
-
+    private Action dialogueFinishedCallback;
     private PlayerInputActions inputActions;
 
     public bool IsDialogueActive { get; private set; }
@@ -55,7 +55,7 @@ public class DialogueManager : MonoBehaviour
         NextDialogue();
     }
 
-    public void StartDialogue(DialogueData dialogueData)
+    public void StartDialogue(DialogueData dialogueData, Action onFinished = null)
     {
         if (dialogueData == null ||
             dialogueData.dialogueLines == null ||
@@ -66,6 +66,7 @@ public class DialogueManager : MonoBehaviour
 
         currentDialogue = dialogueData;
         currentIndex = 0;
+        dialogueFinishedCallback = onFinished;
         IsDialogueActive = true;
 
         if (playerMovement != null)
@@ -144,7 +145,12 @@ public class DialogueManager : MonoBehaviour
 
         OnDialogueFinished?.Invoke();
 
+        Action finishedCallback = dialogueFinishedCallback;
+        dialogueFinishedCallback = null;
+
         currentDialogue = null;
         currentIndex = 0;
+
+        finishedCallback?.Invoke();
     }
 }
