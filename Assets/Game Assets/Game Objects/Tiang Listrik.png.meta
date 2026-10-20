@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 134e073ae784dd648a0d96debe3737f4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8182203858368033230
+    second: Tiang Listrik_0
+  - first:
+      213: -1292146500889293477
+    second: Tiang Listrik_1
+  - first:
+      213: 2336139817840092751
+    second: Tiang Listrik_2
+  - first:
+      213: -2551441729647771689
+    second: Tiang Listrik_3
+  - first:
+      213: 4115411859092209409
+    second: Tiang Listrik_4
+  - first:
+      213: -8665915089207926589
+    second: Tiang Listrik_5
+  - first:
+      213: -5358395189819612868
+    second: Tiang Listrik_6
+  - first:
+      213: 4613045996617789547
+    second: Tiang Listrik_7
+  - first:
+      213: -4873269229687863395
+    second: Tiang Listrik_8
+  - first:
+      213: 151392271730754533
+    second: Tiang Listrik_9
+  - first:
+      213: 2637391475577564251
+    second: Tiang Listrik_10
+  - first:
+      213: 8546122018520201830
+    second: Tiang Listrik_11
+  - first:
+      213: -1815593072355145060
+    second: Tiang Listrik_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tiang Listrik_0
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 902
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e842621f8f27e80800000000000000
+      internalID: -8182203858368033230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_1
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 919
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5dcab08a9f511ee0800000000000000
+      internalID: -1292146500889293477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_2
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 41
+        width: 356
+        height: 973
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46210479c2ab6020800000000000000
+      internalID: 2336139817840092751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_3
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 902
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df7c37d345779cd0800000000000000
+      internalID: -2551441729647771689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_4
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 919
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ffe9d0841ec1930800000000000000
+      internalID: 4115411859092209409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_5
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 902
+        width: 53
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0601ee32c7cb780800000000000000
+      internalID: -8665915089207926589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_6
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 868
+        width: 61
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31e3a007f723a5b0800000000000000
+      internalID: -5358395189819612868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_7
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 885
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60f0f894e4d40040800000000000000
+      internalID: 4613045996617789547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_8
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 885
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d970d9d847bae5cb0800000000000000
+      internalID: -4873269229687863395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_9
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 868
+        width: 53
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e34042187ad91200800000000000000
+      internalID: 151392271730754533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_10
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 885
+        width: 86
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ca173d295e99420800000000000000
+      internalID: 2637391475577564251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 851
+        width: 85
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a7a0152bce99670800000000000000
+      internalID: 8546122018520201830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiang Listrik_12
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 851
+        width: 111
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a8c9958b7bdc6e0800000000000000
+      internalID: -1815593072355145060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tiang Listrik_0: -8182203858368033230
+      Tiang Listrik_1: -1292146500889293477
+      Tiang Listrik_10: 2637391475577564251
+      Tiang Listrik_11: 8546122018520201830
+      Tiang Listrik_12: -1815593072355145060
+      Tiang Listrik_2: 2336139817840092751
+      Tiang Listrik_3: -2551441729647771689
+      Tiang Listrik_4: 4115411859092209409
+      Tiang Listrik_5: -8665915089207926589
+      Tiang Listrik_6: -5358395189819612868
+      Tiang Listrik_7: 4613045996617789547
+      Tiang Listrik_8: -4873269229687863395
+      Tiang Listrik_9: 151392271730754533
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -12,12 +12,40 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
   m_Name: PakItam-Prolog
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
-  defaultSpeakerName: 
-  defaultPortrait: {fileID: 0}
+  defaultSpeakerName: Pak Itam
+  defaultPortrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
   dialogueLines:
   - dialogueText: Pak Itam, saya datang. Ada apa katanya kemarin mendesak?
     speakerName: Rian
-    portrait: {fileID: 3911717013191650214, guid: 8d758257defd1574781bee3e24bb4025, type: 3}
-  - dialogueText: Pak ireng
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Tidak mendesak-desak sekali, tapi ada yang memang sudah lama tertunda.
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Anak saya waktu kecil, suka sekali main-main di pasar. Ada seekor
+      anak kerbau yang lepas, dia tidak takut, malah ikutan berlari mengejar.
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Kedengarannya seru banget, Pak. Tapi kenapa sekarang Bapak butuh
+      saya ke sana?
     speakerName: Rian
-    portrait: {fileID: 3911717013191650214, guid: 8d758257defd1574781bee3e24bb4025, type: 3}
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Saya sudah tua, Rian. Kaki sudah tidak kuat berjalan jauh, apalagi
+      di pasar yang ramai. Tapi saya ingin tahu pasar itu masih serupa dengan dulu
+      atau tidak.
+
+      (Saya sudah tua, Rian. Kaki sudah tidak kuat berjalan jauh,
+      apalagi di pasar yang ramai. Tapi saya ingin tahu pasar itu masih serupa dengan
+      dulu atau tidak. ) '
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Tolong pergi ke sana, ambil foto, tuliskan bagaimana suasananya
+      dan apa yang kamu rasakan di sana.
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Hati-hati di pasar itu. Ramai, banyak orang, banyak juga kerbau
+      yang lepas kalau sedang apes.
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Siap, Pak. Saya berangkat sekarang
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}

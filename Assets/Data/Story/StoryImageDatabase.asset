@@ -25,3 +25,5 @@ MonoBehaviour:
     sprite: {fileID: 1179045880567253203, guid: 5fb4032d43325d44fb1b358c212f384f, type: 3}
   - id: Prolog 3
     sprite: {fileID: -961990212438608285, guid: 90eadece41a3a6d40a7510f33258e2fe, type: 3}
+  - id: Test Cutscene 1
+    sprite: {fileID: 21300000, guid: bcdcda61eff57e242b6c27b517e31795, type: 3}
