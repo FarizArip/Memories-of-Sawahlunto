@@ -34,6 +34,10 @@ public class PhotoCameraController : MonoBehaviour
     [Header("Camera Framing")]
     [SerializeField] private Camera gameplayCamera;
     [SerializeField, Min(0f)] private float photoCameraVerticalOffset = 2f;
+
+    [Header("Quest Integration")]
+    [SerializeField] private string photoObjectiveID = "MARKET_PHOTO_TAKEN";
+
     private float originalCameraY;
     private bool hasStoredCameraY;
 
@@ -372,6 +376,8 @@ public class PhotoCameraController : MonoBehaviour
         capturedTexture.wrapMode = TextureWrapMode.Clamp;
 
         Destroy(rawTexture);
+        // Foto berhasil ditangkap. Laporkan ke sistem quest.
+        NotifyPhotoTaken();
 
         // ================================================================
         // BAGIAN 3 - FLASH PUTIH
@@ -490,6 +496,38 @@ public class PhotoCameraController : MonoBehaviour
             playerMovement.SetMovementEnabled(true);
 
         playerMovementLockedByPhoto = false;
+    }
+
+    private void NotifyPhotoTaken()
+    {
+        if (string.IsNullOrWhiteSpace(photoObjectiveID))
+            return;
+
+        if (QuestManager.Instance == null)
+        {
+            Debug.LogWarning(
+                "QuestManager tidak ditemukan. Objective foto tidak diperbarui.",
+                this
+            );
+            return;
+        }
+
+        // Jangan memproses objective yang sudah selesai.
+        if (QuestManager.Instance.HasCompletedObjective(photoObjectiveID))
+            return;
+
+        // QuestManager akan memeriksa urutan objective dan menyimpan progress.
+        bool objectiveCompleted =
+            QuestManager.Instance.CompleteObjective(photoObjectiveID);
+
+        if (!objectiveCompleted)
+        {
+            Debug.LogWarning(
+                "Objective foto belum dapat diselesaikan. " +
+                "Periksa quest aktif dan urutan objective.",
+                this
+            );
+        }
     }
 
     private void ReleaseCapturedTexture()

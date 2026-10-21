@@ -2,87 +2,229 @@ using UnityEngine;
 
 public class NPCDialogue : MonoBehaviour
 {
-    [Header("Dialogue Data")]
+    [System.Serializable]
+    private class NPCDialogueStage
+    {
+        [Header("Dialogue")]
+        public DialogueData dialogueData;
+
+        [Header("Quest")]
+        public bool startsQuestAfterDialogue = true;
+        public string questIDToStart;
+
+        [Header("Quest Objective")]
+        public bool countsAsQuestObjective;
+        public string questTargetID;
+    }
+    
+    [Header("Legacy Dialogue")]
     [SerializeField] private DialogueData dialogueData;
 
-    [Header("Quest Progress")]
+    [Header("Legacy Quest Progress")]
     [SerializeField] private bool startsQuestAfterDialogue;
     [SerializeField] private string questIDToStart;
 
     [SerializeField] private bool countsAsQuestObjective;
     [SerializeField] private string questTargetID;
 
-    public void StartNPCDialogue()
-    {
-        if (DialogueManager.Instance == null)
-            return;
-
-        DialogueManager.Instance.StartDialogue(dialogueData, HandleDialogueCompleted);
-    }
+    [Header("Multiple Dialogue Stages")]
+    [SerializeField] private bool useDialogueStages;
+    [SerializeField] private NPCDialogueStage[] dialogueStages;
 
     public bool IsQuestInteractionCompleted
     {
         get
         {
-            if (!countsAsQuestObjective ||
-                string.IsNullOrWhiteSpace(questTargetID) ||
-                QuestManager.Instance == null)
-            {
+            if (QuestManager.Instance == null)
                 return false;
+
+            // Mode lama: satu dialog dan satu konfigurasi quest.
+            if (!useDialogueStages)
+            {
+                return IsObjectiveCompletedForTarget(
+                    countsAsQuestObjective,
+                    questTargetID
+                );
             }
 
-            return QuestManager.Instance.IsObjectiveCompletedForTarget(
-                questTargetID,
-                QuestObjectiveType.NPCInteraction
+            // Jika tidak ada tahap yang tersedia, NPC belum bisa
+            // menawarkan interaksi quest berikutnya.
+            NPCDialogueStage stage = GetAvailableDialogueStage();
+
+            if (stage == null)
+                return true;
+
+            return IsObjectiveCompletedForTarget(
+                stage.countsAsQuestObjective,
+                stage.questTargetID
             );
         }
     }
 
+    public void StartNPCDialogue()
+    {
+        if (DialogueManager.Instance == null)
+            return;
+
+        // Mode beberapa tahap dialog.
+        if (useDialogueStages)
+        {
+            NPCDialogueStage stage = GetAvailableDialogueStage();
+
+            if (stage == null)
+            {
+                Debug.Log(
+                    "Belum ada tahap dialog yang tersedia untuk NPC: " +
+                    name,
+                    this
+                );
+                return;
+            }
+
+            if (stage.dialogueData == null)
+            {
+                Debug.LogWarning(
+                    "Dialogue Data belum diisi pada NPC stage: " + name,
+                    this
+                );
+                return;
+            }
+
+            // Simpan referensi tahap untuk callback dialog ini.
+            DialogueManager.Instance.StartDialogue(
+                stage.dialogueData,
+                () => HandleStageDialogueCompleted(stage)
+            );
+
+            return;
+        }
+
+        // Mode lama tetap berfungsi seperti sebelumnya.
+        DialogueManager.Instance.StartDialogue(
+            dialogueData,
+            HandleDialogueCompleted
+        );
+    }
+
+    private NPCDialogueStage GetAvailableDialogueStage()
+    {
+        QuestManager questManager = QuestManager.Instance;
+
+        if (questManager == null || dialogueStages == null)
+            return null;
+
+        // Tahap dipilih berdasarkan quest yang sedang bisa dimulai.
+        // Tahap quest yang sudah aktif atau selesai tidak dipilih ulang.
+        foreach (NPCDialogueStage stage in dialogueStages)
+        {
+            if (stage == null ||
+                string.IsNullOrWhiteSpace(stage.questIDToStart) ||
+                stage.dialogueData == null)
+            {
+                continue;
+            }
+
+            string questID = stage.questIDToStart;
+
+            if (questManager.IsQuestCompleted(questID))
+                continue;
+
+            if (questManager.IsQuestActive(questID))
+                continue;
+
+            if (questManager.CanStartQuest(questID))
+                return stage;
+        }
+
+        return null;
+    }
+
+    private bool IsObjectiveCompletedForTarget(
+        bool countsAsObjective,
+        string targetID)
+    {
+        if (!countsAsObjective ||
+            string.IsNullOrWhiteSpace(targetID) ||
+            QuestManager.Instance == null)
+        {
+            return false;
+        }
+
+        return QuestManager.Instance.IsObjectiveCompletedForTarget(
+            targetID,
+            QuestObjectiveType.NPCInteraction
+        );
+    }
+
+    private void HandleStageDialogueCompleted(NPCDialogueStage stage)
+    {
+        if (stage == null)
+            return;
+
+        HandleDialogueCompleted(
+            stage.startsQuestAfterDialogue,
+            stage.questIDToStart,
+            stage.countsAsQuestObjective,
+            stage.questTargetID
+        );
+    }
+
     private void HandleDialogueCompleted()
+    {
+        // Handler untuk NPC yang masih menggunakan konfigurasi lama.
+        HandleDialogueCompleted(
+            startsQuestAfterDialogue,
+            questIDToStart,
+            countsAsQuestObjective,
+            questTargetID
+        );
+    }
+
+    private void HandleDialogueCompleted(
+        bool shouldStartQuest,
+        string questID,
+        bool shouldCompleteObjective,
+        string targetID)
     {
         QuestManager questManager = QuestManager.Instance;
 
         if (questManager == null)
             return;
 
-        // Mulai quest setelah dialog pemberi quest selesai.
-        if (startsQuestAfterDialogue)
+        // Mulai quest setelah dialog selesai jika diaktifkan.
+        if (shouldStartQuest)
         {
-            if (string.IsNullOrWhiteSpace(questIDToStart))
+            if (string.IsNullOrWhiteSpace(questID))
             {
                 Debug.LogWarning(
                     "Quest ID belum diisi pada NPC: " + name,
                     this
                 );
-
                 return;
             }
 
-            if (!questManager.StartQuest(questIDToStart))
+            if (!questManager.StartQuest(questID))
                 return;
         }
 
-        // Catat objektif interaksi NPC jika diaktifkan.
-        if (!countsAsQuestObjective)
+        // Catat objective interaksi NPC jika diperlukan.
+        if (!shouldCompleteObjective)
             return;
 
-        if (string.IsNullOrWhiteSpace(questTargetID))
+        if (string.IsNullOrWhiteSpace(targetID))
         {
             Debug.LogWarning(
                 "Quest Target ID belum diisi pada NPC: " + name,
                 this
             );
-
             return;
         }
 
-        bool completed =
-            questManager.CompleteObjectiveByTarget(
-                questTargetID,
-                QuestObjectiveType.NPCInteraction
-            );
+        bool completed = questManager.CompleteObjectiveByTarget(
+            targetID,
+            QuestObjectiveType.NPCInteraction
+        );
 
-        // Sembunyikan indikator jika objektif berhasil diselesaikan.
         if (completed)
         {
             InteractableObject interactable =
