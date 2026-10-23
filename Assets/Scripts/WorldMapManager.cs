@@ -147,12 +147,6 @@ public class WorldMapController : MonoBehaviour
             $"GoToMap1 terpanggil | ID: {GetInstanceID()} | IsMapOpen: {IsMapOpen}",
             this
         );
-        
-        // Perpindahan hanya dilakukan ketika peta sedang terbuka.
-        if (!IsMapOpen)
-        {
-            return;
-        }
 
         if (string.IsNullOrWhiteSpace(map1SceneName))
         {
@@ -160,7 +154,6 @@ public class WorldMapController : MonoBehaviour
             return;
         }
 
-        // Periksa apakah Scene tersedia untuk dimuat.
         if (!Application.CanStreamedLevelBeLoaded(map1SceneName))
         {
             Debug.LogError(
@@ -177,11 +170,10 @@ public class WorldMapController : MonoBehaviour
 
     public void GoToHub()
     {
-        // Perpindahan hanya dilakukan ketika peta sedang terbuka.
-        if (!IsMapOpen)
-        {
-            return;
-        }
+        Debug.Log(
+            $"GoToHub terpanggil | ID: {GetInstanceID()} | IsMapOpen: {IsMapOpen}",
+            this
+        );
 
         if (string.IsNullOrWhiteSpace(HubSceneName))
         {
@@ -189,7 +181,6 @@ public class WorldMapController : MonoBehaviour
             return;
         }
 
-        // Periksa apakah Scene tersedia untuk dimuat.
         if (!Application.CanStreamedLevelBeLoaded(HubSceneName))
         {
             Debug.LogError(
@@ -203,4 +194,5 @@ public class WorldMapController : MonoBehaviour
 
         SceneManager.LoadScene(HubSceneName);
     }
+
 }

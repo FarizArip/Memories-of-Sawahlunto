@@ -5,6 +5,9 @@ public class InteractableObject : MonoBehaviour
     [Header("Interaction")]
     [SerializeField] private GameObject interactionIndicator;
 
+    [Header("Photo Gallery")]
+    [SerializeField] private PhotoGalleryController photoGalleryController;
+
     private NPCDialogue npcDialogue;
     private PuzzleInteractable puzzleInteractable;
     private HazardSequenceTrigger hazardSequenceTrigger;
@@ -37,6 +40,15 @@ public class InteractableObject : MonoBehaviour
             return;
         }
 
+        // Jika objek ini adalah galeri foto,
+        // buka UI galeri dan hentikan proses interaksi lainnya.
+        if (photoGalleryController != null)
+        {
+            HideInteractionIndicator();
+            photoGalleryController.OpenGallery();
+            return;
+        }
+
         if (interactionIndicator != null)
         {
             interactionIndicator.SetActive(true);
@@ -66,6 +78,7 @@ public class InteractableObject : MonoBehaviour
             puzzleInteractable.StartPuzzle();
             return;
         }
+        
     }
 
     public void ShowInteractionIndicator()
