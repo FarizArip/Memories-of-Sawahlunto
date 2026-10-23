@@ -165,6 +165,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::QuestManager
   questSequence:
   - {fileID: 11400000, guid: e2b1df0031dcca046aaaa975b5d531e1, type: 2}
+  - {fileID: 11400000, guid: fcfae14d2c576604ea0c0c5ae2689008, type: 2}
 --- !u!1 &981164360
 GameObject:
   m_ObjectHideFlags: 0

@@ -20,10 +20,12 @@ MonoBehaviour:
   - id: intro-03
     sprite: {fileID: 8831503209937151826, guid: 950e4f0f519e1ea4dbf9771e1bd63757, type: 3}
   - id: Prolog 1
-    sprite: {fileID: -7539341612587802582, guid: a5986b7148e4f174b91582d24c77fea2, type: 3}
+    sprite: {fileID: 21300000, guid: b21aa7c815bce684a960cc0d30de20a8, type: 3}
   - id: Prolog 2
-    sprite: {fileID: 1179045880567253203, guid: 5fb4032d43325d44fb1b358c212f384f, type: 3}
+    sprite: {fileID: 21300000, guid: 415070d4fe2f32b4a84e7607af0daf22, type: 3}
   - id: Prolog 3
-    sprite: {fileID: -961990212438608285, guid: 90eadece41a3a6d40a7510f33258e2fe, type: 3}
-  - id: Test Cutscene 1
-    sprite: {fileID: 21300000, guid: bcdcda61eff57e242b6c27b517e31795, type: 3}
+    sprite: {fileID: 21300000, guid: bdb64a4db914218469cc82e44b2ec6e3, type: 3}
+  - id: Prolog 4
+    sprite: {fileID: 21300000, guid: e17154d8d7c56bf4cbe9842d34c8b366, type: 3}
+  - id: Prolog 5
+    sprite: {fileID: 21300000, guid: 2b6613efa37a83049a670f3eeb597212, type: 3}
