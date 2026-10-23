@@ -25,6 +25,10 @@ MonoBehaviour:
     objectiveDescription: Berinteraksi dengan Mak Uni
     objectiveType: 0
     targetID: Mak Uni NPC
+  - objectiveID: Hazard-Map1
+    objectiveDescription: Hindari anak anak kerbau yang lepas dari kandang
+    objectiveType: 1
+    targetID: Buyung Hazard NPC
   - objectiveID: NPC_Interaction_2
     objectiveDescription: Berinteraksi dengan Buyung
     objectiveType: 0

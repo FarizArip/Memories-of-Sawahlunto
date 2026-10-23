@@ -11,6 +11,7 @@ public class HazardSequenceController : MonoBehaviour
     [SerializeField] private SequenceRespawnController sequenceRespawnController;
     [SerializeField] private Transform hazardStartPoint;
     [SerializeField] private PlayerMovement playerMovement;
+    [SerializeField] private InteractableObject hazardNPC;
 
     [Header("Hazard Duration")]
     [SerializeField] private float hazardDuration = 20f;
@@ -21,6 +22,9 @@ public class HazardSequenceController : MonoBehaviour
     [Header("Gameplay Complete")]
     [SerializeField] private GameObject gameplayCompletePanel;
     [SerializeField] private float gameplayCompleteDelay = 3f;
+
+    [Header("Quest Integration")]
+    [SerializeField] private string hazardObjectiveID = "Hazard_M1_Complete";
 
     private bool isHazardActive = false;
 
@@ -53,6 +57,23 @@ public class HazardSequenceController : MonoBehaviour
         }
     }
 
+    private void Start()
+    {
+        RefreshHazardNPCState();
+    }
+
+    private void RefreshHazardNPCState()
+    {
+        if (hazardNPC == null)
+            return;
+
+        if (QuestManager.Instance != null &&
+            QuestManager.Instance.HasCompletedObjective(hazardObjectiveID))
+        {
+            hazardNPC.HideCompletedHazardNPC();
+        }
+    }
+
     private void OnEnable()
     {
         if (sequenceRespawnController != null)
@@ -71,6 +92,14 @@ public class HazardSequenceController : MonoBehaviour
 
     public void StartHazardSequence()
     {
+        // Cegah hazard dimainkan kembali jika objective sudah selesai
+        if (QuestManager.Instance != null &&
+            QuestManager.Instance.HasCompletedObjective(hazardObjectiveID))
+        {
+            Debug.Log("Hazard sudah selesai sebelumnya. Sequence tidak dimulai lagi.");
+            return;
+        }
+
         if (isHazardActive)
             return;
 
@@ -270,9 +299,27 @@ public class HazardSequenceController : MonoBehaviour
         }
 
         // Kembalikan Player ke posisi sebelum hazard dimulai
-        if (sequenceRespawnController != null)
+       if (sequenceRespawnController != null)
         {
+            // Kembalikan Player ke posisi interaksi awal
             sequenceRespawnController.EndSequence();
+
+            // Simpan penyelesaian objective hazard
+            if (QuestManager.Instance != null &&
+                !string.IsNullOrEmpty(hazardObjectiveID))
+            {
+                QuestManager.Instance.CompleteObjective(hazardObjectiveID);
+
+                // Sembunyikan NPC hanya jika objective benar-benar selesai
+                RefreshHazardNPCState();
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "HazardSequenceController: QuestManager tidak ditemukan " +
+                    "atau Hazard Objective ID belum diisi."
+                );
+            }
         }
 
         gameplayCompleteCoroutine = null;

@@ -87,6 +87,36 @@ public class InteractableObject : MonoBehaviour
         }
     }
 
+    public void HideCompletedHazardNPC()
+    {
+        // Sembunyikan indikator interaksi
+        HideInteractionIndicator();
+
+        // Sembunyikan sprite NPC dan seluruh child-nya
+        SpriteRenderer[] sprites =
+            GetComponentsInChildren<SpriteRenderer>(true);
+
+        foreach (SpriteRenderer sprite in sprites)
+        {
+            if (sprite != null)
+            {
+                sprite.enabled = false;
+            }
+        }
+
+        // Nonaktifkan collider agar NPC tidak bisa diinteraksikan
+        Collider2D[] colliders =
+            GetComponentsInChildren<Collider2D>(true);
+
+        foreach (Collider2D col in colliders)
+        {
+            if (col != null)
+            {
+                col.enabled = false;
+            }
+        }
+    }
+
     private bool IsCompletedQuestNPC()
     {
         return npcDialogue != null &&

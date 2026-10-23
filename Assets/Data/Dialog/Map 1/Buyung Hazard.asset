@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
+  m_Name: Buyung Hazard
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultSpeakerName: Buyung
+  defaultPortrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
+  dialogueLines:
+  - dialogueText: 'Awas! ada anak kerbau yang lepas! '
+    speakerName: Buyung
+    portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
+  - dialogueText: 'Waduh! baru juga sebentar di pasar ini, apa tiap hari kayak begini? '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
