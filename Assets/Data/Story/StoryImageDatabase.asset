@@ -28,4 +28,6 @@ MonoBehaviour:
   - id: Prolog 4
     sprite: {fileID: 21300000, guid: e17154d8d7c56bf4cbe9842d34c8b366, type: 3}
   - id: Prolog 5
+    sprite: {fileID: 21300000, guid: 7b3b31c63c6d26540a9816f467343a46, type: 3}
+  - id: Prolog 6
     sprite: {fileID: 21300000, guid: 2b6613efa37a83049a670f3eeb597212, type: 3}
