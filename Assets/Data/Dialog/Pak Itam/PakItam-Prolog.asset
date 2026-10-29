@@ -31,11 +31,7 @@ MonoBehaviour:
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Saya sudah tua, Rian. Kaki sudah tidak kuat berjalan jauh, apalagi
       di pasar yang ramai. Tapi saya ingin tahu pasar itu masih serupa dengan dulu
-      atau tidak.
-
-      (Saya sudah tua, Rian. Kaki sudah tidak kuat berjalan jauh,
-      apalagi di pasar yang ramai. Tapi saya ingin tahu pasar itu masih serupa dengan
-      dulu atau tidak. ) '
+      atau tidak. '
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
   - dialogueText: Tolong pergi ke sana, ambil foto, tuliskan bagaimana suasananya

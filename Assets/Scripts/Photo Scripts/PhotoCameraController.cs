@@ -38,6 +38,12 @@ public class PhotoCameraController : MonoBehaviour
     [Header("Quest Integration")]
     [SerializeField] private string photoObjectiveID = "MARKET_PHOTO_TAKEN";
 
+    [Header("Journal Integration")]
+    [SerializeField] private JournalController journalController;
+
+    [Header("Photo Zone Completion")]
+    [SerializeField] private PhotoZoneTrigger photoZoneToDisable;
+
     private float originalCameraY;
     private bool hasStoredCameraY;
 
@@ -242,9 +248,12 @@ public class PhotoCameraController : MonoBehaviour
             return;
 
         if (cameraHUD == null || flashOverlay == null ||
-            photoPreviewPanel == null || capturedPhotoImage == null)
+        photoPreviewPanel == null || capturedPhotoImage == null)
         {
-            Debug.LogError("Periksa referensi UI Photo Camera di Inspector.", this);
+            Debug.LogError(
+                "Periksa referensi UI Photo Camera di Inspector.",
+                this
+            );
             return;
         }
 
@@ -396,9 +405,11 @@ public class PhotoCameraController : MonoBehaviour
         // BAGIAN 4 - MENAMPILKAN PREVIEW FOTO
         // Foto hasil tangkapan dipasang ke RawImage, lalu panel preview dibuka.
         // ================================================================
+        
+        // Setelah flash selesai, akhiri mode kamera.
+        
+        // Tampilkan preview hasil foto.
         capturedPhotoImage.texture = capturedTexture;
-
-        // Pastikan RawImage tidak memberi tint warna pada foto.
         capturedPhotoImage.color = Color.white;
 
         photoPreviewPanel.SetActive(true);
@@ -415,18 +426,64 @@ public class PhotoCameraController : MonoBehaviour
         captureCoroutine = null;
     }
 
+    
     private void OnClosePhoto(InputAction.CallbackContext context)
     {
-        // Space tidak melakukan apa pun jika mode kamera belum aktif atau
-        // saat animasi flash/pengambilan foto sedang berlangsung.
         if (!isCameraModeActive || isBusy)
             return;
 
-        // ================================================================
-        // BAGIAN 5 - MENUTUP PREVIEW DAN MODE KAMERA
-        // Space menutup preview dan HUD kamera, lalu menampilkan Player lagi.
-        // ================================================================
+        // Jika preview sedang tampil, Space akan beralih ke jurnal.
+        if (isPreviewOpen)
+        {
+            // Tutup UI kamera dan preview terlebih dahulu.
+            ExitCameraMode(false);
+
+            // Hapus Photo Zone dari daftar zona aktif,
+            // lalu nonaktifkan GameObject zona tersebut.
+            if (photoZoneToDisable != null)
+            {
+                SetPhotoZonePresence(photoZoneToDisable, false);
+                photoZoneToDisable.gameObject.SetActive(false);
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "Photo Zone To Disable belum dihubungkan.",
+                    this
+                );
+            }
+
+            // Buka jurnal pada frame berikutnya agar tombol Space
+            // yang sama tidak langsung menutup jurnal.
+            if (journalController != null)
+            {
+                StartCoroutine(OpenJournalNextFrame());
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "JournalController belum dihubungkan.",
+                    this
+                );
+            }
+
+            return;
+        }
+
+        // Jika foto belum diambil dan preview belum terbuka,
+        // Space hanya menutup mode kamera seperti sebelumnya.
         ExitCameraMode(true);
+    }
+
+    private IEnumerator OpenJournalNextFrame()
+    {
+        // Hindari Space yang sama ikut menutup jurnal.
+        yield return null;
+
+        if (journalController != null)
+        {
+            journalController.OpenJournal();
+        }
     }
 
     private void ExitCameraMode(bool deferMovementRestore)
