@@ -704,7 +704,7 @@ Transform:
   m_GameObject: {fileID: 683678263}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.974, y: -0.284, z: 0}
+  m_LocalPosition: {x: 0.974, y: -0.291, z: 0}
   m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1324,6 +1324,14 @@ PrefabInstance:
       propertyPath: playerMovement
       value: 
       objectReference: {fileID: 2104333784}
+    - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: miniCutsceneImage
+      value: 
+      objectReference: {fileID: 1497915121}
+    - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: miniCutscenePanel
+      value: 
+      objectReference: {fileID: 1497915122}
     - target: {fileID: 2356256537899207732, guid: c598606977298a4498e6af5d14680f03, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.10828
@@ -1471,6 +1479,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5115010226190318342, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5989577581884514683, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -2099,6 +2111,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bab83915feb95994f9a71125789ccb52, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WorldMapController
+--- !u!114 &1497915121 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7368938890320533481, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+  m_PrefabInstance: {fileID: 1088365276}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!1 &1497915122 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5989577581884514683, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+  m_PrefabInstance: {fileID: 1088365276}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1620732050
 GameObject:
   m_ObjectHideFlags: 0

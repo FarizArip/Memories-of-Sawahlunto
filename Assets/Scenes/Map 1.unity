@@ -6934,7 +6934,7 @@ MonoBehaviour:
   hazardStartPoint: {fileID: 2078736727}
   playerMovement: {fileID: 350891990}
   hazardNPC: {fileID: 320642471}
-  hazardDuration: 40
+  hazardDuration: 10
   hazardTimerText: {fileID: 345262043}
   gameplayCompletePanel: {fileID: 2023861349}
   gameplayCompleteDelay: 3
@@ -15612,6 +15612,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5989577581884514683, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7544041006995716785, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
       propertyPath: m_Name
       value: Dialog Canvas
@@ -15624,6 +15628,22 @@ PrefabInstance:
 --- !u!224 &5724100314086564441 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2845472398175356548, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+  m_PrefabInstance: {fileID: 5724100314086564440}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5724100314086564442 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7368938890320533481, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+  m_PrefabInstance: {fileID: 5724100314086564440}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!1 &5724100314086564443 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5989577581884514683, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
   m_PrefabInstance: {fileID: 5724100314086564440}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &6292879950747954808
@@ -15698,6 +15718,14 @@ PrefabInstance:
       propertyPath: playerMovement
       value: 
       objectReference: {fileID: 350891990}
+    - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: miniCutsceneImage
+      value: 
+      objectReference: {fileID: 5724100314086564442}
+    - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: miniCutscenePanel
+      value: 
+      objectReference: {fileID: 5724100314086564443}
     - target: {fileID: 2356256537899207732, guid: c598606977298a4498e6af5d14680f03, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1296.4781

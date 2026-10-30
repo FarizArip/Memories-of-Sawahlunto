@@ -21,8 +21,9 @@ MonoBehaviour:
   - dialogueText: Tidak mendesak-desak sekali, tapi ada yang memang sudah lama tertunda.
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
-  - dialogueText: Anak saya waktu kecil, suka sekali main-main di pasar. Ada seekor
-      anak kerbau yang lepas, dia tidak takut, malah ikutan berlari mengejar.
+  - dialogueText: Coba lihat foto ini. Anak saya waktu kecil, suka sekali bermain
+      di pasar. Ada seekor anak kerbau yang lepas, dia tidak takut, malah ikutan
+      berlari mengejar.
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
   - dialogueText: Kedengarannya seru banget, Pak. Tapi kenapa sekarang Bapak butuh
@@ -34,8 +35,8 @@ MonoBehaviour:
       atau tidak. '
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
-  - dialogueText: Tolong pergi ke sana, ambil foto, tuliskan bagaimana suasananya
-      dan apa yang kamu rasakan di sana.
+  - dialogueText: Tolong pergi ke sana, ambil foto pemandangannya, lalu tuliskan
+      bagaimana suasananya dan apa yang kamu rasakan di sana.
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
   - dialogueText: Hati-hati di pasar itu. Ramai, banyak orang, banyak juga kerbau
@@ -45,3 +46,8 @@ MonoBehaviour:
   - dialogueText: Siap, Pak. Saya berangkat sekarang
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  miniCutscenes:
+  - image: {fileID: 21300000, guid: 8257d56d8606198499890f76137a941d, type: 3}
+    displayMode: 0
+    startLineIndex: 2
+    endLineIndex: 4

@@ -16,10 +16,15 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private TMP_Text dialogueText;
     [SerializeField] private PlayerMovement playerMovement;
 
+    [Header("Mini Cutscene UI")]
+    [SerializeField] private GameObject miniCutscenePanel;
+    [SerializeField] private Image miniCutsceneImage;
+
     private DialogueData currentDialogue;
     private int currentIndex;
     private Action dialogueFinishedCallback;
     private PlayerInputActions inputActions;
+    private bool isAfterDialogueCutsceneActive;
 
     public bool IsDialogueActive { get; private set; }
 
@@ -28,6 +33,9 @@ public class DialogueManager : MonoBehaviour
         Instance = this;
 
         inputActions = new PlayerInputActions();
+
+        if (miniCutscenePanel != null)
+            miniCutscenePanel.SetActive(false);
     }
 
     private void OnEnable()
@@ -66,6 +74,14 @@ public class DialogueManager : MonoBehaviour
 
         currentDialogue = dialogueData;
         currentIndex = 0;
+
+        isAfterDialogueCutsceneActive = false;
+
+        if (miniCutscenePanel != null)
+        {
+            miniCutscenePanel.SetActive(false);
+        }   
+        
         dialogueFinishedCallback = onFinished;
         IsDialogueActive = true;
 
@@ -84,11 +100,19 @@ public class DialogueManager : MonoBehaviour
         if (!IsDialogueActive)
             return;
 
+        // Jika sedang menampilkan gambar setelah dialog,
+        // Next akan berpindah ke gambar berikutnya atau menutup dialog.
+        if (isAfterDialogueCutsceneActive)
+        {
+            ShowNextAfterDialogueCutscene();
+            return;
+        }
+
         currentIndex++;
 
         if (currentIndex >= currentDialogue.dialogueLines.Length)
         {
-            EndDialogue();
+            ShowAfterDialogueCutscenes();
             return;
         }
 
@@ -130,10 +154,127 @@ public class DialogueManager : MonoBehaviour
 
         // Dialog
         dialogueText.text = line.dialogueText;
+        UpdateMiniCutsceneForCurrentLine();
+    }
+
+    private void UpdateMiniCutsceneForCurrentLine()
+    {
+        MiniCutsceneData activeCutscene = null;
+
+        if (currentDialogue.miniCutscenes != null)
+        {
+            foreach (MiniCutsceneData cutscene
+                    in currentDialogue.miniCutscenes)
+            {
+                if (cutscene == null)
+                    continue;
+
+                if (cutscene.displayMode !=
+                    MiniCutsceneDisplayMode.DuringDialogue)
+                    continue;
+
+                if (currentIndex >= cutscene.startLineIndex &&
+                    currentIndex <= cutscene.endLineIndex)
+                {
+                    activeCutscene = cutscene;
+                    break;
+                }
+            }
+        }
+
+        if (activeCutscene != null)
+        {
+            if (miniCutscenePanel == null ||
+                miniCutsceneImage == null)
+            {
+                Debug.LogWarning(
+                    "Mini Cutscene UI belum dihubungkan.",
+                    this
+                );
+
+                if (miniCutscenePanel != null)
+                    miniCutscenePanel.SetActive(false);
+
+                return;
+            }
+
+            miniCutsceneImage.sprite = activeCutscene.image;
+            miniCutsceneImage.enabled = activeCutscene.image != null;
+
+            miniCutscenePanel.SetActive(
+                activeCutscene.image != null
+            );
+        }
+        else
+        {
+            if (miniCutscenePanel != null)
+                miniCutscenePanel.SetActive(false);
+        }
+    }
+
+    private void ShowAfterDialogueCutscenes()
+    {
+        // Cari satu gambar yang ditampilkan setelah dialog.
+        if (currentDialogue != null &&
+            currentDialogue.miniCutscenes != null)
+        {
+            foreach (MiniCutsceneData cutscene
+                    in currentDialogue.miniCutscenes)
+            {
+                if (cutscene == null ||
+                    cutscene.displayMode !=
+                    MiniCutsceneDisplayMode.AfterDialogue ||
+                    cutscene.image == null)
+                {
+                    continue;
+                }
+
+                if (miniCutscenePanel == null ||
+                    miniCutsceneImage == null)
+                {
+                    Debug.LogWarning(
+                        "Mini Cutscene UI belum dihubungkan.",
+                        this
+                    );
+
+                    EndDialogue();
+                    return;
+                }
+
+                isAfterDialogueCutsceneActive = true;
+
+                // Sembunyikan dialog NPC.
+                dialoguePanel.SetActive(false);
+
+                // Tampilkan gambar penutup.
+                miniCutsceneImage.sprite = cutscene.image;
+                miniCutsceneImage.enabled = true;
+
+                miniCutscenePanel.SetActive(true);
+
+                return;
+            }
+        }
+
+        // Jika tidak ada gambar AfterDialogue,
+        // dialog langsung diselesaikan seperti biasa.
+        EndDialogue();
+    }
+
+    private void ShowNextAfterDialogueCutscene()
+    {
+        isAfterDialogueCutsceneActive = false;
+
+        EndDialogue();
     }
 
     private void EndDialogue()
     {
+        if (miniCutscenePanel != null)
+            miniCutscenePanel.SetActive(false);
+
+        isAfterDialogueCutsceneActive = false;
+
         IsDialogueActive = false;
 
         dialoguePanel.SetActive(false);
