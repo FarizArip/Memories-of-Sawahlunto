@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Jurnal Map 1
   m_EditorClassIdentifier: Assembly-CSharp::JournalData
   journalTitle: Pasar Sawahlunto
-  journalContent: Pasar ini luas banget, kadang bikin capek juga jalannya. Tapi ternyata
-    di balik keramaian dan keribuatannya, banyak cerita kecil yang nggak kelihatan
-    kalau cuma lewat doang. Kayaknya aku ngerti kenapa Pak Itam masih inget pasar
-    ini sampai sekarang.
+  journalContent: "Pasar ini luas banget, kadang bikin capek juga jalannya. Tapi
+    ternyata di balik keramaian dan keribuatannya, banyak cerita kecil yang nggak
+    kelihatan kalau cuma lewat doang. \n\nKayaknya aku ngerti kenapa Pak Itam masih
+    inget pasar ini sampai sekarang."

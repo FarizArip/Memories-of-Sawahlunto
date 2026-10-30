@@ -33,7 +33,7 @@ MonoBehaviour:
     objectiveDescription: Berinteraksi dengan Buyung
     objectiveType: 0
     targetID: Buyung NPC
-  - objectiveID: Take-Photo-M1
+  - objectiveID: Photo-Map1
     objectiveDescription: Ambil foto suasana pasar
     objectiveType: 2
     targetID: Photo Zone - Map 1

@@ -48,3 +48,5 @@ MonoBehaviour:
   playerMovement: {fileID: 0}
   openMapAction: {fileID: 318080722145504706, guid: f92dc86df68f5b247b9ec7d33a46be4e, type: 3}
   map1SceneName: Map 1
+  map2SceneName: Map 2
+  HubSceneName: Hub

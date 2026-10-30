@@ -14,6 +14,7 @@ public class WorldMapController : MonoBehaviour
 
     [Header("Scene Destination")]
     [SerializeField] private string map1SceneName = "Map1";
+    [SerializeField] private string map2SceneName = "Map2";
     [SerializeField] private string HubSceneName = "Hub";
 
     public bool IsMapOpen { get; private set; }
@@ -166,6 +167,33 @@ public class WorldMapController : MonoBehaviour
         }
 
         SceneManager.LoadScene(map1SceneName);
+    }
+
+    public void GoToMap2()
+    {
+        Debug.Log(
+            $"GoToMap2 terpanggil | ID: {GetInstanceID()} | IsMapOpen: {IsMapOpen}",
+            this
+        );
+
+        if (string.IsNullOrWhiteSpace(map2SceneName))
+        {
+            Debug.LogError("Nama Scene Map 2 belum diisi.", this);
+            return;
+        }
+
+        if (!Application.CanStreamedLevelBeLoaded(map2SceneName))
+        {
+            Debug.LogError(
+                "Scene '" + map2SceneName +
+                "' tidak ditemukan atau belum dimasukkan ke Build Profiles.",
+                this
+            );
+
+            return;
+        }
+
+        SceneManager.LoadScene(map2SceneName);
     }
 
     public void GoToHub()

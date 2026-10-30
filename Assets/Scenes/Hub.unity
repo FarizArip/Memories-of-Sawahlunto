@@ -1616,8 +1616,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PhotoGallerySlot
   photoImage: {fileID: 1125154088}
   lockedSprite: {fileID: 21300000, guid: ca6ca0c8379864d4c8da14f687387ca8, type: 3}
-  unlockedSprite: {fileID: 21300000, guid: 1a93ed281def6a64ea647dd71ffddd1c, type: 3}
-  objectiveID: Take-Photo-M1
+  unlockedSprite: {fileID: 21300000, guid: 59786ed11e1f11a4f87e9139b3d264c0, type: 3}
+  objectiveID: Photo-Map1
 --- !u!1 &1163609506 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5706174459689840377, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
@@ -1633,7 +1633,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1426387093599461393, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
       propertyPath: m_Name
-      value: Player
+      value: Player Hub
       objectReference: {fileID: 0}
     - target: {fileID: 1662027098262532182, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
       propertyPath: m_Size.y
@@ -2667,6 +2667,10 @@ PrefabInstance:
     - target: {fileID: 2645009733146970767, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
       propertyPath: m_Name
       value: Map Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 5706174459689840377, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+      propertyPath: m_Name
+      value: Panel Peta - Hub
       objectReference: {fileID: 0}
     - target: {fileID: 5706174459689840377, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
       propertyPath: m_IsActive

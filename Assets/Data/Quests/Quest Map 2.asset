@@ -20,3 +20,7 @@ MonoBehaviour:
     objectiveDescription: Laporan ke Pak Itam dan menerima quest selanjutnya
     objectiveType: 0
     targetID: Pak Itam NPC
+  - objectiveID: Pak-Fikri-1
+    objectiveDescription: Bertemu Pak Fikri di museum Goedang Ransoem
+    objectiveType: 0
+    targetID: Pak FIkri NPC

@@ -96,6 +96,41 @@ public class PhotoCameraController : MonoBehaviour
         }
     }
 
+    private void Start()
+    {
+        // Periksa apakah referensi Photo Zone sudah diisi.
+        if (photoZoneToDisable == null)
+        {
+            Debug.LogWarning(
+                "Photo Zone To Disable belum dihubungkan.",
+                this
+            );
+            return;
+        }
+
+        // Pastikan QuestManager tersedia.
+        if (QuestManager.Instance == null)
+        {
+            Debug.LogWarning(
+                "QuestManager tidak ditemukan saat memeriksa Photo Zone.",
+                this
+            );
+            return;
+        }
+
+        // Periksa objective yang tersimpan.
+        if (QuestManager.Instance.HasCompletedObjective(photoObjectiveID))
+        {
+            SetPhotoZonePresence(photoZoneToDisable, false);
+            photoZoneToDisable.gameObject.SetActive(false);
+
+            Debug.Log(
+                "Photo Zone dinonaktifkan karena objective foto sudah selesai.",
+                this
+            );
+        }
+    }
+
     // Menyembunyikan/menampilkan sprite saja, bukan menonaktifkan GameObject Player.
     private void SetPlayerVisible(bool visible)
     {
