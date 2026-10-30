@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
+using System.Collections;
 
 public class StoryCutsceneManager : MonoBehaviour
 {
@@ -23,16 +24,17 @@ public class StoryCutsceneManager : MonoBehaviour
     [Header("Automatic Cutscene")]
     [SerializeField] private bool playCutsceneOnStart = false;
     [SerializeField] private string autoPlayCutsceneID = "Intro_Prologue";
-
     
     [Header("Scene Transition")]
     [SerializeField] private string nextSceneName = "Map1";
 
+    [Header("Typewriter")]
+    [SerializeField] private TypewriterEffect typewriterEffect;
 
     private PlayerInputActions inputActions;
-
     private StoryCutsceneData currentCutscene;
     private int currentLineIndex;
+    private string currentCutsceneID;
 
     public bool IsCutsceneActive { get; private set; }
 
@@ -102,6 +104,29 @@ public class StoryCutsceneManager : MonoBehaviour
             return;
         }
 
+        // Periksa apakah Prolog sudah pernah diselesaikan.
+        if (cutsceneID == autoPlayCutsceneID &&
+            SaveManager.Instance != null &&
+            SaveManager.Instance.CurrentData != null &&
+            SaveManager.Instance.CurrentData.hasCompletedPrologue)
+        {
+            Debug.Log("Prolog sudah selesai sebelumnya. Melewati cutscene.");
+
+            // Langsung lanjut ke scene berikutnya.
+            if (!string.IsNullOrWhiteSpace(nextSceneName))
+            {
+                SceneManager.LoadScene(nextSceneName);
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "StoryCutsceneManager: Next Scene Name belum diisi."
+                );
+            }
+
+            return;
+        }
+
         string resourcePath = "StoryCutscenes/" + cutsceneID;
 
         TextAsset jsonFile =
@@ -135,6 +160,7 @@ public class StoryCutsceneManager : MonoBehaviour
 
         currentCutscene = cutsceneData;
         currentLineIndex = 0;
+        currentCutsceneID = cutsceneID;
         IsCutsceneActive = true;
 
         if (playerMovement != null)
@@ -147,12 +173,16 @@ public class StoryCutsceneManager : MonoBehaviour
             cutscenePanel.SetActive(true);
         }
 
-        ShowCurrentLine();
+        StartCoroutine(ShowFirstLineNextFrame());
     }
 
     public void NextLine()
     {
         if (!IsCutsceneActive)
+            return;
+
+        // Jika teks masih mengetik, tampilkan seluruh teks dahulu.
+        if (typewriterEffect != null && typewriterEffect.Skip())
             return;
 
         currentLineIndex++;
@@ -181,6 +211,11 @@ public class StoryCutsceneManager : MonoBehaviour
             dialogueText.text = line.text;
         }
 
+        if (typewriterEffect != null)
+        {
+            typewriterEffect.Play(dialogueText);
+        }
+
         if (backgroundImage != null &&
             storyImageDatabase != null)
         {
@@ -202,6 +237,34 @@ public class StoryCutsceneManager : MonoBehaviour
 
     public void EndCutscene()
     {
+        // Simpan status jika cutscene yang baru selesai adalah Prolog.
+        if (currentCutsceneID == autoPlayCutsceneID)
+        {
+            if (SaveManager.Instance != null &&
+                SaveManager.Instance.CurrentData != null)
+            {
+                SaveManager.Instance.CurrentData.hasCompletedPrologue = true;
+
+                SaveManager.Instance.SaveProgress();
+
+                Debug.Log("Prolog berhasil disimpan sebagai selesai.");
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "StoryCutsceneManager: SaveManager tidak ditemukan. " +
+                    "Status Prolog tidak dapat disimpan."
+                );
+            }
+        }
+
+        currentCutsceneID = "";
+        
+        if (typewriterEffect != null)
+        {
+            typewriterEffect.StopAndShowAll();
+        }
+        
         IsCutsceneActive = false;
 
         if (cutscenePanel != null)
@@ -222,5 +285,16 @@ public class StoryCutsceneManager : MonoBehaviour
 
         currentCutscene = null;
         currentLineIndex = 0;
+    }
+
+    // Coroutine IEnumerator tambahan
+    private IEnumerator ShowFirstLineNextFrame()
+    {
+        yield return null;
+
+        if (!IsCutsceneActive || currentCutscene == null)
+            yield break;
+
+        ShowCurrentLine();
     }
 }

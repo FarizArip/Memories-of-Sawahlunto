@@ -6313,6 +6313,11 @@ Transform:
   - {fileID: 724618311}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &772485619 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2027004884842395798, guid: ad5a8e0120d6ea44bba6b408222c4115, type: 3}
+  m_PrefabInstance: {fileID: 2352967296940310545}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &772672228 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6204446408255277865, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
@@ -10973,7 +10978,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 4.044313, y: 2.0878649, z: 0}
-  m_LocalScale: {x: 0.21897501, y: 0.50902325, z: 0.72734594}
+  m_LocalScale: {x: -0.218975, y: 0.50902325, z: 0.72734594}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2030155418}
@@ -14325,7 +14330,7 @@ Transform:
   m_GameObject: {fileID: 2078736726}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 15.460693, y: 1, z: 0}
+  m_LocalPosition: {x: 15.460693, y: 1.1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -15214,25 +15219,45 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1329112810}
     - target: {fileID: 6649705077316598558, guid: ad5a8e0120d6ea44bba6b408222c4115, type: 3}
+      propertyPath: typewriterEffect
+      value: 
+      objectReference: {fileID: 2352967296940310547}
+    - target: {fileID: 6649705077316598558, guid: ad5a8e0120d6ea44bba6b408222c4115, type: 3}
       propertyPath: journalContentText
       value: 
       objectReference: {fileID: 1912638404}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2027004884842395798, guid: ad5a8e0120d6ea44bba6b408222c4115, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2352967296940310547}
   m_SourcePrefab: {fileID: 100100000, guid: ad5a8e0120d6ea44bba6b408222c4115, type: 3}
 --- !u!114 &2352967296940310546 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6649705077316598558, guid: ad5a8e0120d6ea44bba6b408222c4115, type: 3}
   m_PrefabInstance: {fileID: 2352967296940310545}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 772485619}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d40f7604e8d3d334d88a66df85f5c362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::JournalController
+--- !u!114 &2352967296940310547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 772485619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d428b9ae9c896409b6aeedb13f1a58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TypewriterEffect
+  charactersPerSecond: 40
 --- !u!1 &2506280877851669079
 GameObject:
   m_ObjectHideFlags: 0
@@ -15698,6 +15723,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 689810148}
     m_Modifications:
+    - target: {fileID: 668830116309114710, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: charactersPerSecond
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
       propertyPath: nameText
       value: 
@@ -15718,6 +15747,10 @@ PrefabInstance:
       propertyPath: playerMovement
       value: 
       objectReference: {fileID: 350891990}
+    - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: typewriterEffect
+      value: 
+      objectReference: {fileID: 6470511153526736925}
     - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
       propertyPath: miniCutsceneImage
       value: 
@@ -15775,6 +15808,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c598606977298a4498e6af5d14680f03, type: 3}
+--- !u!114 &6470511153526736925 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 668830116309114710, guid: c598606977298a4498e6af5d14680f03, type: 3}
+  m_PrefabInstance: {fileID: 6470511153526736924}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d428b9ae9c896409b6aeedb13f1a58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TypewriterEffect
 --- !u!114 &7081575029336553848
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2356256537899207732}
   - component: {fileID: 2141233543454374541}
+  - component: {fileID: 668830116309114710}
   m_Layer: 0
   m_Name: Dialogue Manager
   m_TagString: Untagged
@@ -49,3 +50,18 @@ MonoBehaviour:
   nameText: {fileID: 0}
   dialogueText: {fileID: 0}
   playerMovement: {fileID: 0}
+  miniCutscenePanel: {fileID: 0}
+  miniCutsceneImage: {fileID: 0}
+--- !u!114 &668830116309114710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3349769808710403717}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d428b9ae9c896409b6aeedb13f1a58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TypewriterEffect
+  charactersPerSecond: 30

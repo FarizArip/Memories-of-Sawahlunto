@@ -710,6 +710,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1311182101}
     m_Modifications:
+    - target: {fileID: 668830116309114710, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: charactersPerSecond
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
       propertyPath: nameText
       value: 
@@ -730,6 +734,14 @@ PrefabInstance:
       propertyPath: playerMovement
       value: 
       objectReference: {fileID: 1362164549}
+    - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: typewriterEffect
+      value: 
+      objectReference: {fileID: 912973778}
+    - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: miniCutscenePanel
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 2356256537899207732, guid: c598606977298a4498e6af5d14680f03, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.7016373
@@ -784,6 +796,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2356256537899207732, guid: c598606977298a4498e6af5d14680f03, type: 3}
   m_PrefabInstance: {fileID: 912973776}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &912973778 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 668830116309114710, guid: c598606977298a4498e6af5d14680f03, type: 3}
+  m_PrefabInstance: {fileID: 912973776}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d428b9ae9c896409b6aeedb13f1a58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TypewriterEffect
 --- !u!1 &1311182100
 GameObject:
   m_ObjectHideFlags: 0
@@ -2324,10 +2347,10 @@ SceneRoots:
   m_Roots:
   - {fileID: 1493162361}
   - {fileID: 1362164547}
-  - {fileID: 79753465}
   - {fileID: 1311182101}
   - {fileID: 799414803}
   - {fileID: 1995754345}
+  - {fileID: 79753465}
   - {fileID: 404553485}
   - {fileID: 654595247}
   - {fileID: 182493501}

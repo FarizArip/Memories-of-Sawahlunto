@@ -134,7 +134,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1119590573313699103, guid: 4bb4a16970fffcb43a3f4943daa318c8, type: 3}
       propertyPath: m_Name
-      value: StoryCutscene Manager (1)
+      value: StoryCutscene Manager - Hub
       objectReference: {fileID: 0}
     - target: {fileID: 4748546394582331711, guid: 4bb4a16970fffcb43a3f4943daa318c8, type: 3}
       propertyPath: nameText
@@ -156,6 +156,10 @@ PrefabInstance:
       propertyPath: backgroundImage
       value: 
       objectReference: {fileID: 116803327}
+    - target: {fileID: 4748546394582331711, guid: 4bb4a16970fffcb43a3f4943daa318c8, type: 3}
+      propertyPath: typewriterEffect
+      value: 
+      objectReference: {fileID: 53964989}
     - target: {fileID: 4748546394582331711, guid: 4bb4a16970fffcb43a3f4943daa318c8, type: 3}
       propertyPath: autoPlayCutsceneID
       value: Prolog
@@ -207,8 +211,29 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1119590573313699103, guid: 4bb4a16970fffcb43a3f4943daa318c8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 53964989}
   m_SourcePrefab: {fileID: 100100000, guid: 4bb4a16970fffcb43a3f4943daa318c8, type: 3}
+--- !u!1 &53964988 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1119590573313699103, guid: 4bb4a16970fffcb43a3f4943daa318c8, type: 3}
+  m_PrefabInstance: {fileID: 53964987}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &53964989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 53964988}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d428b9ae9c896409b6aeedb13f1a58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TypewriterEffect
+  charactersPerSecond: 40
 --- !u!114 &116803327 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6239809885916744586, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
@@ -348,6 +373,7 @@ MonoBehaviour:
   playCutsceneOnStart: 1
   autoPlayCutsceneID: Prolog
   nextSceneName: Hub
+  typewriterEffect: {fileID: 0}
 --- !u!4 &934581895
 Transform:
   m_ObjectHideFlags: 0

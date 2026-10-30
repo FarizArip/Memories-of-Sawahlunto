@@ -1325,6 +1325,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2104333784}
     - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
+      propertyPath: typewriterEffect
+      value: 
+      objectReference: {fileID: 976500040}
+    - target: {fileID: 2141233543454374541, guid: c598606977298a4498e6af5d14680f03, type: 3}
       propertyPath: miniCutsceneImage
       value: 
       objectReference: {fileID: 1497915121}
@@ -1381,6 +1385,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c598606977298a4498e6af5d14680f03, type: 3}
+--- !u!114 &976500040 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 668830116309114710, guid: c598606977298a4498e6af5d14680f03, type: 3}
+  m_PrefabInstance: {fileID: 976500039}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d428b9ae9c896409b6aeedb13f1a58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TypewriterEffect
 --- !u!224 &996948731 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 5759009334496794542, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}

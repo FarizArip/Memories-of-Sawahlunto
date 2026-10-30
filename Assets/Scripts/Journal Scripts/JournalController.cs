@@ -18,6 +18,9 @@ public class JournalController : MonoBehaviour
     [SerializeField] private TMP_Text journalTitleText;
     [SerializeField] private TMP_Text journalContentText;
 
+    [Header("Typewriter")]
+    [SerializeField] private TypewriterEffect typewriterEffect;
+
     public bool IsJournalOpen { get; private set; }
 
     private bool enabledNextActionHere;
@@ -128,6 +131,11 @@ public class JournalController : MonoBehaviour
         journalPanel.SetActive(true);
         IsJournalOpen = true;
 
+        if (typewriterEffect != null)
+        {
+            typewriterEffect.Play(journalContentText);
+        }
+
         if (playerMovement != null)
         {
             playerMovement.SetMovementEnabled(false);
@@ -143,11 +151,20 @@ public class JournalController : MonoBehaviour
         if (!IsJournalOpen)
             return;
 
+        // Jika teks masih mengetik, tampilkan seluruh teks dahulu.
+        if (typewriterEffect != null && typewriterEffect.Skip())
+            return;
+
         CloseJournal();
     }
 
     public void CloseJournal()
     {
+        if (typewriterEffect != null)
+        {
+            typewriterEffect.StopAndShowAll();
+        }
+        
         if (!IsJournalOpen)
             return;
 

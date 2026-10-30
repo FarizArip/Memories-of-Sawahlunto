@@ -15,8 +15,8 @@ MonoBehaviour:
   defaultSpeakerName: Mak Uni
   defaultPortrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
   dialogueLines:
-  - dialogueText: Aduh, muda sekali ini. Tidak biasa saya lihat wajah ini di pasar
-      sini. Siapa nama kamu, Nak?
+  - dialogueText: "Aduh, muda sekali ini. Tidak biasa saya lihat wajah ini di pasar
+      sini. \nSiapa nama kamu, Nak?"
     speakerName: Mak Uni
     portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
   - dialogueText: Nama saya Rian, Mak. Saya diminta Pak Itam ke sini, buat ambil

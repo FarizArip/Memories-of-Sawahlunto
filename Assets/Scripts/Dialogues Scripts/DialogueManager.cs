@@ -20,6 +20,9 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private GameObject miniCutscenePanel;
     [SerializeField] private Image miniCutsceneImage;
 
+    [Header("Typewriter")]
+    [SerializeField] private TypewriterEffect typewriterEffect;
+
     private DialogueData currentDialogue;
     private int currentIndex;
     private Action dialogueFinishedCallback;
@@ -102,6 +105,10 @@ public class DialogueManager : MonoBehaviour
 
         // Jika sedang menampilkan gambar setelah dialog,
         // Next akan berpindah ke gambar berikutnya atau menutup dialog.
+        
+        if (typewriterEffect != null && typewriterEffect.Skip())
+        return;
+        
         if (isAfterDialogueCutsceneActive)
         {
             ShowNextAfterDialogueCutscene();
@@ -154,6 +161,12 @@ public class DialogueManager : MonoBehaviour
 
         // Dialog
         dialogueText.text = line.dialogueText;
+
+        if (typewriterEffect != null)
+        {
+            typewriterEffect.Play(dialogueText);
+        }
+
         UpdateMiniCutsceneForCurrentLine();
     }
 
@@ -270,6 +283,11 @@ public class DialogueManager : MonoBehaviour
 
     private void EndDialogue()
     {
+        if (typewriterEffect != null)
+        {
+            typewriterEffect.StopAndShowAll();
+        }
+
         if (miniCutscenePanel != null)
             miniCutscenePanel.SetActive(false);
 
