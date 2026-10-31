@@ -43,4 +43,21 @@ MonoBehaviour:
       Pasar ini sudah berubah, tapi rasa ributnya, masih serupa.
     speakerName: Mak Uni
     portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
-  miniCutscenes: []
+  - dialogueText: Ini buat kamu, coba lah.
+    speakerName: Mak Uni
+    portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
+  - dialogueText: 'Tidak biasa saya kasih gratis ke sembarang orang. Tapi karena
+      kamu sudah membantu Pak Itam lain ceritanya. '
+    speakerName: Mak Uni
+    portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
+  - dialogueText: Wah, makasih banyak, Mak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Sama-sama, nak Rian.
+    speakerName: Mak Uni
+    portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
+  miniCutscenes:
+  - image: {fileID: 21300000, guid: 81921e8eb8eddb6418f51b10f227e593, type: 3}
+    displayMode: 0
+    startLineIndex: 7
+    endLineIndex: 10

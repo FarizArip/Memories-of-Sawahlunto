@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 71ef7133a4c521541b3d9789a452b82c
+guid: 525b78be8868f8747b4dc4aad103f268
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2456120887474264766
-    second: Booth Buah_0
+      213: 6369634215574732203
+    second: FotoJuruMasak_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Booth Buah_0
+      name: FotoJuruMasak_0
       rect:
         serializedVersion: 2
-        x: 215
-        y: 42
-        width: 710
-        height: 503
+        x: 1
+        y: 11
+        width: 62
+        height: 42
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 245eda0e01b1aedd0800000000000000
-      internalID: -2456120887474264766
+      spriteID: bad7180429c756850800000000000000
+      internalID: 6369634215574732203
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Booth Buah_0: -2456120887474264766
+      FotoJuruMasak_0: 6369634215574732203
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

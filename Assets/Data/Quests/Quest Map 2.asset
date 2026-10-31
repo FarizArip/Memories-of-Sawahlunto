@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: Quest Map 2
   m_EditorClassIdentifier: Assembly-CSharp::QuestData
   questID: MAP_2
-  questTitle: Testingajah
-  description: Ceritanya testing ajah buat save manager
+  questTitle: Kunjungi Museum Goedang Ransoem
+  description: Testing untuk save manager
   objectives:
   - objectiveID: PakItam-Quest2
     objectiveDescription: Laporan ke Pak Itam dan menerima quest selanjutnya
     objectiveType: 0
-    targetID: Pak Itam NPC
+    targetID: Pak Itam NPC_MAP-2
   - objectiveID: Pak-Fikri-1
     objectiveDescription: Bertemu Pak Fikri di museum Goedang Ransoem
     objectiveType: 0
-    targetID: Pak FIkri NPC
+    targetID: Pak FIkri NPC-Opening

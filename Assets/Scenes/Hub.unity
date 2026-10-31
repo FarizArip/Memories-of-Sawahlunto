@@ -735,12 +735,12 @@ MonoBehaviour:
     startsQuestAfterDialogue: 1
     questIDToStart: MAP_1
     countsAsQuestObjective: 1
-    questTargetID: Pak Itam NPC
+    questTargetID: Pak Itam NPC_MAP-1
   - dialogueData: {fileID: 11400000, guid: 85eeb6d6a06c5ca48bef1cc5d2eb40ed, type: 2}
     startsQuestAfterDialogue: 1
     questIDToStart: MAP_2
     countsAsQuestObjective: 1
-    questTargetID: Pak Itam NPC
+    questTargetID: Pak Itam NPC_MAP-2
 --- !u!114 &683678267
 MonoBehaviour:
   m_ObjectHideFlags: 0

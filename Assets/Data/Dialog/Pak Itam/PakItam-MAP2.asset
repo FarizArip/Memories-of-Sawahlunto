@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
+  m_Name: PakItam-MAP2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultSpeakerName: Pak Itam
+  defaultPortrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  dialogueLines:
+  - dialogueText: Aduh... masih serupa sekali dengan dulu. Cuma... sudah tidak ada
+      lagi anak saya di sana.
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Saya ketemu Mak Uni di sana, Pak. Katanya dulu Bapak sering ketawa
+      lihat Bapak punya anak main sama kerbau lepas.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Mak Uni... masih di sana ya dia? Sudah lama sekali saya tidak jumpa.
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Masih, Pak. Malah tadi saya dikasih kue gratis, katanya karena
+      saya kenal Bapak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}

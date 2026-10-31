@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 39ae1d3878392af44ab997e44990e586
+guid: b6f643df1307e23498d1c7d9f8a58daf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2328762515504352657
-    second: Booth kecil_0
+      213: 3807459415442217548
+    second: KartuRansum_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Booth kecil_0
+      name: KartuRansum_0
       rect:
         serializedVersion: 2
-        x: 141
-        y: 56
-        width: 798
-        height: 968
+        x: 6
+        y: 1
+        width: 51
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 19dc1e66b2d615020800000000000000
-      internalID: 2328762515504352657
+      spriteID: c4a56226a20d6d430800000000000000
+      internalID: 3807459415442217548
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Booth kecil_0: 2328762515504352657
+      KartuRansum_0: 3807459415442217548
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -20,7 +20,7 @@ MonoBehaviour:
   - objectiveID: PakItam-Quest1
     objectiveDescription: Berbicara dengan Pak Itam untuk menerima quest
     objectiveType: 0
-    targetID: Pak Itam NPC
+    targetID: Pak Itam NPC_MAP-1
   - objectiveID: NPC_Interaction_1
     objectiveDescription: Berinteraksi dengan Mak Uni
     objectiveType: 0
