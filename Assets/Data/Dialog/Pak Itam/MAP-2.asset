@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
-  m_Name: PakItam-MAP2
+  m_Name: MAP-2
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   defaultSpeakerName: Pak Itam
   defaultPortrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}

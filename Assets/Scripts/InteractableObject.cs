@@ -12,6 +12,8 @@ public class InteractableObject : MonoBehaviour
     private PuzzleInteractable puzzleInteractable;
     private HazardSequenceTrigger hazardSequenceTrigger;
     private StoryCutsceneTrigger storyCutsceneTrigger;
+    private MuseumEntrance museumEntrance;
+    private FindObjectTrigger findObjectTrigger;
 
     private void Awake()
     {
@@ -19,6 +21,8 @@ public class InteractableObject : MonoBehaviour
         puzzleInteractable = GetComponent<PuzzleInteractable>();
         hazardSequenceTrigger = GetComponent<HazardSequenceTrigger>();
         storyCutsceneTrigger = GetComponent<StoryCutsceneTrigger>();
+        museumEntrance = GetComponent<MuseumEntrance>();
+        findObjectTrigger = GetComponent<FindObjectTrigger>();
     }
 
     private void Start()
@@ -69,6 +73,16 @@ public class InteractableObject : MonoBehaviour
                 hazardSequenceTrigger.PrepareHazardSequence();
             }
 
+            if (museumEntrance != null)
+            {
+                museumEntrance.PrepareMuseumEntrance();
+            }
+
+            if (findObjectTrigger != null)
+            {
+                findObjectTrigger.PrepareHiddenObject();
+            }
+            
             npcDialogue.StartNPCDialogue();
             return;
         }

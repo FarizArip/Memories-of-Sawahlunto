@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: 579f54af854b89f40a54246be33a66d2
+guid: 1dce7ecce52c6704ab015a39b43696c3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1427350007581615205
-    second: CentongNasi_BW_0
+      213: -4793067966310467591
+    second: CheckCPS 1_0
+  - first:
+      213: 2739589264017127725
+    second: CheckCPS 1_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +40,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -46,7 +49,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -100,13 +103,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CentongNasi_BW_0
+      name: CheckCPS 1_0
       rect:
         serializedVersion: 2
-        x: 1
+        x: 0
         y: 0
-        width: 62
-        height: 64
+        width: 21
+        height: 20
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +118,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b9b52f30bb8013ce0800000000000000
-      internalID: -1427350007581615205
+      spriteID: 9f7b2c3541a9b7db0800000000000000
+      internalID: -4793067966310467591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckCPS 1_1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29f630bbe9f40620800000000000000
+      internalID: 2739589264017127725
       vertices: []
       indices: 
       edges: []
@@ -125,7 +150,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +160,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CentongNasi_BW_0: -1427350007581615205
+      CheckCPS 1_0: -4793067966310467591
+      CheckCPS 1_1: 2739589264017127725
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -29,7 +29,7 @@ MonoBehaviour:
     portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
   - dialogueText: Beneran, Mak? Pak Itam sering cerita soal pasar ini, tapi nggak
       pernah detail siapa aja temannya dulu.
-    speakerName: RIan
+    speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: Dia dulu paling suka tertawa kalau lihat anaknya main sama kerbau
       lepas. Aduh, tiap hari ributnya, tapi lucu.

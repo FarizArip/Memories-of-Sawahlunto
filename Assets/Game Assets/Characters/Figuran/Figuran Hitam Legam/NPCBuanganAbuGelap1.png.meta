@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 5a1d75a311cf59d4bb2e7439ea8076be
+guid: 7fe59676e4ede274c8cb2d19e8a55825
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1958676783162264248
-    second: PlayButton_0
-  - first:
-      213: 7928353779462949069
-    second: PlayButton_1
-  - first:
-      213: -3248335609562203678
-    second: PlayButton_2
+      213: -2455865147965088328
+    second: NPCBuanganAbuGelap1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -106,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PlayButton_0
+      name: NPCBuanganAbuGelap1_0
       rect:
         serializedVersion: 2
-        x: 47
-        y: 65
-        width: 213
-        height: 57
+        x: 22
+        y: 0
+        width: 27
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -121,52 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 845fecdd7d161d4e0800000000000000
-      internalID: -1958676783162264248
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PlayButton_1
-      rect:
-        serializedVersion: 2
-        x: 367
-        y: 65
-        width: 213
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dc8c38691cb270e60800000000000000
-      internalID: 7928353779462949069
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PlayButton_2
-      rect:
-        serializedVersion: 2
-        x: 687
-        y: 65
-        width: 213
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2e9fac839f79be2d0800000000000000
-      internalID: -3248335609562203678
+      spriteID: 8bd574fd8a30bedd0800000000000000
+      internalID: -2455865147965088328
       vertices: []
       indices: 
       edges: []
@@ -175,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -185,9 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PlayButton_0: -1958676783162264248
-      PlayButton_1: 7928353779462949069
-      PlayButton_2: -3248335609562203678
+      NPCBuanganAbuGelap1_0: -2455865147965088328
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
