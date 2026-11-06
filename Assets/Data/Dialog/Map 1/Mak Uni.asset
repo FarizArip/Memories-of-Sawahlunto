@@ -57,7 +57,7 @@ MonoBehaviour:
     speakerName: Mak Uni
     portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
   miniCutscenes:
-  - image: {fileID: 21300000, guid: 81921e8eb8eddb6418f51b10f227e593, type: 3}
+  - image: {fileID: 21300000, guid: 3b5adff0a1b8a064981d4cdea953e3c4, type: 3}
     displayMode: 0
     startLineIndex: 7
     endLineIndex: 10

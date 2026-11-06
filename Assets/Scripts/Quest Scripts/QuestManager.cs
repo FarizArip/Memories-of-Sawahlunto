@@ -1,9 +1,10 @@
-
+using System;
 using UnityEngine;
 
 public class QuestManager : MonoBehaviour
 {
     public static QuestManager Instance { get; private set; }
+    public event Action<string> OnObjectiveCompleted;
 
     [Header("Quest Sequence")]
     [Tooltip("Urutkan QuestData dari quest pertama hingga terakhir.")]
@@ -172,6 +173,10 @@ public class QuestManager : MonoBehaviour
         }
 
         SaveManager.Instance.SaveProgress();
+
+        // Memberitahu sistem lain bahwa objective selesai.
+        OnObjectiveCompleted?.Invoke(objectiveID);
+        
         return true;
     }
 

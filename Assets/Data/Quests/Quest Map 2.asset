@@ -24,3 +24,7 @@ MonoBehaviour:
     objectiveDescription: Bertemu Pak Fikri di museum Goedang Ransoem
     objectiveType: 0
     targetID: Pak FIkri NPC-Opening
+  - objectiveID: Find-Object-1
+    objectiveDescription: Mencari barang yang tersembunyi
+    objectiveType: 3
+    targetID: Find-Object-Ransum

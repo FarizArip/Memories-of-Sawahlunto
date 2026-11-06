@@ -30,3 +30,40 @@ MonoBehaviour:
       saya kenal Bapak.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Terima kasih, nak Rian. Sebetulnya ini baru tempat pertama. masih
+      ada yang lain lagi, kalau kamu tidak keberatan.
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Nggak masalah, Pak. Ke tempat mana lagi?
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Ada dua museum. Ada cerita dan sejarah lain disana. Agak berbeda
+      dengan pasar yang kamu datangi sebelumnya.
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Museum itu memajang benda-benda bersejarah yang saya ingat betul.
+      Saya penasaran bagaimana kondisinya sekarang?
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Baik pak, saya selanjutnya akan berangkat ke sana.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Terima kasih, nak Rian. Tetap jaga diri dan hati-hati di jalan.
+    speakerName: Pak Itam
+    portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
+  - dialogueText: Baik pak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  miniCutscenes:
+  - image: {fileID: 21300000, guid: 8501acd25629f1e44bd5cc599cfbc96c, type: 3}
+    displayMode: 0
+    startLineIndex: 0
+    endLineIndex: 3
+  - image: {fileID: 21300000, guid: 3201e1de730f72c4bb3cc4057dfdfc9f, type: 3}
+    displayMode: 0
+    startLineIndex: 4
+    endLineIndex: 8
+  - image: {fileID: 21300000, guid: 6af9a3e5c52ee5740bbfb75586805214, type: 3}
+    displayMode: 0
+    startLineIndex: 9
+    endLineIndex: 10

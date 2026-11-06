@@ -47,7 +47,7 @@ MonoBehaviour:
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   miniCutscenes:
-  - image: {fileID: 21300000, guid: 8257d56d8606198499890f76137a941d, type: 3}
+  - image: {fileID: 21300000, guid: da144fcba7bb2d842911df2eeeee520e, type: 3}
     displayMode: 0
     startLineIndex: 2
     endLineIndex: 4

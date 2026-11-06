@@ -15,6 +15,9 @@ public class FindObjectController : MonoBehaviour
     [Header("Player")]
     [SerializeField] private PlayerMovement playerMovement;
 
+    [Header("Quest Integration")]
+    [SerializeField] private string objectiveID = "";
+
     private int foundItems = 0;
     private bool puzzleCompleted = false;
     private Coroutine movementLockRoutine;
@@ -48,6 +51,27 @@ public class FindObjectController : MonoBehaviour
         {
             puzzleCompleted = true;
 
+            // Menyelesaikan Objective Hidden Object
+            if (QuestManager.Instance != null)
+            {
+                bool objectiveCompleted =
+                    QuestManager.Instance.CompleteObjective(objectiveID);
+
+                if (objectiveCompleted)
+                {
+                    Debug.Log("Objective berhasil diselesaikan: " + objectiveID);
+                }
+                else
+                {
+                    Debug.LogWarning(
+                        "Objective gagal diselesaikan: " + objectiveID
+                    );
+                }
+            }
+            else
+            {
+                Debug.LogWarning("QuestManager belum tersedia!");
+            }
             // Menyembunyikan UI pencarian
             if (searchArea != null)
                 searchArea.SetActive(false);

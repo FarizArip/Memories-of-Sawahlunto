@@ -9,15 +9,19 @@ public class PlayerMovement : MonoBehaviour
 
     private Rigidbody2D rb;
     private PlayerInputActions inputActions;
+    private Animator animator;
 
     private Vector2 moveInput;
     private bool isGrounded;
     private bool movementEnabled = true;
+    private SpriteRenderer spriteRenderer;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         inputActions = new PlayerInputActions();
+        animator = GetComponent<Animator>();
+        spriteRenderer = GetComponentInChildren<SpriteRenderer>();
     }
 
     private void OnEnable()
@@ -41,6 +45,17 @@ public class PlayerMovement : MonoBehaviour
             moveInput = Vector2.zero;
             return;
         }
+
+        if (moveInput.x > 0.01f)
+        {
+            spriteRenderer.flipX = false;
+        }
+        else if (moveInput.x < -0.01f)
+        {
+            spriteRenderer.flipX = true;
+        }
+
+        animator.SetBool("IsMoving", Mathf.Abs(moveInput.x) > 0.01f);
     }
 
     private void FixedUpdate()
