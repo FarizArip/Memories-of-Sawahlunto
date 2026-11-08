@@ -89,6 +89,24 @@ public class MuseumEntrance : MonoBehaviour
             interiorSpawnPoint.position
         );
 
+        // Simpan status bahwa Player sudah memasuki museum.
+        if (SaveManager.Instance != null &&
+            SaveManager.Instance.CurrentData != null)
+        {
+            SaveManager.Instance.CurrentData.hasEnteredMuseum = true;
+
+            SaveManager.Instance.SaveProgress();
+
+            Debug.Log("Status kunjungan museum berhasil disimpan!");
+        }
+        else
+        {
+            Debug.LogWarning(
+                "SaveManager atau SaveData belum tersedia!",
+                this
+            );
+        }
+
         Debug.Log(
             "Player berhasil memasuki interior museum!"
         );

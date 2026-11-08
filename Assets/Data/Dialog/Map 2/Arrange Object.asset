@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
+  m_Name: Arrange Object
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultSpeakerName: Pak Fikri
+  defaultPortrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
+  dialogueLines:
+  - dialogueText: Gimana nak Rian? Apa kamu berhasil menemukan semuanya?
+    speakerName: Pak Fikri
+    portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
+  - dialogueText: Sudah pak, saya berhasil menemukan semuanya.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Saya juga menemukan kartu logam ini yang ada ukiran namanya, apakah
+      benar ini Kartu Ransum?
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Benar sekali. Terima kasih banyak nak Rian, saya sangat terbantu.
+    speakerName: Pak Fikri
+    portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
+  miniCutscenes: []

@@ -28,3 +28,15 @@ MonoBehaviour:
     objectiveDescription: Mencari barang yang tersembunyi
     objectiveType: 3
     targetID: Find-Object-Ransum
+  - objectiveID: Object-Found
+    objectiveDescription: Laporan ke Pak Fikri sudah menemukan barang bersejarah
+    objectiveType: 0
+    targetID: Object-Found-Ransum
+  - objectiveID: Arrange-Object
+    objectiveDescription: Meletakkan barang di tempatnya
+    objectiveType: 3
+    targetID: Arrange-Object-Ransum
+  - objectiveID: Pak-Fikri-2
+    objectiveDescription: Meletakkan barang di tempatnya
+    objectiveType: 0
+    targetID: Pak FIkri-Closing

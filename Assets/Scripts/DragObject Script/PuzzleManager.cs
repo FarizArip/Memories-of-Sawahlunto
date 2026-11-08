@@ -17,6 +17,9 @@ public class PuzzleManager : MonoBehaviour
     [SerializeField] private int totalObjects = 3;
     [SerializeField] private float completeDelay = 3f;
 
+    [Header("Quest Integration")]
+    [SerializeField] private string objectiveID = "";
+
     private int correctObjects;
     private bool puzzleActive;
 
@@ -71,12 +74,36 @@ public class PuzzleManager : MonoBehaviour
     {
         puzzleActive = false;
 
-        puzzleContent.SetActive(false);
+        puzzleContent.SetActive(true);
         puzzleCompletePanel.SetActive(true);
 
         if (currentPuzzle != null)
         {
             currentPuzzle.CompletePuzzle();
+        }
+
+        // Quest Integration
+        if (QuestManager.Instance != null)
+        {
+            bool objectiveCompleted =
+                QuestManager.Instance.CompleteObjective(objectiveID);
+
+            if (objectiveCompleted)
+            {
+                Debug.Log(
+                    "Objective berhasil diselesaikan: " + objectiveID
+                );
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "Objective gagal diselesaikan: " + objectiveID
+                );
+            }
+        }
+        else
+        {
+            Debug.LogWarning("QuestManager belum tersedia!");
         }
 
         StartCoroutine(ClosePuzzleAfterDelay());

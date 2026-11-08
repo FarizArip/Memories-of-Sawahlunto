@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class PuzzleInteractable : MonoBehaviour
 {
+    private InteractableObject interactableObject;
     private bool puzzleCompleted = false;
 
     private PuzzleManager puzzleManager;
@@ -13,7 +14,7 @@ public class PuzzleInteractable : MonoBehaviour
 
     public void StartPuzzle()
     {
-        Debug.Log("START PUZZLE TERPANGGIL");
+        // Debug.Log("START PUZZLE TERPANGGIL");
 
         if (puzzleCompleted)
             return;
@@ -24,7 +25,7 @@ public class PuzzleInteractable : MonoBehaviour
             return;
         }
 
-        Debug.Log("PUZZLE MANAGER DITEMUKAN");
+        // Debug.Log("PUZZLE MANAGER DITEMUKAN");
 
         puzzleManager.StartPuzzle(this);
     }
@@ -33,4 +34,5 @@ public class PuzzleInteractable : MonoBehaviour
     {
         puzzleCompleted = true;
     }
+
 }

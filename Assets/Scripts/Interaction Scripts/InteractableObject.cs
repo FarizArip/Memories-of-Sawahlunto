@@ -5,15 +5,14 @@ public class InteractableObject : MonoBehaviour
     [Header("Interaction")]
     [SerializeField] private GameObject interactionIndicator;
 
-    [Header("Photo Gallery")]
-    [SerializeField] private PhotoGalleryController photoGalleryController;
-
     private NPCDialogue npcDialogue;
     private PuzzleInteractable puzzleInteractable;
     private HazardSequenceTrigger hazardSequenceTrigger;
     private StoryCutsceneTrigger storyCutsceneTrigger;
     private MuseumEntrance museumEntrance;
     private FindObjectTrigger findObjectTrigger;
+    private PhotoGalleryInteractable photoGalleryInteractable;
+    
 
     private void Awake()
     {
@@ -23,6 +22,7 @@ public class InteractableObject : MonoBehaviour
         storyCutsceneTrigger = GetComponent<StoryCutsceneTrigger>();
         museumEntrance = GetComponent<MuseumEntrance>();
         findObjectTrigger = GetComponent<FindObjectTrigger>();
+        photoGalleryInteractable = GetComponent<PhotoGalleryInteractable>();
     }
 
     private void Start()
@@ -46,10 +46,10 @@ public class InteractableObject : MonoBehaviour
 
         // Jika objek ini adalah galeri foto,
         // buka UI galeri dan hentikan proses interaksi lainnya.
-        if (photoGalleryController != null)
+        if (photoGalleryInteractable != null)
         {
             HideInteractionIndicator();
-            photoGalleryController.OpenGallery();
+            photoGalleryInteractable.Interact();
             return;
         }
 

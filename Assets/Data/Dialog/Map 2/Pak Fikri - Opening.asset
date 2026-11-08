@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
-  m_Name: Pak Fikri
+  m_Name: Pak Fikri - Opening
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   defaultSpeakerName: Pak Fikri
   defaultPortrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
@@ -26,19 +26,19 @@ MonoBehaviour:
       dan mengambil foto museum ini. '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Wah, Pak Itam? Dia itu dulunya rekan saya disini sampai akhirnya
-      dia merantau ke luar kota. Namun 20 tahun lalu kembali lagi kesini. '
-    speakerName: Pak Fikri
-    portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
-  - dialogueText: 'Ruangan ini sebenarnya sudah lama tidak dirawat rapi, banyak barang
+  - dialogueText: 'Museum ini sebenarnya sudah lama tidak dirawat, banyak barang
       sudah berserakan dan tidak tersusun rapi di tempatnya lagi. '
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   - dialogueText: 'Kebetulan, Pak. Pak Itam cerita ke saya kalau dulu ada beberapa
-      barang di sini yang dia ingat betul. Boleh saya coba cari sekalian? '
+      barang bersejarah yang pernah dipajang di sini yang dia ingat betul. Boleh
+      saya coba carikan sekalian? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Ya boleh saja. Coba carilah, semoga masih ada disini ya barang-barangnya
-      yang dicari oleh Pak Itam.
+  - dialogueText: Tentu boleh, saya akan sangat terbantu. Ayo kita masuk dulu.
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
+  - dialogueText: Baik, pak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  miniCutscenes: []

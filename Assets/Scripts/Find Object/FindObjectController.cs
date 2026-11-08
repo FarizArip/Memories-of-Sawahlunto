@@ -72,15 +72,16 @@ public class FindObjectController : MonoBehaviour
             {
                 Debug.LogWarning("QuestManager belum tersedia!");
             }
+
             // Menyembunyikan UI pencarian
-            if (searchArea != null)
-                searchArea.SetActive(false);
+            // if (searchArea != null)
+            //     searchArea.SetActive(false);
 
-            if (targetListPanel != null)
-                targetListPanel.SetActive(false);
+            // if (targetListPanel != null)
+            //     targetListPanel.SetActive(false);
 
-            if (FindObjectPanel != null)
-                FindObjectPanel.SetActive(false);
+            // if (FindObjectPanel != null)
+            //     FindObjectPanel.SetActive(false);
 
             // Menampilkan Finish Panel
             if (finishPanel != null)
