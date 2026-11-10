@@ -16,10 +16,32 @@ MonoBehaviour:
   defaultPortrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   dialogueLines:
   - dialogueText: Terima kasih banyak, nak Rian. Berkat bantuanmu kelima barang bersejarah
-      di museum ini bisa ditemukan.
+      di museum ini bisa ditemukan dan dipajang pada tempatnya lagi.
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   - dialogueText: Sama-sama pak
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Setelah dari sini kamu lanjut ke tempat mana lagi?
+    speakerName: Pak Fikri
+    portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
+  - dialogueText: 'Selanjutnya saya juga diminta Pak Itam untuk mengunjungi Museum
+      Kereta Api pak, katanya tidak jauh dari Museum Gudang Ransum ini. '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Betul, kamu bisa mengikuti jalan ini saja untuk ke sana. Saat kamu
+      sampai di Museum Kereta Api, coba temui Uda Pras. Biasanya dia berjaga di area
+      peron bagian dalam.
+    speakerName: Pak Fikri
+    portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
+  - dialogueText: Kebetulan dia juga teman lama Pak Itam, kamu bisa bertanya pada
+      dia soal sejarah selama disana.
+    speakerName: Pak Fikri
+    portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
+  - dialogueText: Baik, Pak. Terima kasih banyak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Sama-sama nak Rian. Hati-hati di jalan.
+    speakerName: Pak Fikri
+    portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   miniCutscenes: []

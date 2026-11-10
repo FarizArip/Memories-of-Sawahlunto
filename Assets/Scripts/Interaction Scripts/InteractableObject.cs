@@ -12,6 +12,7 @@ public class InteractableObject : MonoBehaviour
     private MuseumEntrance museumEntrance;
     private FindObjectTrigger findObjectTrigger;
     private PhotoGalleryInteractable photoGalleryInteractable;
+    private PhotoZoneUnlockTrigger photoZoneUnlockTrigger;
     
 
     private void Awake()
@@ -23,6 +24,7 @@ public class InteractableObject : MonoBehaviour
         museumEntrance = GetComponent<MuseumEntrance>();
         findObjectTrigger = GetComponent<FindObjectTrigger>();
         photoGalleryInteractable = GetComponent<PhotoGalleryInteractable>();
+        photoZoneUnlockTrigger = GetComponent<PhotoZoneUnlockTrigger>();
     }
 
     private void Start()
@@ -83,6 +85,13 @@ public class InteractableObject : MonoBehaviour
                 findObjectTrigger.PrepareHiddenObject();
             }
             
+           if (photoZoneUnlockTrigger != null)
+            {
+                Debug.Log("Memanggil PreparePhotoZoneUnlock!");
+
+                photoZoneUnlockTrigger.PreparePhotoZoneUnlock();
+            }
+
             npcDialogue.StartNPCDialogue();
             return;
         }

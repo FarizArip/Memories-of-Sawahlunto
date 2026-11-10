@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
@@ -22,6 +23,7 @@ public class JournalController : MonoBehaviour
     [SerializeField] private TypewriterEffect typewriterEffect;
 
     public bool IsJournalOpen { get; private set; }
+    public event Action OnJournalClosed;
 
     private bool enabledNextActionHere;
     private bool playerMovementLockedByJournal;
@@ -178,6 +180,9 @@ public class JournalController : MonoBehaviour
         RestorePlayerMovement();
 
         Debug.Log("Jurnal ditutup.");
+
+        // Memberitahu sistem lain bahwa jurnal telah ditutup.
+        OnJournalClosed?.Invoke();
     }
 
     private void RestorePlayerMovement()

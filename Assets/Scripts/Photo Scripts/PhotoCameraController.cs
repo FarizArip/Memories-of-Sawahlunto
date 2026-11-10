@@ -478,7 +478,6 @@ public class PhotoCameraController : MonoBehaviour
             if (photoZoneToDisable != null)
             {
                 SetPhotoZonePresence(photoZoneToDisable, false);
-                photoZoneToDisable.gameObject.SetActive(false);
             }
             else
             {
@@ -641,5 +640,26 @@ public class PhotoCameraController : MonoBehaviour
 
         Time.timeScale = previousTimeScale;
         hasPausedTimeScale = false;
+    }
+
+    public void DisablePhotoZoneAfterJournal()
+    {
+        if (photoZoneToDisable == null)
+        {
+            Debug.LogWarning(
+                "Photo Zone To Disable belum dihubungkan.",
+                this
+            );
+            return;
+        }
+
+        SetPhotoZonePresence(photoZoneToDisable, false);
+
+        photoZoneToDisable.gameObject.SetActive(false);
+
+        Debug.Log(
+            "Photo Zone dinonaktifkan setelah monolog selesai.",
+            this
+        );
     }
 }

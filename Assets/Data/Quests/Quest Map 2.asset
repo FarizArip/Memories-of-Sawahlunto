@@ -23,7 +23,7 @@ MonoBehaviour:
   - objectiveID: Pak-Fikri-1
     objectiveDescription: Bertemu Pak Fikri di museum Goedang Ransoem
     objectiveType: 0
-    targetID: Pak FIkri NPC-Opening
+    targetID: Pak FIkri-Opening
   - objectiveID: Find-Object-1
     objectiveDescription: Mencari barang yang tersembunyi
     objectiveType: 3
@@ -36,7 +36,15 @@ MonoBehaviour:
     objectiveDescription: Meletakkan barang di tempatnya
     objectiveType: 3
     targetID: Arrange-Object-Ransum
+  - objectiveID: Photo-Map2-1
+    objectiveDescription: Memotret foto vitrin museum goedang ransoem
+    objectiveType: 2
+    targetID: Photo-Goedang-Ransoem
   - objectiveID: Pak-Fikri-2
-    objectiveDescription: Meletakkan barang di tempatnya
+    objectiveDescription: Laporan pada pak fikri
     objectiveType: 0
-    targetID: Pak FIkri-Closing
+    targetID: Pak Fikri-Exit
+  - objectiveID: Pak-Fikri-3
+    objectiveDescription: Berpamitan dengan pak fikri
+    objectiveType: 0
+    targetID: Pak Fikri-Closing
