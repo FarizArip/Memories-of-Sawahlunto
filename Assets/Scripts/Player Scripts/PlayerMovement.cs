@@ -43,6 +43,7 @@ public class PlayerMovement : MonoBehaviour
         if (!movementEnabled)
         {
             moveInput = Vector2.zero;
+            animator.SetBool("IsMoving", false);
             return;
         }
 
@@ -75,15 +76,24 @@ public class PlayerMovement : MonoBehaviour
     private void OnJump(InputAction.CallbackContext context)
     {
         if (!movementEnabled)
-        return;
-        
-        if (!isGrounded)
+        {
             return;
+        }
+
+        if (!isGrounded)
+        {
+            return;
+        }
 
         rb.linearVelocity = new Vector2(
             rb.linearVelocity.x,
             jumpForce
         );
+
+        isGrounded = false;
+
+        animator.SetBool("IsGrounded", false);
+        animator.SetTrigger("Jump");
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -91,6 +101,7 @@ public class PlayerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             isGrounded = true;
+            animator.SetBool("IsGrounded", true);
         }
     }
 
@@ -99,6 +110,7 @@ public class PlayerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             isGrounded = false;
+            animator.SetBool("IsGrounded", false);
         }
     }
 

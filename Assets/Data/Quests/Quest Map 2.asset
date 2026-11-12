@@ -48,3 +48,19 @@ MonoBehaviour:
     objectiveDescription: Berpamitan dengan pak fikri
     objectiveType: 0
     targetID: Pak Fikri-Closing
+  - objectiveID: Rian-Monolog-1
+    objectiveDescription: Berpamitan dengan pak fikri
+    objectiveType: 0
+    targetID: Monolog-1
+  - objectiveID: Find-Object-2
+    objectiveDescription: Berpamitan dengan pak fikri
+    objectiveType: 3
+    targetID: Find-Object-Kereta
+  - objectiveID: Photo-Map2-2
+    objectiveDescription: Berpamitan dengan pak fikri
+    objectiveType: 2
+    targetID: Photo-Museum-Kereta
+  - objectiveID: Uda-Pras-2
+    objectiveDescription: Berpamitan dengan pak fikri
+    objectiveType: 0
+    targetID: Uda-Pras-Dialog-1

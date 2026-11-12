@@ -8,6 +8,7 @@ public class CameraFollow : MonoBehaviour
     [Header("Camera Bounds")]
     [SerializeField] private float leftLimit = -0.2f;
     [SerializeField] private float rightLimit = 0.2f;
+    
 
     [Header("Camera Movement")]
     [SerializeField] private float smoothSpeed = 2f;

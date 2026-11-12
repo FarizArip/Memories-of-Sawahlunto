@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 59786ed11e1f11a4f87e9139b3d264c0
+guid: f3f6617a5d3171b488a4602fefede28d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 9174466020355283561
-    second: Preview Map 1 Storyboard_0
+      213: 1095082161443103247
+    second: Museum Kereta_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Preview Map 1 Storyboard_0
+      name: Museum Kereta_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 1920
-        height: 1080
+        y: 74
+        width: 1932
+        height: 821
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 96a1b23bc30425f70800000000000000
-      internalID: 9174466020355283561
+      spriteID: f02eea08c63823f00800000000000000
+      internalID: 1095082161443103247
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Preview Map 1 Storyboard_0: 9174466020355283561
+      Museum Kereta_0: 1095082161443103247
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
