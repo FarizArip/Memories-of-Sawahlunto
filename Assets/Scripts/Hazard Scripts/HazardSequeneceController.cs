@@ -17,11 +17,15 @@ public class HazardSequenceController : MonoBehaviour
     [SerializeField] private float hazardDuration = 20f;
 
     [Header("Hazard Timer UI")]
+    [SerializeField] private GameObject hazardHUDPanel;
     [SerializeField] private TMP_Text hazardTimerText;
 
     [Header("Gameplay Complete")]
     [SerializeField] private GameObject gameplayCompletePanel;
     [SerializeField] private float gameplayCompleteDelay = 3f;
+
+    [Header("Gameplay Fail")]
+    [SerializeField] private GameObject gameplayFailPanel;
 
     [Header("Quest Integration")]
     [SerializeField] private string hazardObjectiveID = "Hazard_M1_Complete";
@@ -50,11 +54,14 @@ public class HazardSequenceController : MonoBehaviour
             gameplayCompletePanel.SetActive(false);
         }
 
-        // Sembunyikan timer saat hazard belum dimulai
-        if (hazardTimerText != null)
+        // Sembunyikan panel gagal saat scene mulai
+        if (gameplayFailPanel != null)
         {
-            hazardTimerText.gameObject.SetActive(false);
+            gameplayFailPanel.SetActive(false);
         }
+
+        // Sembunyikan seluruh HUD saat hazard belum dimulai
+        SetHazardHUDVisible(false);
     }
 
     private void Start()
@@ -133,12 +140,9 @@ public class HazardSequenceController : MonoBehaviour
             playerMovement.SetMovementEnabled(true);
         }
 
-        // Tampilkan timer
-        if (hazardTimerText != null)
-        {
-            hazardTimerText.gameObject.SetActive(true);
-            UpdateTimerText(hazardDuration);
-        }
+        // Tampilkan HUD
+        SetHazardHUDVisible(true);
+        UpdateTimerText(hazardDuration);
 
         // Mulai hazard
         hazardSpawner.StartSpawning();
@@ -203,10 +207,13 @@ public class HazardSequenceController : MonoBehaviour
             hazardSpawner.StopSpawning();
         }
 
-        // Sembunyikan timer sementara Player respawn
-        if (hazardTimerText != null)
+        // Sembunyikan HUD sementara Player respawn
+        SetHazardHUDVisible(false);
+        
+        // Tampilkan panel gagal
+        if (gameplayFailPanel != null)
         {
-            hazardTimerText.gameObject.SetActive(false);
+            gameplayFailPanel.SetActive(true);
         }
 
         // Mulai proses respawn
@@ -221,6 +228,12 @@ public class HazardSequenceController : MonoBehaviour
         if (!isHazardActive)
             return;
 
+        // Sembunyikan panel gagal setelah respawn selesai
+        if (gameplayFailPanel != null)
+        {
+            gameplayFailPanel.SetActive(false);
+        }
+
         // Hapus hazard lama setelah Player respawn
         if (hazardSpawner != null)
         {
@@ -230,12 +243,9 @@ public class HazardSequenceController : MonoBehaviour
             hazardSpawner.StartSpawning();
         }
 
-        // Tampilkan timer lagi
-        if (hazardTimerText != null)
-        {
-            hazardTimerText.gameObject.SetActive(true);
-            UpdateTimerText(hazardDuration);
-        }
+        // Tampilkan HUD kembali
+        SetHazardHUDVisible(true);
+        UpdateTimerText(hazardDuration);
 
         // Timer kembali dari awal
         StartHazardTimer();
@@ -265,11 +275,8 @@ public class HazardSequenceController : MonoBehaviour
             hazardSpawner.ClearActiveHazards();
         }
 
-        // Sembunyikan timer
-        if (hazardTimerText != null)
-        {
-            hazardTimerText.gameObject.SetActive(false);
-        }
+        // Sembunyikan seluruh HUD
+        SetHazardHUDVisible(false);
 
         // Tampilkan pesan gameplay selesai
         gameplayCompleteCoroutine = StartCoroutine(GameplayCompleteRoutine());
@@ -333,5 +340,20 @@ public class HazardSequenceController : MonoBehaviour
         int totalSeconds = Mathf.CeilToInt(Mathf.Max(remainingTime, 0f));
 
         hazardTimerText.text = totalSeconds.ToString();
+    }
+
+    private void SetHazardHUDVisible(bool isVisible)
+    {
+        if (hazardHUDPanel != null)
+        {
+            hazardHUDPanel.SetActive(isVisible);
+            return;
+        }
+
+        // Fallback jika HUD Panel belum dihubungkan
+        if (hazardTimerText != null)
+        {
+            hazardTimerText.gameObject.SetActive(isVisible);
+        }
     }
 }

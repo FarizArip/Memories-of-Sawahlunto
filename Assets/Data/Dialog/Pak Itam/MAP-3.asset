@@ -10,16 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
-  m_Name: Monolog - Interactable
+  m_Name: MAP-3
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
-  defaultSpeakerName: Rian
-  defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  defaultSpeakerName: Pak Itam
+  defaultPortrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
   dialogueLines:
-  - dialogueText: Wah bahkan suasana dalamnya juga sangat berbeda dari stasiun lain.
+  - dialogueText: 'Testing Dialog '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Kamu ngapain nak. Tumben ada orang lain yang datang ke stasiun
-      yang sudah lama kosong ini.
-    speakerName: Uda Pras
-    portrait: {fileID: 21300000, guid: 9bec55120a2bfba4ba72fc370c7e9d07, type: 3}
+  - dialogueText: Testing Dialog 2
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Testing Dialog 3
+    speakerName: 
+    portrait: {fileID: 0}
   miniCutscenes: []

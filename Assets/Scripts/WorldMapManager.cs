@@ -15,6 +15,8 @@ public class WorldMapController : MonoBehaviour
     [Header("Scene Destination")]
     [SerializeField] private string map1SceneName = "Map1";
     [SerializeField] private string map2SceneName = "Map2";
+    [SerializeField] private string map3SceneName = "Map3";
+    [SerializeField] private string map4SceneName = "Map4";
     [SerializeField] private string HubSceneName = "Hub";
 
     public bool IsMapOpen { get; private set; }
@@ -124,11 +126,6 @@ public class WorldMapController : MonoBehaviour
 
     public void CloseMap()
     {
-        Debug.Log(
-            $"CloseMap terpanggil | ID: {GetInstanceID()}",
-            this
-        );
-        
         if (mapPanel != null)
         {
             mapPanel.SetActive(false);
@@ -144,11 +141,6 @@ public class WorldMapController : MonoBehaviour
 
     public void GoToMap1()
     {
-        Debug.Log(
-            $"GoToMap1 terpanggil | ID: {GetInstanceID()} | IsMapOpen: {IsMapOpen}",
-            this
-        );
-
         if (string.IsNullOrWhiteSpace(map1SceneName))
         {
             Debug.LogError("Nama Scene Map 1 belum diisi.", this);
@@ -171,11 +163,6 @@ public class WorldMapController : MonoBehaviour
 
     public void GoToMap2()
     {
-        Debug.Log(
-            $"GoToMap2 terpanggil | ID: {GetInstanceID()} | IsMapOpen: {IsMapOpen}",
-            this
-        );
-
         if (string.IsNullOrWhiteSpace(map2SceneName))
         {
             Debug.LogError("Nama Scene Map 2 belum diisi.", this);
@@ -196,13 +183,52 @@ public class WorldMapController : MonoBehaviour
         SceneManager.LoadScene(map2SceneName);
     }
 
+    public void GoToMap3()
+    {
+        if (string.IsNullOrWhiteSpace(map3SceneName))
+        {
+            Debug.LogError("Nama Scene Map 3 belum diisi.", this);
+            return;
+        }
+
+        if (!Application.CanStreamedLevelBeLoaded(map3SceneName))
+        {
+            Debug.LogError(
+                "Scene '" + map3SceneName +
+                "' tidak ditemukan atau belum dimasukkan ke Build Profiles.",
+                this
+            );
+
+            return;
+        }
+
+        SceneManager.LoadScene(map3SceneName);
+    }
+
+    public void GoToMap4()
+    {
+        if (string.IsNullOrWhiteSpace(map4SceneName))
+        {
+            Debug.LogError("Nama Scene Map 4 belum diisi.", this);
+            return;
+        }
+
+        if (!Application.CanStreamedLevelBeLoaded(map4SceneName))
+        {
+            Debug.LogError(
+                "Scene '" + map4SceneName +
+                "' tidak ditemukan atau belum dimasukkan ke Build Profiles.",
+                this
+            );
+
+            return;
+        }
+
+        SceneManager.LoadScene(map4SceneName);
+    }
+
     public void GoToHub()
     {
-        Debug.Log(
-            $"GoToHub terpanggil | ID: {GetInstanceID()} | IsMapOpen: {IsMapOpen}",
-            this
-        );
-
         if (string.IsNullOrWhiteSpace(HubSceneName))
         {
             Debug.LogError("Nama Scene Hub belum diisi.", this);

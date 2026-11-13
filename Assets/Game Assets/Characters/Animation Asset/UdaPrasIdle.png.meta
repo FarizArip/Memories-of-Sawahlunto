@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: a5661e67c2a6c3146b0af67c1d230e2d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1917749476969039468
+    second: UdaPrasIdle_0
+  - first:
+      213: 950028153407099578
+    second: UdaPrasIdle_1
+  - first:
+      213: -7488699972062451280
+    second: UdaPrasIdle_2
+  - first:
+      213: 2831502750606947332
+    second: UdaPrasIdle_3
+  - first:
+      213: 2693846254256368217
+    second: UdaPrasIdle_4
+  - first:
+      213: -8818123291958639954
+    second: UdaPrasIdle_5
+  - first:
+      213: -2209828305475222173
+    second: UdaPrasIdle_6
+  - first:
+      213: -2614970203404696380
+    second: UdaPrasIdle_7
+  - first:
+      213: -5231602404549142154
+    second: UdaPrasIdle_8
+  - first:
+      213: 7956894704823248372
+    second: UdaPrasIdle_9
+  - first:
+      213: -822872623631852051
+    second: UdaPrasIdle_10
+  - first:
+      213: 5367659138388747468
+    second: UdaPrasIdle_11
+  - first:
+      213: 1530228525918638982
+    second: UdaPrasIdle_12
+  - first:
+      213: 3790217754882509422
+    second: UdaPrasIdle_13
+  - first:
+      213: 5516902936146548438
+    second: UdaPrasIdle_14
+  - first:
+      213: 6228163266501632282
+    second: UdaPrasIdle_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UdaPrasIdle_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c664ee61df63d9a10800000000000000
+      internalID: 1917749476969039468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab25372729d2f2d00800000000000000
+      internalID: 950028153407099578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b96dbf5d0bc21890800000000000000
+      internalID: -7488699972062451280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_3
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404f77eefb48b4720800000000000000
+      internalID: 2831502750606947332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_4
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95aa77845e6726520800000000000000
+      internalID: 2693846254256368217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_5
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2053d169bbf9580800000000000000
+      internalID: -8818123291958639954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_6
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365cb854ddc1551e0800000000000000
+      internalID: -2209828305475222173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_7
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c405d76472c5bbd0800000000000000
+      internalID: -2614970203404696380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_8
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679d4cec45d9567b0800000000000000
+      internalID: -5231602404549142154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_9
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f52d2c93919c6e60800000000000000
+      internalID: 7956894704823248372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_10
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded970565b19494f0800000000000000
+      internalID: -822872623631852051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_11
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc46a0b1c81cd7a40800000000000000
+      internalID: 5367659138388747468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_12
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683dc80acb67c3510800000000000000
+      internalID: 1530228525918638982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_13
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a862577fe899430800000000000000
+      internalID: 3790217754882509422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_14
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d613599df9ff8c40800000000000000
+      internalID: 5516902936146548438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UdaPrasIdle_15
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 0
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1167fe1e71ee6650800000000000000
+      internalID: 6228163266501632282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UdaPrasIdle_0: 1917749476969039468
+      UdaPrasIdle_1: 950028153407099578
+      UdaPrasIdle_10: -822872623631852051
+      UdaPrasIdle_11: 5367659138388747468
+      UdaPrasIdle_12: 1530228525918638982
+      UdaPrasIdle_13: 3790217754882509422
+      UdaPrasIdle_14: 5516902936146548438
+      UdaPrasIdle_15: 6228163266501632282
+      UdaPrasIdle_2: -7488699972062451280
+      UdaPrasIdle_3: 2831502750606947332
+      UdaPrasIdle_4: 2693846254256368217
+      UdaPrasIdle_5: -8818123291958639954
+      UdaPrasIdle_6: -2209828305475222173
+      UdaPrasIdle_7: -2614970203404696380
+      UdaPrasIdle_8: -5231602404549142154
+      UdaPrasIdle_9: 7956894704823248372
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

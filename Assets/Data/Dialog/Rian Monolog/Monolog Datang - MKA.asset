@@ -10,20 +10,20 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
-  m_Name: Monolog Entrance
+  m_Name: Monolog Datang - MKA
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   defaultSpeakerName: Rian
   defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   dialogueLines:
-  - dialogueText: Wah, ternyata ini museum kereta. Beneran tidak terlalu jauh dari
-      Museum Gudang Ransum.
+  - dialogueText: Wah, ternyata ini Museum Kereta Api, kelihatannya kayak stasium
+      kereta tapi gaya bangunannya seperti zaman belanda
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Bentuk gedungnya kelihatan sangat tua seperti masih zaman belanda. '
+  - dialogueText: Jaraknya juga tidak terlalu jauh dari Museum Goedang Ransoem tadi.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Kata Pak Fikri biasanya ada Uda Pras yang berjaga disini, mungkin
-      dia ada di dalam.
+  - dialogueText: Kata Pak Fikri biasanya ada Pak Uda Pras yang berjaga disini. Mungkin
+      dia ada di dalam, lebih baik aku segera masuk.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

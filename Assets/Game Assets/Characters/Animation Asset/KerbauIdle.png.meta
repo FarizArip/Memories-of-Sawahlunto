@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 4d6fd902a6dc8d1458d32fed41e85357
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3209140059339541392
+    second: KerbauIdle_0
+  - first:
+      213: -6690166084011143306
+    second: KerbauIdle_1
+  - first:
+      213: -5817737025675393133
+    second: KerbauIdle_2
+  - first:
+      213: 4150523117820397035
+    second: KerbauIdle_3
+  - first:
+      213: 621663574770102037
+    second: KerbauIdle_4
+  - first:
+      213: -2889003091511777819
+    second: KerbauIdle_5
+  - first:
+      213: -845372172190866403
+    second: KerbauIdle_6
+  - first:
+      213: 8651523306144472994
+    second: KerbauIdle_7
+  - first:
+      213: 8993360183005780210
+    second: KerbauIdle_8
+  - first:
+      213: 2183728087468425076
+    second: KerbauIdle_9
+  - first:
+      213: -8397871072062170638
+    second: KerbauIdle_10
+  - first:
+      213: 8513236010048458350
+    second: KerbauIdle_11
+  - first:
+      213: 5850192410775748490
+    second: KerbauIdle_12
+  - first:
+      213: -5019458296672290762
+    second: KerbauIdle_13
+  - first:
+      213: 3262950461312096
+    second: KerbauIdle_14
+  - first:
+      213: 7442905698794088139
+    second: KerbauIdle_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KerbauIdle_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07437986e18d673d0800000000000000
+      internalID: -3209140059339541392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_1
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 2
+        width: 70
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f46228461c723a0800000000000000
+      internalID: -6690166084011143306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_2
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2
+        width: 71
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3970bf3bffe334fa0800000000000000
+      internalID: -5817737025675393133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_3
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 2
+        width: 72
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be54bb509ce999930800000000000000
+      internalID: 4150523117820397035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 2
+        width: 72
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fa8ff3ab790a800800000000000000
+      internalID: 621663574770102037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_5
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 2
+        width: 71
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e56f6faef238e7d0800000000000000
+      internalID: -2889003091511777819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_6
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 2
+        width: 70
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1420950d72a444f0800000000000000
+      internalID: -845372172190866403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_7
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 2
+        width: 67
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af11c4fb92601870800000000000000
+      internalID: 8651523306144472994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_8
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 2
+        width: 64
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f893350075decc70800000000000000
+      internalID: 8993360183005780210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_9
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 2
+        width: 64
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f399b20292e4e10800000000000000
+      internalID: 2183728087468425076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_10
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 2
+        width: 64
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f99438f0c4c47b80800000000000000
+      internalID: -8397871072062170638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_11
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 2
+        width: 64
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e800ccb07152670800000000000000
+      internalID: 8513236010048458350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_12
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 2
+        width: 65
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f79ff700f003150800000000000000
+      internalID: 5850192410775748490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_13
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 2
+        width: 66
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638f5fdf54d475ab0800000000000000
+      internalID: -5019458296672290762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_14
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 2
+        width: 66
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c8a2bd2a79b0000800000000000000
+      internalID: 3262950461312096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauIdle_15
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 2
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc62a518c438a4760800000000000000
+      internalID: 7442905698794088139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KerbauIdle_0: -3209140059339541392
+      KerbauIdle_1: -6690166084011143306
+      KerbauIdle_10: -8397871072062170638
+      KerbauIdle_11: 8513236010048458350
+      KerbauIdle_12: 5850192410775748490
+      KerbauIdle_13: -5019458296672290762
+      KerbauIdle_14: 3262950461312096
+      KerbauIdle_15: 7442905698794088139
+      KerbauIdle_2: -5817737025675393133
+      KerbauIdle_3: 4150523117820397035
+      KerbauIdle_4: 621663574770102037
+      KerbauIdle_5: -2889003091511777819
+      KerbauIdle_6: -845372172190866403
+      KerbauIdle_7: 8651523306144472994
+      KerbauIdle_8: 8993360183005780210
+      KerbauIdle_9: 2183728087468425076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

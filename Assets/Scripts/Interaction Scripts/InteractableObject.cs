@@ -13,6 +13,7 @@ public class InteractableObject : MonoBehaviour
     private FindObjectTrigger findObjectTrigger;
     private PhotoGalleryInteractable photoGalleryInteractable;
     private PhotoZoneUnlockTrigger photoZoneUnlockTrigger;
+    private bool photoZoneAlreadyInteracted = false;
     
 
     private void Awake()
@@ -41,6 +42,13 @@ public class InteractableObject : MonoBehaviour
         }
 
         if (IsCompletedQuestNPC())
+        {
+            HideInteractionIndicator();
+            return;
+        }
+
+        // Photo Spot hanya dapat diinteraksi satu kali.
+        if (photoZoneUnlockTrigger != null && photoZoneAlreadyInteracted)
         {
             HideInteractionIndicator();
             return;
@@ -92,6 +100,12 @@ public class InteractableObject : MonoBehaviour
                 photoZoneUnlockTrigger.PreparePhotoZoneUnlock();
             }
 
+            if (photoZoneUnlockTrigger != null)
+            {
+                photoZoneAlreadyInteracted = true;
+                HideInteractionIndicator();
+            }
+
             npcDialogue.StartNPCDialogue();
             return;
         }
@@ -107,6 +121,9 @@ public class InteractableObject : MonoBehaviour
     public void ShowInteractionIndicator()
     {
         if (IsCompletedQuestNPC())
+            return;
+
+        if (photoZoneUnlockTrigger != null && photoZoneAlreadyInteracted)
             return;
 
         if (interactionIndicator != null)

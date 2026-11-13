@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: e9247547ccea9264b9a115144df2a525
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8842611631737661604
+    second: KerbauRun_0
+  - first:
+      213: 5556867189055749520
+    second: KerbauRun_1
+  - first:
+      213: 1465218128640744518
+    second: KerbauRun_2
+  - first:
+      213: -5442673518443017976
+    second: KerbauRun_3
+  - first:
+      213: -328270366472933784
+    second: KerbauRun_4
+  - first:
+      213: 901418279596430500
+    second: KerbauRun_5
+  - first:
+      213: -2911092677258213748
+    second: KerbauRun_6
+  - first:
+      213: -46003441973206283
+    second: KerbauRun_7
+  - first:
+      213: 2670279278954898862
+    second: KerbauRun_8
+  - first:
+      213: -2780742218328698307
+    second: KerbauRun_9
+  - first:
+      213: -8615114069208358388
+    second: KerbauRun_10
+  - first:
+      213: -2182823034435846500
+    second: KerbauRun_11
+  - first:
+      213: -6817111281033196023
+    second: KerbauRun_12
+  - first:
+      213: -846728666487472369
+    second: KerbauRun_13
+  - first:
+      213: -4765387140370498780
+    second: KerbauRun_14
+  - first:
+      213: 8852046999765773250
+    second: KerbauRun_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KerbauRun_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c571a83329bb84580800000000000000
+      internalID: -8842611631737661604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_1
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 2
+        width: 70
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09df0b35445fd1d40800000000000000
+      internalID: 5556867189055749520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_2
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2
+        width: 71
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c181cff10855410800000000000000
+      internalID: 1465218128640744518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_3
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 2
+        width: 70
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80947c0854db774b0800000000000000
+      internalID: -5442673518443017976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 2
+        width: 69
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ee71847dfb17bf0800000000000000
+      internalID: -328270366472933784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_5
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 2
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4936d362b728c00800000000000000
+      internalID: 901418279596430500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_6
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 2
+        width: 66
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8688c732a8b997d0800000000000000
+      internalID: -2911092677258213748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_7
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 2
+        width: 67
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2edbefc109c5ff0800000000000000
+      internalID: -46003441973206283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_8
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 2
+        width: 69
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea561314bdcbe0520800000000000000
+      internalID: 2670279278954898862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_9
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 2
+        width: 70
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3216987fa1d869d0800000000000000
+      internalID: -2780742218328698307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_10
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 2
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02ad5d1667f07880800000000000000
+      internalID: -8615114069208358388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_11
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 2
+        width: 70
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e39e8e30e05b1e0800000000000000
+      internalID: -2182823034435846500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_12
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 2
+        width: 69
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e45b39861c461a0800000000000000
+      internalID: -6817111281033196023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_13
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 2
+        width: 67
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fbfd493c0df34f0800000000000000
+      internalID: -846728666487472369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_14
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 2
+        width: 65
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b7009d4a1fdddb0800000000000000
+      internalID: -4765387140370498780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KerbauRun_15
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 2
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbe91c98d9c8da70800000000000000
+      internalID: 8852046999765773250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KerbauRun_0: -8842611631737661604
+      KerbauRun_1: 5556867189055749520
+      KerbauRun_10: -8615114069208358388
+      KerbauRun_11: -2182823034435846500
+      KerbauRun_12: -6817111281033196023
+      KerbauRun_13: -846728666487472369
+      KerbauRun_14: -4765387140370498780
+      KerbauRun_15: 8852046999765773250
+      KerbauRun_2: 1465218128640744518
+      KerbauRun_3: -5442673518443017976
+      KerbauRun_4: -328270366472933784
+      KerbauRun_5: 901418279596430500
+      KerbauRun_6: -2911092677258213748
+      KerbauRun_7: -46003441973206283
+      KerbauRun_8: 2670279278954898862
+      KerbauRun_9: -2780742218328698307
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

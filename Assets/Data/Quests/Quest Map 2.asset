@@ -13,17 +13,22 @@ MonoBehaviour:
   m_Name: Quest Map 2
   m_EditorClassIdentifier: Assembly-CSharp::QuestData
   questID: MAP_2
-  questTitle: Kunjungi Museum Goedang Ransoem
-  description: Testing untuk save manager
+  questTitle: Kunjungi 2 Museum
+  description: Kunjungi Museum Goedang Ransoem dan Museum Kereta Api. Lalu jelahahi
+    dan menuliskan pengalamanmu di jurnal.
   objectives:
   - objectiveID: PakItam-Quest2
     objectiveDescription: Laporan ke Pak Itam dan menerima quest selanjutnya
     objectiveType: 0
     targetID: Pak Itam NPC_MAP-2
-  - objectiveID: Pak-Fikri-1
+  - objectiveID: Pak-Fikri-0
     objectiveDescription: Bertemu Pak Fikri di museum Goedang Ransoem
     objectiveType: 0
     targetID: Pak FIkri-Opening
+  - objectiveID: Pak-Fikri-1
+    objectiveDescription: 
+    objectiveType: 0
+    targetID: Pak-Fikri-Dapur
   - objectiveID: Find-Object-1
     objectiveDescription: Mencari barang yang tersembunyi
     objectiveType: 3
@@ -60,7 +65,3 @@ MonoBehaviour:
     objectiveDescription: Berpamitan dengan pak fikri
     objectiveType: 2
     targetID: Photo-Museum-Kereta
-  - objectiveID: Uda-Pras-2
-    objectiveDescription: Berpamitan dengan pak fikri
-    objectiveType: 0
-    targetID: Uda-Pras-Dialog-1
