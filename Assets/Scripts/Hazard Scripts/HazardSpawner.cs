@@ -1,3 +1,4 @@
+
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -15,12 +16,16 @@ public class HazardSpawner : MonoBehaviour
     [SerializeField] private Transform rightMovementPoint;
 
     [Header("Spawn Settings")]
-    [SerializeField] private float spawnInterval = 2f;
+    [Min(0.1f)]
+    [SerializeField] private float spawnInterval = 2.5f;
 
     private float spawnTimer;
-    private bool isSpawning = false;
+    private bool isSpawning;
 
-    private readonly List<GameObject> spawnedHazards = new List<GameObject>();
+    private GameObject lastSpawnedPrefab;
+
+    private readonly List<GameObject> spawnedHazards =
+        new List<GameObject>();
 
     private void Update()
     {
@@ -40,6 +45,7 @@ public class HazardSpawner : MonoBehaviour
     {
         isSpawning = true;
         spawnTimer = 0f;
+        lastSpawnedPrefab = null;
     }
 
     public void StopSpawning()
@@ -53,38 +59,57 @@ public class HazardSpawner : MonoBehaviour
         for (int i = spawnedHazards.Count - 1; i >= 0; i--)
         {
             if (spawnedHazards[i] != null)
-            {
                 Destroy(spawnedHazards[i]);
-            }
         }
 
         spawnedHazards.Clear();
+        lastSpawnedPrefab = null;
     }
 
     private void SpawnHazard()
     {
+        RemoveDestroyedReferences();
+
         if (hazards == null || hazards.Length == 0)
             return;
 
-        HazardData selectedHazard =
-            hazards[Random.Range(0, hazards.Length)];
+        List<HazardData> candidates = new List<HazardData>();
 
-        if (selectedHazard == null ||
-            selectedHazard.hazardPrefab == null)
+        // Pilih hanya hazard yang jenisnya belum aktif.
+        foreach (HazardData data in hazards)
         {
+            if (data == null || data.hazardPrefab == null)
+                continue;
+
+            if (IsPrefabAlreadyActive(data.hazardPrefab))
+                continue;
+
+            candidates.Add(data);
+        }
+
+        if (candidates.Count == 0)
             return;
+
+        // Jika memungkinkan, hindari jenis yang sama dengan
+        // hazard yang terakhir berhasil di-spawn.
+        List<HazardData> differentCandidates =
+            new List<HazardData>();
+
+        foreach (HazardData data in candidates)
+        {
+            if (data.hazardPrefab != lastSpawnedPrefab)
+                differentCandidates.Add(data);
         }
 
-        Transform spawnPoint;
+        if (differentCandidates.Count > 0)
+            candidates = differentCandidates;
 
-        if (selectedHazard.moveRight)
-        {
-            spawnPoint = leftSpawnPoint;
-        }
-        else
-        {
-            spawnPoint = rightSpawnPoint;
-        }
+        HazardData selectedHazard =
+            candidates[Random.Range(0, candidates.Count)];
+
+        Transform spawnPoint = selectedHazard.moveRight
+            ? leftSpawnPoint
+            : rightSpawnPoint;
 
         if (spawnPoint == null)
             return;
@@ -100,9 +125,7 @@ public class HazardSpawner : MonoBehaviour
         Hazard hazard = newHazard.GetComponent<Hazard>();
 
         if (hazard != null)
-        {
             hazard.Initialize(selectedHazard);
-        }
 
         HazardMover mover = newHazard.GetComponent<HazardMover>();
 
@@ -112,6 +135,36 @@ public class HazardSpawner : MonoBehaviour
                 leftMovementPoint,
                 rightMovementPoint
             );
+        }
+
+        lastSpawnedPrefab = selectedHazard.hazardPrefab;
+    }
+
+    private bool IsPrefabAlreadyActive(GameObject prefab)
+    {
+        foreach (GameObject spawned in spawnedHazards)
+        {
+            if (spawned == null)
+                continue;
+
+            Hazard existingHazard = spawned.GetComponent<Hazard>();
+
+            if (existingHazard == null || existingHazard.Data == null)
+                continue;
+
+            if (existingHazard.Data.hazardPrefab == prefab)
+                return true;
+        }
+
+        return false;
+    }
+
+    private void RemoveDestroyedReferences()
+    {
+        for (int i = spawnedHazards.Count - 1; i >= 0; i--)
+        {
+            if (spawnedHazards[i] == null)
+                spawnedHazards.RemoveAt(i);
         }
     }
 }

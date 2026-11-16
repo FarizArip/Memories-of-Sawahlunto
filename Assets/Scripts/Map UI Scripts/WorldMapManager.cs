@@ -19,6 +19,26 @@ public class WorldMapController : MonoBehaviour
     [SerializeField] private string map4SceneName = "Map4";
     [SerializeField] private string HubSceneName = "Hub";
 
+    [Header("Map Unlock UI")]
+    [SerializeField] private GameObject map1Button;
+    [SerializeField] private GameObject map1CompletedImage;
+
+    [SerializeField] private GameObject map2Button;
+    [SerializeField] private GameObject map2CompletedImage;
+
+    [SerializeField] private GameObject map3Button;
+    [SerializeField] private GameObject map3CompletedImage;
+
+    [SerializeField] private GameObject map4Button;
+    [SerializeField] private GameObject map4CompletedImage;
+
+
+    [Header("Map Quest IDs")]
+    [SerializeField] private string map1QuestID = "MAP_1";
+    [SerializeField] private string map2QuestID = "MAP_2";
+    [SerializeField] private string map3QuestID = "MAP_3";
+    [SerializeField] private string map4QuestID = "MAP_4";
+
     public bool IsMapOpen { get; private set; }
 
     private void Awake()
@@ -114,6 +134,9 @@ public class WorldMapController : MonoBehaviour
             return;
         }
 
+        // Perbarui status Button berdasarkan progress quest.
+        RefreshMapButtons();
+
         mapPanel.SetActive(true);
         IsMapOpen = true;
 
@@ -136,6 +159,78 @@ public class WorldMapController : MonoBehaviour
         if (playerMovement != null)
         {
             playerMovement.SetMovementEnabled(true);
+        }
+    }
+
+    private void RefreshMapButtons()
+    {
+        QuestManager questManager = QuestManager.Instance;
+
+        if (questManager == null)
+        {
+            Debug.LogWarning(
+                "QuestManager tidak ditemukan. Status World Map tidak dapat diperbarui.",
+                this
+            );
+        }
+
+        RefreshSingleMap(
+            questManager,
+            map1QuestID,
+            map1Button,
+            map1CompletedImage
+        );
+
+        RefreshSingleMap(
+            questManager,
+            map2QuestID,
+            map2Button,
+            map2CompletedImage
+        );
+
+        RefreshSingleMap(
+            questManager,
+            map3QuestID,
+            map3Button,
+            map3CompletedImage
+        );
+
+        RefreshSingleMap(
+            questManager,
+            map4QuestID,
+            map4Button,
+            map4CompletedImage
+        );
+    }
+
+    private void RefreshSingleMap(
+    QuestManager questManager,
+    string questID,
+    GameObject mapButton,
+    GameObject completedImage)
+    {
+        bool isCompleted = false;
+        bool isAvailable = false;
+
+        if (questManager != null &&
+            !string.IsNullOrWhiteSpace(questID))
+        {
+            isCompleted = questManager.IsQuestCompleted(questID);
+
+            isAvailable = questManager.IsQuestActive(questID)
+                        && !isCompleted;
+        }
+
+        // Tampilkan Button jika quest sedang aktif.
+        if (mapButton != null)
+        {
+            mapButton.SetActive(isAvailable);
+        }
+
+        // Tampilkan gambar jika quest sudah selesai.
+        if (completedImage != null)
+        {
+            completedImage.SetActive(isCompleted);
         }
     }
 

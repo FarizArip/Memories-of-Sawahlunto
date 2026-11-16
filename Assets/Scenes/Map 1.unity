@@ -2967,6 +2967,31 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 5759009334496794542, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
   m_PrefabInstance: {fileID: 294750456}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &294750458 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7105483286118651477, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 294750456}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &294750459 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5507999554628939143, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 294750456}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &294750460 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5299650381016517203, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 294750456}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &294750461 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1930330586480029332, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 294750456}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &294750462 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2583230840390784701, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 294750456}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &308846967
 GameObject:
   m_ObjectHideFlags: 0
@@ -5091,9 +5116,29 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 52295267}
     - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map1Button
+      value: 
+      objectReference: {fileID: 294750462}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map2Button
+      value: 
+      objectReference: {fileID: 294750460}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map3Button
+      value: 
+      objectReference: {fileID: 294750458}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
       propertyPath: playerMovement
       value: 
       objectReference: {fileID: 350891990}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map1CompletedImage
+      value: 
+      objectReference: {fileID: 294750461}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map2CompletedImage
+      value: 
+      objectReference: {fileID: 294750459}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8577,7 +8622,7 @@ MonoBehaviour:
   hazardStartPoint: {fileID: 2078736727}
   playerMovement: {fileID: 350891990}
   hazardNPC: {fileID: 320642471}
-  hazardDuration: 30
+  hazardDuration: 10
   hazardHUDPanel: {fileID: 901597068}
   hazardTimerText: {fileID: 345262043}
   gameplayCompletePanel: {fileID: 2023861349}
@@ -14386,7 +14431,7 @@ MonoBehaviour:
   rightSpawnPoint: {fileID: 1020132257}
   leftMovementPoint: {fileID: 796271548}
   rightMovementPoint: {fileID: 1455769254}
-  spawnInterval: 4
+  spawnInterval: 2
 --- !u!4 &1617808491 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 735472711646570392, guid: ab06632d8e7a35544925520d6bee11ef, type: 3}

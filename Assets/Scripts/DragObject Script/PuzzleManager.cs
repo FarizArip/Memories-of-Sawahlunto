@@ -84,7 +84,7 @@ public class PuzzleManager : MonoBehaviour
 
         // Quest Integration
         if (QuestManager.Instance != null)
-        {
+        {   
             bool objectiveCompleted =
                 QuestManager.Instance.CompleteObjective(objectiveID);
 
