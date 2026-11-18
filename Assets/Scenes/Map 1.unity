@@ -5128,6 +5128,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 294750458}
     - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map4Button
+      value: 
+      objectReference: {fileID: 2045402487}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
       propertyPath: playerMovement
       value: 
       objectReference: {fileID: 350891990}
@@ -5139,6 +5143,14 @@ PrefabInstance:
       propertyPath: map2CompletedImage
       value: 
       objectReference: {fileID: 294750459}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map3CompletedImage
+      value: 
+      objectReference: {fileID: 2045402488}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map4CompletedImage
+      value: 
+      objectReference: {fileID: 2045402486}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18143,6 +18155,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1113681958}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2045402486 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1912344779454670049, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 294750456}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2045402487 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5987864752911181238, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 294750456}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2045402488 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 88162589362466539, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 294750456}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2047775090
 GameObject:
   m_ObjectHideFlags: 0

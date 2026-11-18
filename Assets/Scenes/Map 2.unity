@@ -856,6 +856,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 285286635}
     - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map4Button
+      value: 
+      objectReference: {fileID: 2015654016}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
       propertyPath: playerMovement
       value: 
       objectReference: {fileID: 1362164549}
@@ -867,6 +871,14 @@ PrefabInstance:
       propertyPath: map2CompletedImage
       value: 
       objectReference: {fileID: 285286636}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map3CompletedImage
+      value: 
+      objectReference: {fileID: 2015654017}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map4CompletedImage
+      value: 
+      objectReference: {fileID: 2015654015}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2750,8 +2762,8 @@ Transform:
   m_GameObject: {fileID: 361627914}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.047, y: 0.52, z: 0}
-  m_LocalScale: {x: 0.2791, y: 0.2791, z: 0.2791}
+  m_LocalPosition: {x: 0.061, y: 0.479, z: 0}
+  m_LocalScale: {x: 0.22568026, y: 0.22568026, z: 0.22568026}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 72166926}
@@ -2806,7 +2818,7 @@ SpriteRenderer:
   m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.75686276, b: 0.1764706, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -13196,6 +13208,21 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &2015654015 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1912344779454670049, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 285286632}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2015654016 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5987864752911181238, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 285286632}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2015654017 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 88162589362466539, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 285286632}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2021208569
 GameObject:
   m_ObjectHideFlags: 0

@@ -198,7 +198,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: c612cf1ee429c1c478cc7580d74558a5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -398,7 +398,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: c612cf1ee429c1c478cc7580d74558a5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -531,6 +531,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PhotoGalleryInteractable
   photoGalleryController: {fileID: 1111634557}
+--- !u!1 &221891318 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1912344779454670049, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 5338128055614301815}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &221891319 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5987864752911181238, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 5338128055614301815}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &221891320 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 88162589362466539, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+  m_PrefabInstance: {fileID: 5338128055614301815}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &234116143
 GameObject:
   m_ObjectHideFlags: 0
@@ -1275,6 +1290,11 @@ MonoBehaviour:
     questIDToStart: MAP_3
     countsAsQuestObjective: 1
     questTargetID: Pak Itam NPC_MAP-3
+  - dialogueData: {fileID: 11400000, guid: a94d1c08188fa8c4aadb8410ba0377cb, type: 2}
+    startsQuestAfterDialogue: 1
+    questIDToStart: MAP_4
+    countsAsQuestObjective: 1
+    questTargetID: Pak Itam NPC_MAP-4
 --- !u!114 &683678267
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3369,7 +3389,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: c612cf1ee429c1c478cc7580d74558a5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3412,8 +3432,8 @@ Transform:
   m_GameObject: {fileID: 2066474834}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.036, y: 0.478, z: 0}
-  m_LocalScale: {x: -0.22685744, y: 0.22685744, z: 0.22685744}
+  m_LocalPosition: {x: 0.0324, y: 0.4139, z: 0}
+  m_LocalScale: {x: -0.121323355, y: 0.121323355, z: 0.121323355}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 683678265}
@@ -3465,7 +3485,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
   m_Color: {r: 1, g: 0.75686276, b: 0.1764706, a: 1}
@@ -3557,6 +3577,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5338128055614301816}
     - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map4Button
+      value: 
+      objectReference: {fileID: 221891319}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
       propertyPath: playerMovement
       value: 
       objectReference: {fileID: 2104333784}
@@ -3568,6 +3592,14 @@ PrefabInstance:
       propertyPath: map2CompletedImage
       value: 
       objectReference: {fileID: 5338128055614301817}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map3CompletedImage
+      value: 
+      objectReference: {fileID: 221891320}
+    - target: {fileID: 6846174198728226564, guid: e902f72cdc2659745aeaec090048f9b1, type: 3}
+      propertyPath: map4CompletedImage
+      value: 
+      objectReference: {fileID: 221891318}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

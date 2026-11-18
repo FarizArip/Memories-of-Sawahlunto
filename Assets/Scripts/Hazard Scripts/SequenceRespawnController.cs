@@ -8,6 +8,8 @@ public class SequenceRespawnController : MonoBehaviour
     [SerializeField] private Transform player;
     [SerializeField] private CameraFollow cameraFollow;
     [SerializeField] private PlayerMovement playerMovement;
+    [SerializeField] private CameraPlatforming cameraPlatforming;
+    [SerializeField] private Transform platformingCameraStartPoint;
 
     [Header("Respawn Settings")]
     [SerializeField] private float respawnDelay = 0.5f;
@@ -192,7 +194,16 @@ public class SequenceRespawnController : MonoBehaviour
         }
 
         // Camera mengikuti posisi baru Player
-        if (cameraFollow != null)
+       // Atur kamera sesuai mode sequence yang sedang aktif.
+        if (cameraPlatforming != null &&
+            cameraPlatforming.isActiveAndEnabled &&
+            platformingCameraStartPoint != null)
+        {
+            cameraPlatforming.SnapToPosition(
+                platformingCameraStartPoint.position
+            );
+        }
+        else if (cameraFollow != null)
         {
             cameraFollow.SnapToPosition(position);
         }

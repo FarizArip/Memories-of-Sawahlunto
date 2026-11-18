@@ -8,6 +8,7 @@ public class InteractableObject : MonoBehaviour
     private NPCDialogue npcDialogue;
     private PuzzleInteractable puzzleInteractable;
     private HazardSequenceTrigger hazardSequenceTrigger;
+    private PlatformingSequenceTrigger platformingSequenceTrigger;
     private StoryCutsceneTrigger storyCutsceneTrigger;
     private MuseumEntrance museumEntrance;
     private FindObjectTrigger findObjectTrigger;
@@ -21,6 +22,7 @@ public class InteractableObject : MonoBehaviour
         npcDialogue = GetComponent<NPCDialogue>();
         puzzleInteractable = GetComponent<PuzzleInteractable>();
         hazardSequenceTrigger = GetComponent<HazardSequenceTrigger>();
+        platformingSequenceTrigger = GetComponent<PlatformingSequenceTrigger>();
         storyCutsceneTrigger = GetComponent<StoryCutsceneTrigger>();
         museumEntrance = GetComponent<MuseumEntrance>();
         findObjectTrigger = GetComponent<FindObjectTrigger>();
@@ -104,6 +106,11 @@ public class InteractableObject : MonoBehaviour
             {
                 photoZoneAlreadyInteracted = true;
                 HideInteractionIndicator();
+            }
+
+            if (platformingSequenceTrigger != null)
+            {
+                platformingSequenceTrigger.PreparePlatformingSequence();
             }
 
             npcDialogue.StartNPCDialogue();

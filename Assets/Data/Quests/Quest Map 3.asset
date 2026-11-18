@@ -19,8 +19,8 @@ MonoBehaviour:
   - objectiveID: PakItam-Quest3
     objectiveDescription: Laporan ke Pak Itam dan menerima quest selanjutnya
     objectiveType: 0
-    targetID: Pak Itam NPC_MAP-2
-  - objectiveID: Test kosongan
-    objectiveDescription: Laporan ke Pak Itam dan menerima quest selanjutnya
+    targetID: Pak Itam NPC_MAP-3
+  - objectiveID: Platformer-Map3
+    objectiveDescription: Gameplay platformer
     objectiveType: 3
-    targetID: Tes quest kosong
+    targetID: Platformer-Mode

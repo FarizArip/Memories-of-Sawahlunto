@@ -14,7 +14,11 @@ public class WaveAttackTrigger : MonoBehaviour
     [SerializeField] private bool triggerOnce = true;
 
     private bool hasTriggered;
-
+    private void OnEnable()
+    {
+        hasTriggered = false;
+    }
+    
     private void OnTriggerEnter2D(Collider2D other)
     {
         // Check whether the object is the Player

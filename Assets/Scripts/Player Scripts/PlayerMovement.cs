@@ -13,7 +13,9 @@ public class PlayerMovement : MonoBehaviour
 
     private Vector2 moveInput;
     private bool isGrounded;
+    private bool isCrouching;
     private bool movementEnabled = true;
+    public bool IsMovementEnabled => movementEnabled;
     private SpriteRenderer spriteRenderer;
 
     private void Awake()
@@ -40,7 +42,7 @@ public class PlayerMovement : MonoBehaviour
     {
         moveInput = inputActions.Player.Move.ReadValue<Vector2>();
 
-        if (!movementEnabled)
+        if (!movementEnabled || isCrouching)
         {
             moveInput = Vector2.zero;
             animator.SetBool("IsMoving", false);
@@ -126,6 +128,23 @@ public class PlayerMovement : MonoBehaviour
                 0f,
                 rb.linearVelocity.y
             );
+        }
+    }
+
+    public void SetCrouching(bool crouching)
+    {
+        isCrouching = crouching;
+
+        if (isCrouching)
+        {
+            moveInput = Vector2.zero;
+
+            rb.linearVelocity = new Vector2(
+                0f,
+                rb.linearVelocity.y
+            );
+
+            animator.SetBool("IsMoving", false);
         }
     }
 }

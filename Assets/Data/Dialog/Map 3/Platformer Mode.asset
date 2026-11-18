@@ -10,14 +10,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
-  m_Name: Platformer
+  m_Name: Platformer Mode
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
-  defaultSpeakerName: 
-  defaultPortrait: {fileID: 0}
+  defaultSpeakerName: Rian
+  defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   dialogueLines:
-  - dialogueText: Mulai Platformer Kerbau dan Gerobak
-    speakerName: Pak NPC
-    portrait: {fileID: 855106544934819432, guid: f31c155854cdbad4abcbb2eafbe5508d, type: 3}
-  - dialogueText: Siap laksanakan
-    speakerName: Rian
-    portrait: {fileID: -4189086759518131520, guid: e581a0fe7397adf4fa3f104f3b28dee2, type: 3}
+  - dialogueText: Start platformer
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Kelas kingz
+    speakerName: 
+    portrait: {fileID: 0}
+  miniCutscenes: []

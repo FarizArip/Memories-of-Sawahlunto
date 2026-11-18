@@ -69,4 +69,13 @@ public class CameraPlatforming : MonoBehaviour
             transform.position.z
         );
     }
+
+    public void SnapToPosition(Vector3 position)
+    {
+        transform.position = new Vector3(
+            position.x,
+            position.y,
+            transform.position.z
+        );
+    }
 }
