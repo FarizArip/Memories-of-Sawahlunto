@@ -981,7 +981,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: KAMU GAGAL
+  m_text: Kamu Gagal
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
   m_sharedMaterial: {fileID: -8586757457359775952, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
@@ -1230,7 +1230,7 @@ Transform:
   m_GameObject: {fileID: 516445950}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 38.556, y: -0.35, z: 0}
+  m_LocalPosition: {x: 38.556, y: 0.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1526,7 +1526,7 @@ Transform:
   m_GameObject: {fileID: 675767255}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 27.05, y: 0.4, z: 0}
+  m_LocalPosition: {x: 27.05, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2179,7 +2179,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7806296589928077854, guid: 33120cceed885214b94ff4844c09f207, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 8622401316081527755, guid: 33120cceed885214b94ff4844c09f207, type: 3}
       propertyPath: m_Radius
@@ -2427,7 +2427,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7806296589928077854, guid: 33120cceed885214b94ff4844c09f207, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 8622401316081527755, guid: 33120cceed885214b94ff4844c09f207, type: 3}
       propertyPath: m_Radius
@@ -3965,7 +3965,7 @@ Transform:
   m_GameObject: {fileID: 1461154963}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 13.7, y: 1.25, z: 0}
+  m_LocalPosition: {x: 13.7, y: 2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5986,13 +5986,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3638645889353777576, guid: 33120cceed885214b94ff4844c09f207, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6579640356632565975, guid: 33120cceed885214b94ff4844c09f207, type: 3}
       propertyPath: m_Name
       value: Wave - 1
       objectReference: {fileID: 0}
     - target: {fileID: 7806296589928077854, guid: 33120cceed885214b94ff4844c09f207, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 8622401316081527755, guid: 33120cceed885214b94ff4844c09f207, type: 3}
       propertyPath: m_Radius

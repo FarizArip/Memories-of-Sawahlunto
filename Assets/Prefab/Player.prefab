@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 249940417323660402}
   - component: {fileID: 1662027098262532182}
   - component: {fileID: 4729862707898505671}
+  - component: {fileID: -378990682840035290}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -221,3 +222,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &-378990682840035290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1426387093599461393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b35923776ff97a43859b513ac77895f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootstepAudioController
+  animator: {fileID: 4729862707898505671}
+  currentSurface: 0
+  walkStateName: Rian-Walk

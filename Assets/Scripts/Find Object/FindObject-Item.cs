@@ -15,6 +15,14 @@ public class FindObjectItem : MonoBehaviour
 
         isFound = true;
 
+        // Memainkan SFX ketika objek berhasil ditemukan
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.ObjectFound
+            );
+        }
+
         // Mengaktifkan garis pada Target List
         if (strikeThrough != null)
         {

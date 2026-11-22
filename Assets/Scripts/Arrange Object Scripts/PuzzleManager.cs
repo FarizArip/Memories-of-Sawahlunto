@@ -74,6 +74,14 @@ public class PuzzleManager : MonoBehaviour
     {
         puzzleActive = false;
 
+        // Memainkan SFX ketika seluruh puzzle selesai
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.GameplaySuccess
+            );
+        }
+
         puzzleContent.SetActive(true);
         puzzleCompletePanel.SetActive(true);
 

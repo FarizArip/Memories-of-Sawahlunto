@@ -71,6 +71,14 @@ public class PuzzleDragItem : MonoBehaviour,
     {
         placedCorrectly = true;
 
+        // Memainkan SFX ketika objek berhasil ditempatkan
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.ObjectFound
+            );
+        }
+
         canvasGroup.blocksRaycasts = false;
 
         transform.SetParent(target.parent);

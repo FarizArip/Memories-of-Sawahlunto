@@ -643,9 +643,30 @@ MonoBehaviour:
   - Type: 3
     Clip: {fileID: 8300000, guid: 457b72e6738d13748836d4ebed953d66, type: 3}
     Volume: 1
+  - Type: 5
+    Clip: {fileID: 8300000, guid: fb630731a8316644db30f3c46f0658b1, type: 3}
+    Volume: 1
+  - Type: 6
+    Clip: {fileID: 8300000, guid: 64cfdbf0831d3ce46a6805a1b10b8070, type: 3}
+    Volume: 1
+  - Type: 7
+    Clip: {fileID: 8300000, guid: d519a25527102ae4db5e7da6b399174d, type: 3}
+    Volume: 0.5
+  - Type: 8
+    Clip: {fileID: 8300000, guid: 2a0630cc0c400f14288069b719d77b8e, type: 3}
+    Volume: 1
+  - Type: 9
+    Clip: {fileID: 8300000, guid: e97a1dfdbfda5d547b22dcbe52ebffc5, type: 3}
+    Volume: 0.4
   - Type: 4
     Clip: {fileID: 8300000, guid: abacbe3d60f855648a6378f8d521d09a, type: 3}
-    Volume: 0.85
+    Volume: 0.8
+  - Type: 10
+    Clip: {fileID: 8300000, guid: abacbe3d60f855648a6378f8d521d09a, type: 3}
+    Volume: 0.8
+  - Type: 11
+    Clip: {fileID: 8300000, guid: abacbe3d60f855648a6378f8d521d09a, type: 3}
+    Volume: 0.8
 --- !u!1 &1537262139
 GameObject:
   m_ObjectHideFlags: 0

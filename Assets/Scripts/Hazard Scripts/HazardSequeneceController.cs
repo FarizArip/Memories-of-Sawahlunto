@@ -261,6 +261,14 @@ public class HazardSequenceController : MonoBehaviour
 
         isHazardActive = false;
 
+        // SFX ketika gameplay Hazard berhasil diselesaikan
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.GameplaySuccess
+            );
+        }
+
         // Hentikan timer
         if (hazardSequenceCoroutine != null)
         {

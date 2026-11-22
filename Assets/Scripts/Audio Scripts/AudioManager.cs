@@ -10,7 +10,17 @@ public class AudioManager : MonoBehaviour
         Hurt,
         GameplaySuccess,
         ButtonClick,
-        MainMenuMusic
+        MainMenuMusic,
+        CameraOpen,
+        PhotoCapture,
+        FootstepOutdoor,
+        FootstepIndoor,
+        ObjectFound,
+        HubMusic,
+        Map1Music,
+        Map2Music,
+        Map3Music,
+        Map4Music
     }
 
     [System.Serializable]

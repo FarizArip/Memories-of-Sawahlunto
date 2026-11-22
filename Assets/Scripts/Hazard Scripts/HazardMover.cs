@@ -35,7 +35,7 @@ public class HazardMover : MonoBehaviour
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
     }
 
-    public void Initialize(Transform left, Transform right)
+    public void Initialize(Transform left, Transform right, bool moveRight)
     {
         leftPoint = left;
         rightPoint = right;
@@ -52,7 +52,7 @@ public class HazardMover : MonoBehaviour
         }
 
         moveSpeed = hazard.Data.moveSpeed;
-        direction = hazard.Data.moveRight ? 1 : -1;
+        direction = moveRight ? 1 : -1;
 
         UpdateVisualDirection();
     }

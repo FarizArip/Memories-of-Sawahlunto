@@ -51,6 +51,14 @@ public class FindObjectController : MonoBehaviour
         {
             puzzleCompleted = true;
 
+            // Memainkan SFX ketika Hidden Object Puzzle selesai
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.Play(
+                    AudioManager.SoundType.GameplaySuccess
+                );
+            }
+
             // Menyelesaikan Objective Hidden Object
             if (QuestManager.Instance != null)
             {

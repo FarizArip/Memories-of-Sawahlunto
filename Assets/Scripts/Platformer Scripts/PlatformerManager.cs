@@ -103,6 +103,14 @@ public class PlatformingManager : MonoBehaviour
         // Hentikan WaveSystem sementara.
         waveSystem.SetActive(false);
 
+        // Mainkan suara ketika Rian gagal.
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.Hurt
+            );
+        }
+
         // Nonaktifkan FailZone agar tidak memicu kegagalan lagi.
         if (failZone != null)
             failZone.SetActive(false);
@@ -147,6 +155,14 @@ public class PlatformingManager : MonoBehaviour
     {
         // Hentikan sistem platforming.
         waveSystem.SetActive(false);
+
+        // Mainkan suara ketika Rian berhasil menyelesaikan platforming.
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.GameplaySuccess
+            );
+        }
 
         if (failZone != null)
             failZone.SetActive(false);

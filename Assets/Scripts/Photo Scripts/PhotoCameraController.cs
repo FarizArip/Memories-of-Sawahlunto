@@ -318,7 +318,16 @@ public class PhotoCameraController : MonoBehaviour
         SetPlayerVisible(false);
 
         if (cameraHUD != null)
+        {
             cameraHUD.SetActive(true);
+
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.Play(
+                    AudioManager.SoundType.CameraOpen
+                );
+            }
+        }
 
         UpdatePhotoPrompt();
 
@@ -420,6 +429,15 @@ public class PhotoCameraController : MonoBehaviour
         capturedTexture.wrapMode = TextureWrapMode.Clamp;
 
         Destroy(rawTexture);
+
+        // SFX saat foto berhasil diambil
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.PhotoCapture
+            );
+        }
+
         // Foto berhasil ditangkap. Laporkan ke sistem quest.
         NotifyPhotoTaken();
 

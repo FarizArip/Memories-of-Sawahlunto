@@ -107,7 +107,10 @@ public class HazardSpawner : MonoBehaviour
         HazardData selectedHazard =
             candidates[Random.Range(0, candidates.Count)];
 
-        Transform spawnPoint = selectedHazard.moveRight
+        // Tentukan arah secara acak untuk setiap hazard.
+        bool moveRight = Random.value < 0.5f;
+
+        Transform spawnPoint = moveRight
             ? leftSpawnPoint
             : rightSpawnPoint;
 
@@ -133,7 +136,8 @@ public class HazardSpawner : MonoBehaviour
         {
             mover.Initialize(
                 leftMovementPoint,
-                rightMovementPoint
+                rightMovementPoint,
+                moveRight
             );
         }
 
