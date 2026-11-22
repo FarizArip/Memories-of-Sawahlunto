@@ -13,6 +13,8 @@ public class ScreenFader : MonoBehaviour
 
     [SerializeField, Min(0f)]
     private float blackDuration = 0.2f;
+    public float TransitionDuration => fadeDuration;
+    public float BlackDuration => blackDuration;
 
     private bool isTransitioning = false;
 
@@ -32,7 +34,11 @@ public class ScreenFader : MonoBehaviour
         fadeGroup.interactable = false;
     }
 
-    public void PlayTransition(Action onScreenCovered)
+    public void PlayTransition(
+    Action onScreenCovered,
+    Action beforeFadeIn = null,
+    float? holdDuration = null,
+    Action onTransitionComplete = null)
     {
         if (isTransitioning)
             return;
@@ -41,12 +47,20 @@ public class ScreenFader : MonoBehaviour
             return;
 
         StartCoroutine(
-            TransitionRoutine(onScreenCovered)
+            TransitionRoutine(
+                onScreenCovered,
+                beforeFadeIn,
+                holdDuration ?? blackDuration,
+                onTransitionComplete
+            )
         );
     }
 
     private IEnumerator TransitionRoutine(
-        Action onScreenCovered)
+    Action onScreenCovered,
+    Action beforeFadeIn,
+    float holdDuration,
+    Action onTransitionComplete)
     {
         isTransitioning = true;
 
@@ -61,8 +75,11 @@ public class ScreenFader : MonoBehaviour
 
         // Jeda singkat ketika layar tetap hitam.
         yield return new WaitForSecondsRealtime(
-            blackDuration
+            holdDuration
         );
+
+        // Menjalankan callback sebelum layar kembali terlihat.
+        beforeFadeIn?.Invoke();
 
         // Fade In: layar kembali terlihat.
         yield return Fade(1f, 0f);
@@ -70,6 +87,8 @@ public class ScreenFader : MonoBehaviour
         fadeGroup.blocksRaycasts = false;
 
         isTransitioning = false;
+
+        onTransitionComplete?.Invoke();
     }
 
     private IEnumerator Fade(float start, float end)

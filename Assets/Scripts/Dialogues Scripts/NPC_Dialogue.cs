@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class NPCDialogue : MonoBehaviour
 {
@@ -15,6 +16,9 @@ public class NPCDialogue : MonoBehaviour
         [Header("Quest Objective")]
         public bool countsAsQuestObjective;
         public string questTargetID;
+
+        [Header("After Dialogue Event")]
+        public UnityEvent onDialogueCompleted;
     }
     
     [Header("Legacy Dialogue")]
@@ -167,6 +171,8 @@ public class NPCDialogue : MonoBehaviour
             stage.countsAsQuestObjective,
             stage.questTargetID
         );
+
+        stage.onDialogueCompleted?.Invoke();
     }
 
     private void HandleDialogueCompleted()

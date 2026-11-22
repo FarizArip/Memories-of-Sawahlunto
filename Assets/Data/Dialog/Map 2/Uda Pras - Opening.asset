@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
+  m_Name: Uda Pras - Opening
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultSpeakerName: Uda Pras
+  defaultPortrait: {fileID: 21300000, guid: 9bec55120a2bfba4ba72fc370c7e9d07, type: 3}
+  dialogueLines:
+  - dialogueText: Permisi pak, maaf tiba tiba masuk.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Ga apa apa, kamu darimana dan kenapa datang ke sini nak?
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Nama saya Rian pak. Saya dimintai tolong oleh Pak Itam tetangga
+      saya untuk mengunjungi beberapa tempat. '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Pak Itam juga meminta saya untuk mengambil gambar dan menuliskan
+      suasana tempat yang saya kunjungi.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Pak Itam? Wah, sudah lama saya tidak bertemu. Dia teman lama saya
+      sejak muda dulu. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Sering sekali dia membawa anaknya ke sini, menangis terus anak
+      itu kalau dengar suara kereta api dan melihat kebulan asap kereta itu.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Iya, Pak. Beliau meminta saya cari beberapa barang di sini juga,
+      katanya masih ada yang beliau ingad ada disini dari dulu.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Ohh iya benar. Tapi ruangannya bukan disini tapi dalam peron. Saya
+      bukakan pintunya ini setelah itu kita  masuk.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Baik pak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  miniCutscenes: []

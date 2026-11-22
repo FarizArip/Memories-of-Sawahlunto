@@ -468,6 +468,7 @@ MonoBehaviour:
   questSequence:
   - {fileID: 11400000, guid: e2b1df0031dcca046aaaa975b5d531e1, type: 2}
   - {fileID: 11400000, guid: fcfae14d2c576604ea0c0c5ae2689008, type: 2}
+  - {fileID: 11400000, guid: 38197c5edaa0bae4d9f890013984f9a7, type: 2}
   - {fileID: 11400000, guid: 1967a15cdec7c1949951404dfec8b1ee, type: 2}
   - {fileID: 11400000, guid: b1b91cec91f783f448dd29d43f6027ed, type: 2}
 --- !u!1 &909533170
@@ -665,6 +666,15 @@ MonoBehaviour:
     Clip: {fileID: 8300000, guid: abacbe3d60f855648a6378f8d521d09a, type: 3}
     Volume: 0.8
   - Type: 11
+    Clip: {fileID: 8300000, guid: abacbe3d60f855648a6378f8d521d09a, type: 3}
+    Volume: 0.8
+  - Type: 12
+    Clip: {fileID: 8300000, guid: abacbe3d60f855648a6378f8d521d09a, type: 3}
+    Volume: 0.8
+  - Type: 13
+    Clip: {fileID: 8300000, guid: abacbe3d60f855648a6378f8d521d09a, type: 3}
+    Volume: 0.8
+  - Type: 14
     Clip: {fileID: 8300000, guid: abacbe3d60f855648a6378f8d521d09a, type: 3}
     Volume: 0.8
 --- !u!1 &1537262139

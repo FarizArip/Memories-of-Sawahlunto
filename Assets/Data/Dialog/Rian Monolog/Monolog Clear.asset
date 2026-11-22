@@ -15,7 +15,7 @@ MonoBehaviour:
   defaultSpeakerName: Rian
   defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   dialogueLines:
-  - dialogueText: Oke aku sudah mengambil foto dan menuliskan suasana di jurnal
+  - dialogueText: Oke aku sudah mengambil foto dan menuliskannya di jurnal
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Saatnya laporan ke Pak Itam

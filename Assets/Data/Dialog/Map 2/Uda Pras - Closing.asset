@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
+  m_Name: Uda Pras - Closing
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultSpeakerName: Uda Pras
+  defaultPortrait: {fileID: 21300000, guid: 9bec55120a2bfba4ba72fc370c7e9d07, type: 3}
+  dialogueLines:
+  - dialogueText: Saya sudah menemukan semua barangnya pak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Saya tadi menemukan peluit ini buat apa ya? '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Ini peluit masinis, dulu biasa digunakan untuk memberi sinyal
+      pada masini kalau kereta sudah boleh diberangkatkan. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Saya jadi ingat, dulu anak Pak Itam itu suka sekali dengar suara
+      peluit ini, sampai sempat saya berikan peluit cadangan untuknya. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Wah, ternyata dulu stasiun pake peluit ya.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Saya juga menemukan foto keluarga ini, kelihatannya seperti foto
+      Pak Itam dan yang disebelahnya ini anaknya? '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Iya benar. Kalau tidak salah foto itu waktu terakhir mereka berdua
+      naik kereta api bersama disini sebelum anaknya pergi merantau. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Kalau tidak salah lokomotif di foto itu jenis seri E1060. Saya
+      jadi teringat waktu lokomomotif itu masih beroperasi
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Wah. Pak Itam belum pernah cerita soal ini pada saya '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Mungkin belum waktunya nak. Tapi karena kamu menemukan fotonya
+      coba berikan ke Pak Itam, mungkin dia mau menceritakannya. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Baik Pak, akan saya berikan ke Pak Itam nanti.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Apa kamu masih ada yang perlu dilakukan? Hari sudah mulai gelap
+      sebaiknya kamu cepat pulang saja kalau sudah selesai.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Saya masih perlu memotret foto area museum ini pak, dan saya juga
+      perlu menuliskannya di jurnal. Tidak akan lama.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Baiklah. Setelah selesai kamu segera pulang saja, saya mau istirahat
+      dulu
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Baik pak, terima kasih banyak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  miniCutscenes:
+  - image: {fileID: 21300000, guid: 913f55ec399d4d44fb3a357173414145, type: 3}
+    displayMode: 0
+    startLineIndex: 5
+    endLineIndex: 9
