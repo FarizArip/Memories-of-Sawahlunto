@@ -8,10 +8,11 @@ public class InteractableObject : MonoBehaviour
     private NPCDialogue npcDialogue;
     private PuzzleInteractable puzzleInteractable;
     private HazardSequenceTrigger hazardSequenceTrigger;
+    private FindObjectTrigger findObjectTrigger;
     private PlatformingSequenceTrigger platformingSequenceTrigger;
+    private StealthSequenceTrigger stealthSequenceTrigger;
     private StoryCutsceneTrigger storyCutsceneTrigger;
     private MuseumEntrance museumEntrance;
-    private FindObjectTrigger findObjectTrigger;
     private PhotoGalleryInteractable photoGalleryInteractable;
     private PhotoZoneUnlockTrigger photoZoneUnlockTrigger;
     private bool photoZoneAlreadyInteracted = false;
@@ -23,6 +24,7 @@ public class InteractableObject : MonoBehaviour
         puzzleInteractable = GetComponent<PuzzleInteractable>();
         hazardSequenceTrigger = GetComponent<HazardSequenceTrigger>();
         platformingSequenceTrigger = GetComponent<PlatformingSequenceTrigger>();
+        stealthSequenceTrigger = GetComponent<StealthSequenceTrigger>();
         storyCutsceneTrigger = GetComponent<StoryCutsceneTrigger>();
         museumEntrance = GetComponent<MuseumEntrance>();
         findObjectTrigger = GetComponent<FindObjectTrigger>();
@@ -33,6 +35,16 @@ public class InteractableObject : MonoBehaviour
     private void Start()
     {
         HideInteractionIndicator();
+    }
+
+    private void PlayInteractionSound()
+    {
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.ButtonClick
+            );
+        }
     }
 
     public void Interact()
@@ -61,7 +73,15 @@ public class InteractableObject : MonoBehaviour
         if (photoGalleryInteractable != null)
         {
             HideInteractionIndicator();
+            PlayInteractionSound();
             photoGalleryInteractable.Interact();
+            return;
+        }
+
+        if (puzzleInteractable != null)
+        {
+            PlayInteractionSound();
+            puzzleInteractable.StartPuzzle();
             return;
         }
 
@@ -113,16 +133,16 @@ public class InteractableObject : MonoBehaviour
                 platformingSequenceTrigger.PreparePlatformingSequence();
             }
 
+            if (stealthSequenceTrigger != null)
+            {
+                stealthSequenceTrigger.PrepareStealthSequence();
+            }
+
+            
+            PlayInteractionSound();
             npcDialogue.StartNPCDialogue();
             return;
         }
-
-        if (puzzleInteractable != null)
-        {
-            puzzleInteractable.StartPuzzle();
-            return;
-        }
-        
     }
 
     public void ShowInteractionIndicator()

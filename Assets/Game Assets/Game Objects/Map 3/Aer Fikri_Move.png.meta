@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 8d98286fb666e114187979cceb235bec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2676782592684603774
+    second: Aer Fikri_Move_0
+  - first:
+      213: -2978561046655190914
+    second: Aer Fikri_Move_1
+  - first:
+      213: -4637429768281547386
+    second: Aer Fikri_Move_2
+  - first:
+      213: 1913084926950448223
+    second: Aer Fikri_Move_3
+  - first:
+      213: 1220498208274585011
+    second: Aer Fikri_Move_4
+  - first:
+      213: 4426618785868923177
+    second: Aer Fikri_Move_5
+  - first:
+      213: -249214686904355260
+    second: Aer Fikri_Move_6
+  - first:
+      213: 1116743186693799347
+    second: Aer Fikri_Move_7
+  - first:
+      213: 4402278705064836035
+    second: Aer Fikri_Move_8
+  - first:
+      213: -842158798562072183
+    second: Aer Fikri_Move_9
+  - first:
+      213: 9020012162669860686
+    second: Aer Fikri_Move_10
+  - first:
+      213: -1457889577553614874
+    second: Aer Fikri_Move_11
+  - first:
+      213: 3012353237519453380
+    second: Aer Fikri_Move_12
+  - first:
+      213: 966654108030425049
+    second: Aer Fikri_Move_13
+  - first:
+      213: -3155499412084285137
+    second: Aer Fikri_Move_14
+  - first:
+      213: 1871887238385096797
+    second: Aer Fikri_Move_15
+  - first:
+      213: 6102829813983183304
+    second: Aer Fikri_Move_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aer Fikri_Move_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 39
+        width: 123
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e793ae9f597d52520800000000000000
+      internalID: 2676782592684603774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_1
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 39
+        width: 123
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e783d4852860aa6d0800000000000000
+      internalID: -2978561046655190914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_2
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 39
+        width: 121
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d91c6223a84afb0800000000000000
+      internalID: -4637429768281547386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_3
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 39
+        width: 115
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c1908ea94ac8a10800000000000000
+      internalID: 1913084926950448223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_4
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 39
+        width: 115
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5153967a410f010800000000000000
+      internalID: 1220498208274585011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_5
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 39
+        width: 115
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921c9cf15528e6d30800000000000000
+      internalID: 4426618785868923177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_6
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 39
+        width: 120
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446714a009c9a8cf0800000000000000
+      internalID: -249214686904355260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_7
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 39
+        width: 121
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bdb834f2087f7f00800000000000000
+      internalID: 1116743186693799347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_8
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 39
+        width: 123
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbf7a17829081d30800000000000000
+      internalID: 4402278705064836035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_9
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 39
+        width: 123
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989ec3fd80d0054f0800000000000000
+      internalID: -842158798562072183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_10
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 39
+        width: 121
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47d3a995458d2d70800000000000000
+      internalID: 9020012162669860686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_11
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 39
+        width: 115
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e72c28472984cbe0800000000000000
+      internalID: -1457889577553614874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_12
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 39
+        width: 115
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc48543f470ec920800000000000000
+      internalID: 3012353237519453380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_13
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 39
+        width: 115
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d753d92ace3a6d00800000000000000
+      internalID: 966654108030425049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_14
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 39
+        width: 120
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2123c5d00a6534d0800000000000000
+      internalID: -3155499412084285137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_15
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 39
+        width: 121
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58d78f86874af910800000000000000
+      internalID: 1871887238385096797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aer Fikri_Move_16
+      rect:
+        serializedVersion: 2
+        x: 2299
+        y: 39
+        width: 123
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c18123b16b91b450800000000000000
+      internalID: 6102829813983183304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 48168382ff39afa4aba9b0e9cbcc120a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Aer Fikri_Move_0: 2676782592684603774
+      Aer Fikri_Move_1: -2978561046655190914
+      Aer Fikri_Move_10: 9020012162669860686
+      Aer Fikri_Move_11: -1457889577553614874
+      Aer Fikri_Move_12: 3012353237519453380
+      Aer Fikri_Move_13: 966654108030425049
+      Aer Fikri_Move_14: -3155499412084285137
+      Aer Fikri_Move_15: 1871887238385096797
+      Aer Fikri_Move_16: 6102829813983183304
+      Aer Fikri_Move_2: -4637429768281547386
+      Aer Fikri_Move_3: 1913084926950448223
+      Aer Fikri_Move_4: 1220498208274585011
+      Aer Fikri_Move_5: 4426618785868923177
+      Aer Fikri_Move_6: -249214686904355260
+      Aer Fikri_Move_7: 1116743186693799347
+      Aer Fikri_Move_8: 4402278705064836035
+      Aer Fikri_Move_9: -842158798562072183
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

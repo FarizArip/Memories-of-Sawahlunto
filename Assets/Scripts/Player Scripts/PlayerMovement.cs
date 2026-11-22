@@ -96,6 +96,13 @@ public class PlayerMovement : MonoBehaviour
 
         animator.SetBool("IsGrounded", false);
         animator.SetTrigger("Jump");
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.Jump
+            );
+        }
     }
 
     private void OnCollisionEnter2D(Collision2D collision)

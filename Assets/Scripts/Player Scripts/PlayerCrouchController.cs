@@ -9,6 +9,9 @@ public class PlayerCrouchController : MonoBehaviour
     private PlayerMovement playerMovement;
 
     private bool isCrouching;
+    public bool IsCrouching => isCrouching;
+    private bool isInsideHidingArea;
+    public bool IsInsideHidingArea => isInsideHidingArea;
 
     private void Awake()
     {
@@ -55,5 +58,20 @@ public class PlayerCrouchController : MonoBehaviour
         {
             playerMovement.SetCrouching(false);
         }
+    }
+
+    public void ResetCrouch()
+    {
+        isCrouching = false;
+        isInsideHidingArea = false;
+
+        animator.SetBool("IsCrouching", false);
+
+        playerMovement.SetCrouching(false);
+    }
+
+    public void SetInsideHidingArea(bool inside)
+    {
+        isInsideHidingArea = inside;
     }
 }

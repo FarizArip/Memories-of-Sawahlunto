@@ -1,0 +1,110 @@
+{
+  "cutsceneName": "Epilog",
+  "lines": [
+    {
+      "speaker":"Ibu Rian",
+      "background":"Prolog 3",
+      "text":"Tadi ibu lihat, lampu dirumah Pak Itam sudah sangat redup saat ibu pulang jualan tadi. Kasihan banget sudah tidur jam segini."
+    },
+    {
+      "speaker":"Rian",
+      "background":"",
+      "text":"Kan Pak Itam sering cerita gitu, nungguin telepon dari anaknya yang di Jakarta. Tapi entah kenapa anaknya jarang banget nelpon beliau."
+    },
+    {
+      "speaker":"Ibu Rian",
+      "background":"",
+      "text":"Kasihan banget ya, sendirian terus dirumah itu. Padahal beliau orangnya sangat baik. Nggak punya anak dirumah, tapi perhatiannya ke kita kaya anak sendiri."
+    },
+    {
+      "speaker":"Ibu Rian",
+      "background":"",
+      "text":"Coba inget lagi waktu Ibu kena PHK dulu, pas kamu masih SD. Kalau bukan karena Pak Itam yang bantu-bantu kita, entah gimana kita bisa lewatin masa itu."
+    },
+    {
+      "speaker":"Rian",
+      "background":"",
+      "text":"Iya, aku juga masih inget. Pak Itam yang sering anter aku sekolah tiap Ibu lembur, sampai yang bawain jajan pas aku ulang tahun waktu itu Ibu lagi nggak bisa hadir."
+    },
+    {
+      "speaker":"",
+      "background":"Prolog 4",
+      "text":"(Suara telepon rumah berdering)"
+    },
+    {
+      "speaker":"Pak Itam",
+      "background":"Prolog 5",
+      "text":"Haloo, apakah ini Rian?"
+    },
+    {
+      "speaker":"Rian",
+      "background":"",
+      "text":"Iya pak ini Rian, ada apa yaa menelpon."
+    },
+    {
+      "speaker":"Pak Itam",
+      "background":"",
+      "text":"Jadi saya mau minta tolong kamu nak Rian untuk memotret foto beberapa tempat yang ada di Sawahlunto untuk nanti fotonya saya cetak dan akan saya kirimkan ke anak saya."
+    },
+    {
+      "speaker":"Pak Itam",
+      "background":"",
+      "text":"Apakah kamu bersedia nak? saya punya kamera yang bisa kamu gunakan."
+    },
+    {
+      "speaker":"Rian",
+      "background":"",
+      "text":"Baik pak, saya bisa membantu bapak. Besok saya akan datang kesana."
+    },
+    {
+      "speaker":"Pak Itam",
+      "background":"",
+      "text":"Terimakasih nak Rian, baiklah. Selamat malam nak"
+    },
+    {
+      "speaker":"Rian",
+      "background":"",
+      "text":"Selamat malam pak."
+    },
+    {
+      "speaker":"Rian",
+      "background":"Prolog 3",
+      "text":"Pak Itam minta tolong aku buat foto-fotoin beberapa tempat, aku langsung mau aja. Nggak kepikiran nolak sama sekali."
+    },
+    {
+      "speaker":"Ibu Rian",
+      "background":"",
+      "text":"Boleh itu, Nak. Kamu bantu Pak Itam, ya."
+    },
+    {
+      "speaker":"Ibu Rian",
+      "background":"",
+      "text":"Orang yang udah banyak bantu kita dulu, sekarang giliran kita yang balas kebaikannya."
+    },
+    {
+      "speaker":"Rian",
+      "background":"",
+      "text":"Iya, Bu. Katanya foto-foto itu mau dikirim ke anaknya. Udah lima tahun katanya anaknya nggak pulang-pulang."
+    },
+    {
+      "speaker":"Ibu Rian",
+      "background":"",
+      "text":"Lima tahun ya... pantesan Pak Itam sering ngelamun sendiri di teras. Semoga aja usaha kamu bisa bikin anaknya kepikiran buat pulang."
+    },
+    {
+      "speaker":"Rian",
+      "background":"",
+      "text":"Aku juga berharap gitu, Bu."
+    },
+    {
+      "speaker":"Rian",
+      "background":"Prolog 6",
+      "text":"Pagi, Pak Itam! Siap, saya udah siap berangkat hari ini."
+    },
+    {
+      "speaker":"Pak Itam",
+      "background":"",
+      "text":"Pagi, Rian. Masuklah dulu, ada yang mau bapak sampaikan sebelum kamu berangkat"
+    }
+  ]
+}

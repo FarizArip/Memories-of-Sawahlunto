@@ -10,13 +10,23 @@ public class GuardPatrol : MonoBehaviour
     [Header("Waypoint Waiting")]
     [SerializeField] private float waitTimeAtPoint = 1f;
 
+    [Header("Detection Areas")]
+    [SerializeField] private GameObject detectionKanan;
+    [SerializeField] private GameObject detectionKiri;
+
     private bool isWaitingAtPoint;
+    private bool isPatrolActive;
     private float waitTimer;
     private int currentPointIndex = 0;
     private int direction = 1;
     private Animator animator;
     private SpriteRenderer spriteRenderer;
     private Vector3 startPosition;
+
+        private void Start()
+    {
+        UpdateDetectionDirection(spriteRenderer.flipX);
+    }
 
     private void Awake()
     {
@@ -27,6 +37,12 @@ public class GuardPatrol : MonoBehaviour
     
     private void Update()
     {
+        if (!isPatrolActive)
+            return;
+
+        if (patrolPoints == null || patrolPoints.Length < 2)
+            return;
+        
         if (patrolPoints == null || patrolPoints.Length < 2)
             return;
 
@@ -64,10 +80,12 @@ public class GuardPatrol : MonoBehaviour
         if (directionX > 0.01f)
         {
             spriteRenderer.flipX = false;
+            UpdateDetectionDirection(false);
         }
         else if (directionX < -0.01f)
         {
             spriteRenderer.flipX = true;
+            UpdateDetectionDirection(true);
         }
 
         transform.position = Vector2.MoveTowards(
@@ -103,6 +121,24 @@ public class GuardPatrol : MonoBehaviour
         }
     }
 
+    public void StartPatrol()
+    {
+        ResetPatrol();
+
+        isPatrolActive = true;
+
+        UpdateDetectionDirection(spriteRenderer.flipX);
+    }
+
+    public void StopPatrol()
+    {
+        isPatrolActive = false;
+
+        animator.SetBool("IsMoving", false);
+
+        UpdateDetectionDirection(spriteRenderer.flipX);
+    }
+
     public void ResetPatrol()
     {
         transform.position = startPosition;
@@ -123,11 +159,38 @@ public class GuardPatrol : MonoBehaviour
             if (directionX > 0.01f)
             {
                 spriteRenderer.flipX = false;
+                UpdateDetectionDirection(false);
             }
             else if (directionX < -0.01f)
             {
                 spriteRenderer.flipX = true;
+                UpdateDetectionDirection(true);
             }
+        }
+    }
+
+    private void UpdateDetectionDirection(bool facingLeft)
+    {
+        if (detectionKanan != null)
+        {
+            detectionKanan.SetActive(!facingLeft);
+
+            BoxCollider2D col =
+                detectionKanan.GetComponent<BoxCollider2D>();
+
+            if (col != null)
+                col.enabled = isPatrolActive;
+        }
+
+        if (detectionKiri != null)
+        {
+            detectionKiri.SetActive(facingLeft);
+
+            BoxCollider2D col =
+                detectionKiri.GetComponent<BoxCollider2D>();
+
+            if (col != null)
+                col.enabled = isPatrolActive;
         }
     }
 }

@@ -522,6 +522,7 @@ GameObject:
   - component: {fileID: 1518853799738382106}
   - component: {fileID: 2757203054014877282}
   - component: {fileID: 8495896429065970984}
+  - component: {fileID: 8199458478572924916}
   m_Layer: 0
   m_Name: Button Map 1
   m_TagString: Untagged
@@ -642,6 +643,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8199458478572924916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2583230840390784701}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 749e0e079dadbbb498701634a7a32f6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSFX
 --- !u!1 &2645009733146970767
 GameObject:
   m_ObjectHideFlags: 0
@@ -1043,6 +1056,7 @@ GameObject:
   - component: {fileID: 659817317955695998}
   - component: {fileID: 2512235453318831652}
   - component: {fileID: 6049728397454586217}
+  - component: {fileID: 3456705792205606524}
   m_Layer: 0
   m_Name: Button Map 2
   m_TagString: Untagged
@@ -1163,6 +1177,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &3456705792205606524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5299650381016517203}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 749e0e079dadbbb498701634a7a32f6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSFX
 --- !u!1 &5466003808345393145
 GameObject:
   m_ObjectHideFlags: 0
@@ -1415,6 +1441,7 @@ GameObject:
   - component: {fileID: 4230091342037448860}
   - component: {fileID: 5235006575483836440}
   - component: {fileID: 1751219269698831144}
+  - component: {fileID: 5087469357690266804}
   m_Layer: 0
   m_Name: Button Map 4
   m_TagString: Untagged
@@ -1535,6 +1562,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &5087469357690266804
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5987864752911181238}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 749e0e079dadbbb498701634a7a32f6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSFX
 --- !u!1 &7105483286118651477
 GameObject:
   m_ObjectHideFlags: 0
@@ -1547,6 +1586,7 @@ GameObject:
   - component: {fileID: 2078455725916255432}
   - component: {fileID: 2773775715684530612}
   - component: {fileID: 7403158417668660848}
+  - component: {fileID: 2743815326289519516}
   m_Layer: 0
   m_Name: Button Map 3
   m_TagString: Untagged
@@ -1667,6 +1707,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &2743815326289519516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7105483286118651477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 749e0e079dadbbb498701634a7a32f6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSFX
 --- !u!1 &7193078918928519350
 GameObject:
   m_ObjectHideFlags: 0
@@ -1754,6 +1806,7 @@ GameObject:
   - component: {fileID: 6473266029609914190}
   - component: {fileID: 386427337336110772}
   - component: {fileID: 6414074577903308873}
+  - component: {fileID: 6964681716966115805}
   m_Layer: 0
   m_Name: Button Rumah Pak Itam
   m_TagString: Untagged
@@ -1874,6 +1927,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &6964681716966115805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7700021187099313738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 749e0e079dadbbb498701634a7a32f6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSFX
 --- !u!1 &8500948513694207033
 GameObject:
   m_ObjectHideFlags: 0

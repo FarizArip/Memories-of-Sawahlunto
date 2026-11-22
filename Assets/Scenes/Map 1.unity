@@ -8634,7 +8634,7 @@ MonoBehaviour:
   hazardStartPoint: {fileID: 2078736727}
   playerMovement: {fileID: 350891990}
   hazardNPC: {fileID: 320642471}
-  hazardDuration: 10
+  hazardDuration: 20
   hazardHUDPanel: {fileID: 901597068}
   hazardTimerText: {fileID: 345262043}
   gameplayCompletePanel: {fileID: 2023861349}
@@ -11504,6 +11504,8 @@ MonoBehaviour:
   player: {fileID: 350891987}
   cameraFollow: {fileID: 7081575029336553848}
   playerMovement: {fileID: 350891990}
+  cameraPlatforming: {fileID: 0}
+  platformingCameraStartPoint: {fileID: 0}
   respawnDelay: 2
 --- !u!1001 &1218550757
 PrefabInstance:

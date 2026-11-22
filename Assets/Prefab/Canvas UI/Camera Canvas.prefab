@@ -300,7 +300,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4681535585651198977}
   m_Layer: 0
-  m_Name: Camera Toggle
+  m_Name: Camera Prompt
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

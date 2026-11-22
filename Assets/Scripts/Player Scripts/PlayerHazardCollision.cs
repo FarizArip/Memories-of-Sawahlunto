@@ -30,7 +30,15 @@ public class PlayerHazardCollision : MonoBehaviour
             return;
 
         if (!hazardController.IsHazardActive)
-            return;
+        return;
+
+        // Putar suara ketika Rian terkena hazard
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.Hurt
+            );
+        }
 
         hazardController.RespawnPlayer();
     }
