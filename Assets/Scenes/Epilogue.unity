@@ -223,6 +223,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1916274991}
     - target: {fileID: 4748546394582331711, guid: 4bb4a16970fffcb43a3f4943daa318c8, type: 3}
+      propertyPath: nextSceneName
+      value: Hub
+      objectReference: {fileID: 0}
+    - target: {fileID: 4748546394582331711, guid: 4bb4a16970fffcb43a3f4943daa318c8, type: 3}
       propertyPath: backgroundImage
       value: 
       objectReference: {fileID: 1916274994}

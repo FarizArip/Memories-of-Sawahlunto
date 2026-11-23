@@ -15,13 +15,32 @@ MonoBehaviour:
   defaultSpeakerName: Pak Itam
   defaultPortrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
   dialogueLines:
-  - dialogueText: 'Testing Dialog '
+  - dialogueText: Selamat pagi Pak Itam, saya datang untuk melanjutkan kunjungan
+      ke tempat selanjutnya pak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Pagi nak Rian. Terima kasih sudah datang. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Testing Dialog 2
+  - dialogueText: 'Untuk tempat selanjutnya saya ingin kamu mengunjungi danau biru.  '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Testing Dialog 3
+  - dialogueText: 'Danau biru ini tempat yang cukup luas, saya dan anak saya dulu
+      cukup sering ke sana sebelum dia berangkat merantau. '
     speakerName: 
     portrait: {fileID: 0}
-  miniCutscenes: []
+  - dialogueText: Tolong kamu ambil gambar suasana danau biru yang sekarang, saya
+      ingin tahu bagaimana kondisinya
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Baik pak, saya akan segera berangkat.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Terima kasih nak Rian. Hati-hati di jalan
+    speakerName: 
+    portrait: {fileID: 0}
+  miniCutscenes:
+  - image: {fileID: 21300000, guid: 083c3bd01b9221a4eac29a61421d83f6, type: 3}
+    displayMode: 0
+    startLineIndex: 2
+    endLineIndex: 4

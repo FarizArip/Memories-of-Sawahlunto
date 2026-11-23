@@ -3,7 +3,7 @@
   "lines": [
     {
       "speaker":"Ibu Rian",
-      "background":"Prolog 3",
+      "background":"Epilog 1",
       "text":"Tadi ibu lihat, lampu dirumah Pak Itam sudah sangat redup saat ibu pulang jualan tadi. Kasihan banget sudah tidur jam segini."
     },
     {
@@ -28,12 +28,12 @@
     },
     {
       "speaker":"",
-      "background":"Prolog 4",
+      "background":"Epilog 2",
       "text":"(Suara telepon rumah berdering)"
     },
     {
       "speaker":"Pak Itam",
-      "background":"Prolog 5",
+      "background":"Epilog 3",
       "text":"Haloo, apakah ini Rian?"
     },
     {

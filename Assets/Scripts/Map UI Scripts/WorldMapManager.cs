@@ -88,6 +88,11 @@ public class WorldMapController : MonoBehaviour
 
             IsMapOpen = false;
 
+            if (GameplayHUDController.Instance != null)
+            {
+                GameplayHUDController.Instance.SetWorldMapOpen(false);
+            }
+
             if (playerMovement != null)
             {
                 playerMovement.SetMovementEnabled(true);
@@ -140,6 +145,11 @@ public class WorldMapController : MonoBehaviour
         mapPanel.SetActive(true);
         IsMapOpen = true;
 
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetWorldMapOpen(true);
+        }
+
         // Kunci pergerakan Player selama peta dibuka.
         if (playerMovement != null)
         {
@@ -155,6 +165,11 @@ public class WorldMapController : MonoBehaviour
         }
 
         IsMapOpen = false;
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetWorldMapOpen(false);
+        }
 
         if (playerMovement != null)
         {
@@ -343,5 +358,7 @@ public class WorldMapController : MonoBehaviour
 
         SceneManager.LoadScene(HubSceneName);
     }
+
+
 
 }
