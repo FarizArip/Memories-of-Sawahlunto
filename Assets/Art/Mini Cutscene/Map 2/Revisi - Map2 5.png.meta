@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: eb24594a0c75c924b800c60d2422f251
+guid: c8b60fd8c41ec8d47939be0059bc291f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5767402980221660299
-    second: Background Map 3_0
+      213: 9043902582083038457
+    second: Revisi - Map2 5_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Background Map 3_0
+      name: Revisi - Map2 5_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 4644
-        height: 1152
+        width: 320
+        height: 180
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 573db57eb8116ffa0800000000000000
-      internalID: -5767402980221660299
+      spriteID: 9fc2c445b75628d70800000000000000
+      internalID: 9043902582083038457
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Background Map 3_0: -5767402980221660299
+      Revisi - Map2 5_0: 9043902582083038457
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -40,7 +40,7 @@ MonoBehaviour:
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes:
-  - image: {fileID: 21300000, guid: 083c3bd01b9221a4eac29a61421d83f6, type: 3}
+  - image: {fileID: 21300000, guid: c8b60fd8c41ec8d47939be0059bc291f, type: 3}
     displayMode: 0
     startLineIndex: 2
     endLineIndex: 4

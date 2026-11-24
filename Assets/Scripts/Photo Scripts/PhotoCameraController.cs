@@ -53,6 +53,7 @@ public class PhotoCameraController : MonoBehaviour
     private Texture2D capturedTexture;
     private Coroutine captureCoroutine;
     private Coroutine movementRestoreCoroutine;
+    private GameplayHUDController gameplayHUDController;
 
     private bool isCameraModeActive;
     private bool isPreviewOpen;
@@ -98,6 +99,17 @@ public class PhotoCameraController : MonoBehaviour
 
     private void Start()
     {
+        gameplayHUDController =
+        FindFirstObjectByType<GameplayHUDController>();
+
+        if (gameplayHUDController == null)
+        {
+            Debug.LogWarning(
+                "GameplayHUDController tidak ditemukan!",
+                this
+            );
+        }
+        
         // Periksa apakah referensi Photo Zone sudah diisi.
         if (photoZoneToDisable == null)
         {
@@ -235,6 +247,11 @@ public class PhotoCameraController : MonoBehaviour
 
         if (photoPreviewPanel != null)
             photoPreviewPanel.SetActive(false);
+        
+        if (gameplayHUDController != null)
+        {
+            gameplayHUDController.SetPhotoCameraOpen(false);
+        }
     }
 
     // Dipanggil oleh PhotoZoneTrigger saat Player masuk atau keluar zona foto.
@@ -310,6 +327,11 @@ public class PhotoCameraController : MonoBehaviour
     private void OpenCameraMode()
     {
         isCameraModeActive = true;
+
+        if (gameplayHUDController != null)
+        {
+            gameplayHUDController.SetPhotoCameraOpen(true);
+        }
 
         MoveCameraUpForPhoto();
 
@@ -489,7 +511,7 @@ public class PhotoCameraController : MonoBehaviour
         if (isPreviewOpen)
         {
             // Tutup UI kamera dan preview terlebih dahulu.
-            ExitCameraMode(false);
+            ExitCameraMode(false, true);
 
             // Hapus Photo Zone dari daftar zona aktif,
             // lalu nonaktifkan GameObject zona tersebut.
@@ -535,10 +557,15 @@ public class PhotoCameraController : MonoBehaviour
         if (journalController != null)
         {
             journalController.OpenJournal();
+
+            if (gameplayHUDController != null)
+            {
+                gameplayHUDController.SetPhotoCameraOpen(false);
+            }
         }
     }
 
-    private void ExitCameraMode(bool deferMovementRestore)
+    private void ExitCameraMode(bool deferMovementRestore, bool keepGameplayHUDHidden = false)
     {
         if (captureCoroutine != null)
         {
@@ -585,6 +612,11 @@ public class PhotoCameraController : MonoBehaviour
             {
                 RestorePlayerMovement();
             }
+        }
+
+        if (!keepGameplayHUDHidden && gameplayHUDController != null)
+        {
+            gameplayHUDController.SetPhotoCameraOpen(false);
         }
     }
 

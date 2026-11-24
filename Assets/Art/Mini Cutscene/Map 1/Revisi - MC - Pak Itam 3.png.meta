@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 81921e8eb8eddb6418f51b10f227e593
+guid: 8bcdbf5f7d534d04da9f1286c8dce8f9
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6312428098736402027
-    second: MC - Mak Uni Storyboard_0
+      213: -5693563248068977764
+    second: Revisi - MC - Pak Itam 3_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MC - Mak Uni Storyboard_0
+      name: Revisi - MC - Pak Itam 3_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1920
-        height: 1080
+        width: 320
+        height: 180
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b6ea06f39ef3a9750800000000000000
-      internalID: 6312428098736402027
+      spriteID: c9b11a444666cf0b0800000000000000
+      internalID: -5693563248068977764
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      MC - Mak Uni Storyboard_0: 6312428098736402027
+      Revisi - MC - Pak Itam 3_0: -5693563248068977764
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

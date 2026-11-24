@@ -59,11 +59,11 @@ MonoBehaviour:
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   miniCutscenes:
-  - image: {fileID: 21300000, guid: 1ce5113226826da4d96b9caf574feda0, type: 3}
+  - image: {fileID: 21300000, guid: 7fd2916b3252f0d41a1b69febf944cb9, type: 3}
     displayMode: 0
     startLineIndex: 0
     endLineIndex: 3
-  - image: {fileID: 21300000, guid: 84b8d16e1469f6e4ab393d06108b491c, type: 3}
+  - image: {fileID: 21300000, guid: 8bcdbf5f7d534d04da9f1286c8dce8f9, type: 3}
     displayMode: 0
     startLineIndex: 6
     endLineIndex: 9
