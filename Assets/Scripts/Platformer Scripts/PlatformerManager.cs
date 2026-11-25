@@ -13,6 +13,7 @@ public class PlatformingManager : MonoBehaviour
     [Header("Platforming Objects")]
     [SerializeField] private GameObject waveSystem;
     [SerializeField] private GameObject failZone;
+    [SerializeField] private GameObject failZoneSection2;
 
     [Header("Completion UI")]
     [SerializeField] private GameObject completePanel;
@@ -46,6 +47,9 @@ public class PlatformingManager : MonoBehaviour
 
         if (failZone != null)
             failZone.SetActive(false);
+        
+        if (failZoneSection2 != null)
+            failZoneSection2.SetActive(false);
 
         if (completePanel != null)
             completePanel.SetActive(false);
@@ -115,6 +119,9 @@ public class PlatformingManager : MonoBehaviour
         if (failZone != null)
             failZone.SetActive(false);
 
+        if (failZoneSection2 != null)
+            failZoneSection2.SetActive(false);
+
         // Kunci pergerakan Rian.
         playerMovement.SetMovementEnabled(false);
 
@@ -144,6 +151,9 @@ public class PlatformingManager : MonoBehaviour
 
         if (failZone != null)
             failZone.SetActive(true);
+        
+        if (failZoneSection2 != null)
+            failZoneSection2.SetActive(true);
 
         // Pastikan kontrol Rian aktif.
         playerMovement.SetMovementEnabled(true);
@@ -166,6 +176,9 @@ public class PlatformingManager : MonoBehaviour
 
         if (failZone != null)
             failZone.SetActive(false);
+        
+        if (failZoneSection2 != null)
+            failZoneSection2.SetActive(false);
 
         // Kunci kontrol Rian.
         playerMovement.SetMovementEnabled(false);
@@ -300,6 +313,9 @@ public class PlatformingManager : MonoBehaviour
 
         if (failZone != null)
             failZone.SetActive(true);
+        
+        if (failZoneSection2 != null)
+            failZoneSection2.SetActive(true);
 
         isPlatformingActive = true;
     }
@@ -314,4 +330,71 @@ public class PlatformingManager : MonoBehaviour
             platformingCameraStartPoint.position
         );
     }
+
+    public bool PrepareForEndpointCompletion()
+    {
+        if (!isPlatformingActive ||
+            isCompleting ||
+            isFailing ||
+            isPlatformingCompleted)
+            return false;
+
+        if (!ReferencesAreValid())
+            return false;
+
+        isCompleting = true;
+
+        // Hentikan sistem platforming.
+        waveSystem.SetActive(false);
+
+        if (failZone != null)
+            failZone.SetActive(false);
+
+        if (failZoneSection2 != null)
+            failZoneSection2.SetActive(false);
+
+        // Akhiri sequence.
+        cameraPlatforming.enabled = false;
+        sequenceRespawnController.EndSequenceAtCurrentPosition();
+
+        // Akhiri sequence tanpa memindahkan Rian.
+        sequenceRespawnController.EndSequenceAtCurrentPosition();
+
+        // CameraFollow tetap nonaktif sampai teleportasi selesai.
+        cameraFollow.enabled = true;
+
+        // Selesaikan Quest Objective.
+        if (QuestManager.Instance != null &&
+            !string.IsNullOrEmpty(platformingObjectiveID))
+        {
+            if (!QuestManager.Instance.HasCompletedObjective(platformingObjectiveID))
+            {
+                bool objectiveCompleted =
+                    QuestManager.Instance.CompleteObjective(platformingObjectiveID);
+
+                if (!objectiveCompleted)
+                {
+                    Debug.LogWarning(
+                        "[PlatformingManager] Objective gagal diselesaikan: "
+                        + platformingObjectiveID
+                    );
+                }
+            }
+        }
+
+        // Mainkan suara keberhasilan.
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.GameplaySuccess
+            );
+        }
+
+        isPlatformingActive = false;
+        isPlatformingCompleted = true;
+        isCompleting = false;
+
+        return true;
+    }
+
 }

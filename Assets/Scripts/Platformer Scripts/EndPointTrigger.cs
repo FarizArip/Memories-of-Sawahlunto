@@ -1,9 +1,13 @@
+
 using UnityEngine;
 
 public class EndpointTrigger : MonoBehaviour
 {
     [Header("Platforming Manager")]
     [SerializeField] private PlatformingManager platformingManager;
+
+    [Header("Completion Handler")]
+    [SerializeField] private GameplayCompletionHandler completionHandler;
 
     [Header("Trigger Settings")]
     [SerializeField] private bool triggerOnce = true;
@@ -12,17 +16,16 @@ public class EndpointTrigger : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        // Pastikan objek yang masuk adalah Player.
         if (other.GetComponentInParent<PlayerMovement>() == null)
             return;
 
         if (triggerOnce && hasTriggered)
             return;
 
-        if (platformingManager == null)
+        if (platformingManager == null || completionHandler == null)
         {
             Debug.LogWarning(
-                "[EndpointTrigger] PlatformingManager belum dihubungkan!",
+                "[EndpointTrigger] Reference belum dihubungkan!",
                 this
             );
             return;
@@ -32,6 +35,12 @@ public class EndpointTrigger : MonoBehaviour
 
         Debug.Log("[EndpointTrigger] Rian mencapai Endpoint!");
 
-        platformingManager.CompletePlatforming();
+        if (!platformingManager.PrepareForEndpointCompletion())
+        {
+            hasTriggered = false;
+            return;
+        }
+
+        completionHandler.CompleteGameplay();
     }
 }

@@ -135,7 +135,7 @@ public class JournalController : MonoBehaviour
 
         if (typewriterEffect != null)
         {
-            typewriterEffect.Play(journalContentText);
+            typewriterEffect.Play(journalContentText, AudioManager.SoundType.JournalWriting);
         }
 
         if (playerMovement != null)

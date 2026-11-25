@@ -1,3 +1,4 @@
+
 using System.Collections;
 using TMPro;
 using UnityEngine;
@@ -11,12 +12,15 @@ public class TypewriterEffect : MonoBehaviour
     private Coroutine typingCoroutine;
     private TMP_Text currentText;
 
+    private AudioManager.SoundType? activeTypingSound;
+
     public bool IsTyping => typingCoroutine != null;
 
-    // Mulai animasi teks.
-    public void Play(TMP_Text targetText)
+    // Mulai animasi teks dengan SFX opsional.
+    public void Play(
+        TMP_Text targetText,
+        AudioManager.SoundType? typingSound = null)
     {
-        // Hentikan animasi sebelumnya jika masih berjalan.
         StopAndShowAll();
 
         if (targetText == null)
@@ -30,17 +34,25 @@ public class TypewriterEffect : MonoBehaviour
 
         currentText = targetText;
 
-        // Sembunyikan karakter sebelum animasi dimulai.
         currentText.maxVisibleCharacters = 0;
         currentText.ForceMeshUpdate();
 
         int totalCharacters = currentText.textInfo.characterCount;
 
-        // Jika tidak ada teks, langsung selesaikan.
         if (totalCharacters == 0)
         {
             StopAndShowAll();
             return;
+        }
+
+        // Mulai SFX jika jenis suara diberikan.
+        if (typingSound.HasValue &&
+            AudioManager.Instance != null)
+        {
+            activeTypingSound = typingSound.Value;
+            AudioManager.Instance.PlayLong(
+                activeTypingSound.Value, true
+            );
         }
 
         typingCoroutine = StartCoroutine(
@@ -49,8 +61,8 @@ public class TypewriterEffect : MonoBehaviour
     }
 
     private IEnumerator TypeTextRoutine(
-    TMP_Text targetText,
-    int totalCharacters)
+        TMP_Text targetText,
+        int totalCharacters)
     {
         float delay = 1f / charactersPerSecond;
 
@@ -64,6 +76,7 @@ public class TypewriterEffect : MonoBehaviour
             {
                 typingCoroutine = null;
                 currentText = null;
+                StopTypingSound();
                 yield break;
             }
 
@@ -74,9 +87,10 @@ public class TypewriterEffect : MonoBehaviour
 
         typingCoroutine = null;
         currentText = null;
+
+        StopTypingSound();
     }
 
-    // Melewati animasi dan langsung menampilkan seluruh teks.
     public bool Skip()
     {
         if (!IsTyping)
@@ -86,7 +100,6 @@ public class TypewriterEffect : MonoBehaviour
         return true;
     }
 
-    // Menghentikan animasi dan memastikan teks terlihat sepenuhnya.
     public void StopAndShowAll()
     {
         if (typingCoroutine != null)
@@ -100,6 +113,23 @@ public class TypewriterEffect : MonoBehaviour
             currentText.maxVisibleCharacters = int.MaxValue;
             currentText = null;
         }
+
+        StopTypingSound();
+    }
+
+    private void StopTypingSound()
+    {
+        if (!activeTypingSound.HasValue)
+            return;
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayLong(
+                activeTypingSound.Value, false
+            );
+        }
+
+        activeTypingSound = null;
     }
 
     private void OnDisable()

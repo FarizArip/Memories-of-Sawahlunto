@@ -236,4 +236,36 @@ public class SequenceRespawnController : MonoBehaviour
             }
         }
     }
+
+    public void EndSequenceAtCurrentPosition()
+    {
+        if (!isSequenceActive)
+            return;
+
+        // Hentikan coroutine respawn jika masih berjalan.
+        if (respawnCoroutine != null)
+        {
+            StopCoroutine(respawnCoroutine);
+            respawnCoroutine = null;
+        }
+
+        isRespawning = false;
+        isSequenceActive = false;
+
+        ShowPlayer();
+
+        // Hentikan momentum Player.
+        if (playerRigidbody != null)
+        {
+            playerRigidbody.linearVelocity = Vector2.zero;
+            playerRigidbody.angularVelocity = 0f;
+        }
+
+        if (playerMovement != null)
+        {
+            playerMovement.SetMovementEnabled(true);
+        }
+
+        sequenceStartPoint = null;
+    }
 }

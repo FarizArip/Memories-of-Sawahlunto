@@ -15,10 +15,11 @@ MonoBehaviour:
   defaultSpeakerName: Rian
   defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   dialogueLines:
-  - dialogueText: Start platformer
+  - dialogueText: Wah, ternyata ini jalan naiknya. Harus hati-hati supaya ga jatuh.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Kelas kingz
+  - dialogueText: Mana sudah mulai hujan juga, harus ekstra hati-hati kalau ada air
+      mengalir aku bisa terdorong.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

@@ -20,7 +20,11 @@ public class AudioManager : MonoBehaviour
         Map1Music,
         Map2Music,
         Map3Music,
-        Map4Music
+        Map4Music,
+        PrologueMusic,
+        EpilogueMusic,
+        JournalWriting,
+        WaterSplash
     }
 
     [System.Serializable]

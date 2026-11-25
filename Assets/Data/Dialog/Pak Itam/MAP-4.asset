@@ -15,16 +15,48 @@ MonoBehaviour:
   defaultSpeakerName: Pak Itam
   defaultPortrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
   dialogueLines:
-  - dialogueText: Terima kasih rian buat foto map 3
+  - dialogueText: 'Wah, masih sangat bersih airnya, dan suasana hijaunya juga masih
+      terjaga sama persis seperti dulu. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Ok
+  - dialogueText: 'Betul pak. Dan tadi di tengah perjalanan sempat kehujanan, untung
+      sebelumnya bertemu Pak Leman yang memberi tau untuk hati-hati. '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Wah, baguslah kalau kamu tidak kenapa-kenapa nak Rian.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Sip
+  - dialogueText: 'Di foto ini, ada anak yang bermain layangan juga rupanya. Persis
+      seperti anak saya dulu. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Mantap
+  - dialogueText: 'Iya pak. Namanya Buyung, kebetulan bertemu disana saat dia sedang
+      berpiknik dengan keluarganya. '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Ohh begitu. Bagus kalau masih ada orang yang mengunjungi Danau
+      Biru untuk berpiknik. Semoga tetap terjaga lingkungannya.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Terima kasih nak Rian. Sudah lama saya tidak melihat suasana indah
+      Danau Biru ini. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Sama-sama pak. Apakah masih ada tempat yang ingin bapak lihat lagi?
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Ada satu tempat lagi, Rian. Puncak Cemara. Ini tempat terakhir
+      yang saya ingin kamu memotret fotonya. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Saya dan anak saya dulu sangat menyukai untuk menyaksikan suasana
+      matahari tenggelam dan menyantap Sup Silungkang yang dijual disana. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Baik pak. Saya akan segera ke sana.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Terima kasih, nak Rian. Tetap hati-hati di jalan
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

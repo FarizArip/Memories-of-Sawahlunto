@@ -37,6 +37,14 @@ public class PlayerWaveHitHandler : MonoBehaviour
 
         activeWave = source;
 
+        // Play water splash SFX
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.WaterSplash
+            );
+        }
+
         pushDirection = direction >= 0 ? 1 : -1;
         pushSpeed = speed;
 
