@@ -28,3 +28,11 @@ MonoBehaviour:
     objectiveDescription: Gameplay platformer
     objectiveType: 3
     targetID: Platformer-Mode
+  - objectiveID: Buyung-DanauBiru
+    objectiveDescription: Gameplay platformer
+    objectiveType: 0
+    targetID: Buyung-Closing
+  - objectiveID: Photo-Map3
+    objectiveDescription: Gameplay platformer
+    objectiveType: 2
+    targetID: Foto-Danau-Biru

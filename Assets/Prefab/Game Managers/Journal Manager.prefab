@@ -46,4 +46,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::JournalController
   journalPanel: {fileID: 0}
   playerMovement: {fileID: 0}
-  nextAction: {fileID: 7476244043514120974, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  nextAction: {fileID: 8706556681002787966, guid: f92dc86df68f5b247b9ec7d33a46be4e, type: 3}
+  journalEntryData: {fileID: 0}
+  journalTitleText: {fileID: 0}
+  journalContentText: {fileID: 0}
+  typewriterEffect: {fileID: 0}

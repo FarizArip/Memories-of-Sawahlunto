@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
+  m_Name: Buyung - Closing
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultSpeakerName: Rian
+  defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  dialogueLines:
+  - dialogueText: Loh Buyung? Kamu kenapa ada disini?
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Hai Bang! Kita ketemu lagi hehe '
+    speakerName: Buyung
+    portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
+  - dialogueText: Aku ikut keluarga piknik ke sini sejak pagi tadi. Anginnya kencang
+      abis hujan, cocok buat main layangan.
+    speakerName: Buyung
+    portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
+  - dialogueText: Oalah, kamu piknik bareng keluarga rupanya.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Pemandangan Danau Biru dari atas sini cantik juga ya. Ternyata
+      seperti ini suasana yang selalu diingat Pak Itam. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Oiya Buyung, mau aku foto ga dari sini? Ayo aku foto
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Mau dong, ayok
+    speakerName: Buyung
+    portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
+  miniCutscenes: []

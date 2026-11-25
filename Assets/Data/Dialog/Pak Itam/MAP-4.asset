@@ -59,4 +59,16 @@ MonoBehaviour:
   - dialogueText: Terima kasih, nak Rian. Tetap hati-hati di jalan
     speakerName: 
     portrait: {fileID: 0}
-  miniCutscenes: []
+  miniCutscenes:
+  - image: {fileID: 21300000, guid: 1fa2e225b998d734981584dd26c3da97, type: 3}
+    displayMode: 0
+    startLineIndex: 0
+    endLineIndex: 2
+  - image: {fileID: 21300000, guid: 1adebf22f1ff71e4ea2d6706470cf5e3, type: 3}
+    displayMode: 0
+    startLineIndex: 3
+    endLineIndex: 5
+  - image: {fileID: 21300000, guid: 5b1db9d4e9f03d74fa84c855b4dab549, type: 3}
+    displayMode: 0
+    startLineIndex: 8
+    endLineIndex: 10
