@@ -19,6 +19,9 @@ public class QuestSaveData
     // Status apakah Story Cutscene Prolog sudah selesai.
     public bool hasCompletedPrologue = false;
 
+    // Status apakah Story Cutscene Epilog sudah selesai.
+    public bool hasCompletedEpilogue = false;
+
     // Status apa sudah pernah masuk Museum
     public bool hasEnteredMuseum = false;
 }

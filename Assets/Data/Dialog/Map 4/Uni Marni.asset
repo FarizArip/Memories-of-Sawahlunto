@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37d658031afa5c40b99ed7ae189eca6, type: 3}
+  m_Name: Uni Marni
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultSpeakerName: Uni Marni
+  defaultPortrait: {fileID: 21300000, guid: 04c71863661c41a4f846148d23373990, type: 3}
+  dialogueLines:
+  - dialogueText: 'Hey! Dek! Kamu naik darimana? Gak mungkin Pak Andi dibawah ngasih
+      lewat anak anak jam segini. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Ehh... Saya lewat jalur samping Ni, maaf.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Ya ampun, dek. Itu jalur lewat sisi bukit kan? Bahaya itu kalau
+      sudah jam segini jarak pandang sekitar kurang jelas karena gelap. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Saya tau, uni. Tapi, saya cuma pingin banget melihat pemdandangan
+      matahari terbenam hari ini. Karena saya juga diminta Pak Itam untuk memotretnya. '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Loh, Pak Itam? Dia bapak yang tinggal di daerah dekat kaki gunung
+      itu kan? '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Iya ni. Saya diminta tolong untuk memotret foto tempat-tempat
+      kenangannya bersama anaknya. Untuk nanti dikumpulkan dan diberikan pada anaknya
+      yang sudah lama merantau. '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Ohh gitu. Dulu bapak saya yang jualan sup disini dan saya ikut
+      bantu. Dulu sering liat Pak Itam dan anaknya datang sore sore membeli sup. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Jadi Uni yang gantiin bapak Uni jualan disini? '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Iya, sudah hampir 10 tahun saya disini. Sejak bapak sudah tidak
+      sanggup naik lagi karena usia. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Tapi dek. Kamu gaboleh nekat lewat jalur samping lagi, bahaya
+      itu. Lain kali kalau memang ada keperluan penting, jelaskan aja sama Pak Andi
+      baik-baik. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Atau bisa ajak orang dewasa yang nemenin supaya setidaknya ga
+      sendirian. Jangan diulangi lagi ya. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Iya uni. Maaf saya janji nggak akan ngulangin '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Yasudah, kamu mau nyoba makan Sup Silungkang dek?
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Wah, mau ni. Terima kasih banyak.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  miniCutscenes: []

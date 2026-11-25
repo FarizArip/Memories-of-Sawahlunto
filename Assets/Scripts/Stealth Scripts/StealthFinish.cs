@@ -59,6 +59,14 @@ public class StealthEndpoint : MonoBehaviour
             );
         }
 
+        // Putar SFX Gameplay Success.
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.SoundType.GameplaySuccess
+            );
+        }
+
         // Jalankan proses penyelesaian gameplay.
         completionHandler.CompleteGameplay();
     }

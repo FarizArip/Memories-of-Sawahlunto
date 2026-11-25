@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61e27c5c11b734840bd8e784241fdeae, type: 3}
+  m_Name: Map 4
+  m_EditorClassIdentifier: Assembly-CSharp::JournalData
+  journalTitle: Puncak Cemara
+  journalContent: Aku ngerti banget kenapa Pak Itam sampai nekat pengen difotoin
+    momen ini. Rasanya... kayak waktu berhenti sebentar. Tapi juga bikin aku mikir,
+    seberapa banyak momen kayak gini yang dia lewatin sendirian selama lima tahun
+    terakhir.

@@ -24,11 +24,19 @@ MonoBehaviour:
     objectiveDescription: Testing stealth mode
     objectiveType: 0
     targetID: PakAndi-Opening
+  - objectiveID: Rian-Monolog-2
+    objectiveDescription: Testing stealth mode
+    objectiveType: 0
+    targetID: Monolog-Puncak
   - objectiveID: Stealth-Map4
     objectiveDescription: Testing stealth mode
     objectiveType: 3
     targetID: Stealth-Mode
-  - objectiveID: Pakitamtest
+  - objectiveID: Uni-Marni-1
     objectiveDescription: Testing stealth mode
     objectiveType: 0
-    targetID: tesPakItam
+    targetID: Sup-Silungkang
+  - objectiveID: Photo-Map4
+    objectiveDescription: Testing stealth mode
+    objectiveType: 2
+    targetID: Foto-Puncak-Cemara

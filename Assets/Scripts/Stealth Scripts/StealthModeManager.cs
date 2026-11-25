@@ -43,6 +43,13 @@ public class StealthModeManager : MonoBehaviour
             return;
 
         isFailed = true;
+
+        // Play SFX ketika Rian tertangkap satpam.
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(AudioManager.SoundType.Hurt);
+        }
+        
         failCoroutine = StartCoroutine(FailSequence());
     }
 

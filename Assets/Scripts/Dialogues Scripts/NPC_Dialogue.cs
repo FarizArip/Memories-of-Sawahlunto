@@ -117,27 +117,44 @@ public class NPCDialogue : MonoBehaviour
         if (questManager == null || dialogueStages == null)
             return null;
 
-        // Tahap dipilih berdasarkan quest yang sedang bisa dimulai.
-        // Tahap quest yang sudah aktif atau selesai tidak dipilih ulang.
         foreach (NPCDialogueStage stage in dialogueStages)
         {
-            if (stage == null ||
-                string.IsNullOrWhiteSpace(stage.questIDToStart) ||
-                stage.dialogueData == null)
-            {
+            if (stage == null || stage.dialogueData == null)
                 continue;
-            }
 
             string questID = stage.questIDToStart;
 
-            if (questManager.IsQuestCompleted(questID))
-                continue;
+            // Jika Quest ID diisi, gunakan pemeriksaan quest
+            // seperti sistem Dialogue Stage sebelumnya.
+            if (!string.IsNullOrWhiteSpace(questID))
+            {
+                if (questManager.IsQuestCompleted(questID))
+                    continue;
 
-            if (questManager.IsQuestActive(questID))
-                continue;
+                if (questManager.IsQuestActive(questID))
+                    continue;
 
-            if (questManager.CanStartQuest(questID))
-                return stage;
+                if (!questManager.CanStartQuest(questID))
+                    continue;
+            }
+            else
+            {
+                // Stage tanpa Quest ID hanya diperbolehkan
+                // jika tidak perlu memulai quest baru.
+                if (stage.startsQuestAfterDialogue)
+                    continue;
+
+                // Jangan tawarkan dialog jika objective sudah selesai.
+                if (stage.countsAsQuestObjective &&
+                    IsObjectiveCompletedForTarget(
+                        stage.countsAsQuestObjective,
+                        stage.questTargetID))
+                {
+                    continue;
+                }
+            }
+
+            return stage;
         }
 
         return null;
