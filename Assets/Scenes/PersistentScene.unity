@@ -1589,7 +1589,7 @@ MonoBehaviour:
   allSounds:
   - Type: 0
     Clip: {fileID: 8300000, guid: 27cb97d0d7d166f409d6e1d0afbc8643, type: 3}
-    Volume: 0.5
+    Volume: 0.7
   - Type: 1
     Clip: {fileID: 8300000, guid: aefac778aedda1e40905a5f7e2835ba6, type: 3}
     Volume: 1
@@ -1620,9 +1620,12 @@ MonoBehaviour:
   - Type: 18
     Clip: {fileID: 8300000, guid: 5757bbd598aa170408e412e9dec1407f, type: 3}
     Volume: 1
+  - Type: 19
+    Clip: {fileID: 8300000, guid: 79fd564a8d3e7264ba63b20598dc3ec7, type: 3}
+    Volume: 1
   - Type: 4
     Clip: {fileID: 8300000, guid: 26efa47a2dbedd04c9900558f3607479, type: 3}
-    Volume: 0.75
+    Volume: 0.8
   - Type: 10
     Clip: {fileID: 8300000, guid: abacbe3d60f855648a6378f8d521d09a, type: 3}
     Volume: 0
@@ -1644,6 +1647,9 @@ MonoBehaviour:
   - Type: 16
     Clip: {fileID: 8300000, guid: c8ba14fd969c31c4ababb0109ec33847, type: 3}
     Volume: 0.4
+  - Type: 20
+    Clip: {fileID: 8300000, guid: 3f357b20ede34194d9e0f19a46a77167, type: 3}
+    Volume: 1
 --- !u!1 &1192909299
 GameObject:
   m_ObjectHideFlags: 0

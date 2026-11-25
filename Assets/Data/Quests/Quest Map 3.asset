@@ -36,3 +36,7 @@ MonoBehaviour:
     objectiveDescription: Gameplay platformer
     objectiveType: 2
     targetID: Foto-Danau-Biru
+  - objectiveID: Buyung-DanauBiru-2
+    objectiveDescription: Gameplay platformer
+    objectiveType: 0
+    targetID: Buyung-Closing-2

@@ -20,6 +20,10 @@ MonoBehaviour:
     objectiveDescription: Laporan ke Pak Itam dan menerima quest selanjutnya
     objectiveType: 0
     targetID: Pak Itam NPC_MAP-4
+  - objectiveID: PakAndi-1
+    objectiveDescription: Testing stealth mode
+    objectiveType: 0
+    targetID: PakAndi-Opening
   - objectiveID: Stealth-Map4
     objectiveDescription: Testing stealth mode
     objectiveType: 3

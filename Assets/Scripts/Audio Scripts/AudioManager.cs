@@ -24,7 +24,9 @@ public class AudioManager : MonoBehaviour
         PrologueMusic,
         EpilogueMusic,
         JournalWriting,
-        WaterSplash
+        WaterSplash,
+        RainAmbience,
+        DialogueTyping
     }
 
     [System.Serializable]

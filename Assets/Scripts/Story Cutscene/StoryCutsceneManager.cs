@@ -213,7 +213,10 @@ public class StoryCutsceneManager : MonoBehaviour
 
         if (typewriterEffect != null)
         {
-            typewriterEffect.Play(dialogueText);
+            typewriterEffect.Play(
+                dialogueText,
+                AudioManager.SoundType.DialogueTyping
+            );
         }
 
         if (backgroundImage != null &&

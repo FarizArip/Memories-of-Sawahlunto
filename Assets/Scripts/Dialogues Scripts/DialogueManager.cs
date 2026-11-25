@@ -164,7 +164,10 @@ public class DialogueManager : MonoBehaviour
 
         if (typewriterEffect != null)
         {
-            typewriterEffect.Play(dialogueText);
+            typewriterEffect.Play(
+                dialogueText,
+                AudioManager.SoundType.DialogueTyping
+            );
         }
 
         UpdateMiniCutsceneForCurrentLine();
