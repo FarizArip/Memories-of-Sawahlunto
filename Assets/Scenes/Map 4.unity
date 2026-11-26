@@ -327,7 +327,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4a18dab7e0a72a746b79e7265aea6833, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -948,7 +948,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4a18dab7e0a72a746b79e7265aea6833, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2522,7 +2522,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4a18dab7e0a72a746b79e7265aea6833, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4012,7 +4012,7 @@ PrefabInstance:
       objectReference: {fileID: 155374696}
     - target: {fileID: 1978773089893138472, guid: 508ed42cee0dd8243a126e564470f4ef, type: 3}
       propertyPath: photoCameraVerticalOffset
-      value: 0
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 2964206298734756314, guid: 508ed42cee0dd8243a126e564470f4ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4950,7 +4950,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4a18dab7e0a72a746b79e7265aea6833, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5083,7 +5083,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4a18dab7e0a72a746b79e7265aea6833, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -6090,7 +6090,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4a18dab7e0a72a746b79e7265aea6833, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -6704,7 +6704,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4a18dab7e0a72a746b79e7265aea6833, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -12464,7 +12464,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4a18dab7e0a72a746b79e7265aea6833, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

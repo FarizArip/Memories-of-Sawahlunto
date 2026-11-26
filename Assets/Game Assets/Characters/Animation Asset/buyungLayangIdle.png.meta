@@ -1,0 +1,537 @@
+fileFormatVersion: 2
+guid: 1027ffc92d77bdd4ca659c4f8bef037f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1509551295238688076
+    second: buyungLayangIdle_0
+  - first:
+      213: 2428059656194617845
+    second: buyungLayangIdle_1
+  - first:
+      213: 417662174600403381
+    second: buyungLayangIdle_2
+  - first:
+      213: -7916503594940987499
+    second: buyungLayangIdle_3
+  - first:
+      213: -4389118062764001729
+    second: buyungLayangIdle_4
+  - first:
+      213: 4140076880550940430
+    second: buyungLayangIdle_5
+  - first:
+      213: -2672075200297761169
+    second: buyungLayangIdle_6
+  - first:
+      213: 763098829383888788
+    second: buyungLayangIdle_7
+  - first:
+      213: 39906401269978019
+    second: buyungLayangIdle_8
+  - first:
+      213: -36399440216881150
+    second: buyungLayangIdle_9
+  - first:
+      213: 8123759345797099552
+    second: buyungLayangIdle_10
+  - first:
+      213: 309582637112124233
+    second: buyungLayangIdle_11
+  - first:
+      213: -8242543255736504200
+    second: buyungLayangIdle_12
+  - first:
+      213: 8156030066854346860
+    second: buyungLayangIdle_13
+  - first:
+      213: 859065040648498778
+    second: buyungLayangIdle_14
+  - first:
+      213: -1900157743665579479
+    second: buyungLayangIdle_15
+  - first:
+      213: 49736776251029633
+    second: buyungLayangIdle_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: buyungLayangIdle_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4dcee2b7e003f410800000000000000
+      internalID: 1509551295238688076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1ffe4946332b120800000000000000
+      internalID: 2428059656194617845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_2
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b99c21f885dbc500800000000000000
+      internalID: 417662174600403381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_3
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59780708cede22290800000000000000
+      internalID: -7916503594940987499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_4
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3673bf5068b613c0800000000000000
+      internalID: -4389118062764001729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_5
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fcb00ecf1847930800000000000000
+      internalID: 4140076880550940430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_6
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f660f1933c1eaead0800000000000000
+      internalID: -2672075200297761169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_7
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f61fd9752179a00800000000000000
+      internalID: 763098829383888788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_8
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a316f719a6cd8000800000000000000
+      internalID: 39906401269978019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_9
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20889d7e6eeae7ff0800000000000000
+      internalID: -36399440216881150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_10
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 0
+        width: 77
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020fefe55146db070800000000000000
+      internalID: 8123759345797099552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_12
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870b80c649a9c9d80800000000000000
+      internalID: -8242543255736504200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_13
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c604240222a003170800000000000000
+      internalID: 8156030066854346860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_14
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e6fca5a130ceb00800000000000000
+      internalID: 859065040648498778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_15
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92afa9f799841a5e0800000000000000
+      internalID: -1900157743665579479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buyungLayangIdle_16
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 0
+        width: 76
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18837b0a553b0b000800000000000000
+      internalID: 49736776251029633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 09e08537e5e24584d88299808f896872
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      buyungLayangIdle_0: 1509551295238688076
+      buyungLayangIdle_1: 2428059656194617845
+      buyungLayangIdle_10: 8123759345797099552
+      buyungLayangIdle_11: 309582637112124233
+      buyungLayangIdle_12: -8242543255736504200
+      buyungLayangIdle_13: 8156030066854346860
+      buyungLayangIdle_14: 859065040648498778
+      buyungLayangIdle_15: -1900157743665579479
+      buyungLayangIdle_16: 49736776251029633
+      buyungLayangIdle_2: 417662174600403381
+      buyungLayangIdle_3: -7916503594940987499
+      buyungLayangIdle_4: -4389118062764001729
+      buyungLayangIdle_5: 4140076880550940430
+      buyungLayangIdle_6: -2672075200297761169
+      buyungLayangIdle_7: 763098829383888788
+      buyungLayangIdle_8: 39906401269978019
+      buyungLayangIdle_9: -36399440216881150
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
