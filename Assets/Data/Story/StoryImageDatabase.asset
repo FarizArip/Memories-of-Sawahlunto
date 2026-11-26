@@ -39,5 +39,5 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 94b195e3926f5fa46931a7ef69bd0e95, type: 3}
   - id: Epilog 4
     sprite: {fileID: 21300000, guid: 9f576a16458a8cf44b8480167b3fda72, type: 3}
-  - id: Ending 5
+  - id: Epilog 5
     sprite: {fileID: 21300000, guid: 16f0dfe62cd79b148a2bc59d502320d6, type: 3}
