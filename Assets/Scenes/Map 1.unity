@@ -4958,7 +4958,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 6
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 8a3ea6f8462d7e84e9abe222a33691d3, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 15cc8fa8c1870f34393f0a2bd83ed0a1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4994,8 +4994,8 @@ Transform:
   m_GameObject: {fileID: 478398335}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.003, y: 0.34, z: 0}
-  m_LocalScale: {x: -0.15646, y: 0.15646, z: 0.22342488}
+  m_LocalPosition: {x: 0.001, y: 0.336, z: 0}
+  m_LocalScale: {x: -0.18323031, y: 0.18323031, z: 0.2616529}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1690748399}
@@ -5049,7 +5049,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 6
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 8a3ea6f8462d7e84e9abe222a33691d3, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 15cc8fa8c1870f34393f0a2bd83ed0a1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -18432,8 +18432,8 @@ Transform:
   m_GameObject: {fileID: 2070339191}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.016, y: 0.317, z: 0}
-  m_LocalScale: {x: 0.15279043, y: 0.15279043, z: 0.15279043}
+  m_LocalPosition: {x: 0.015, y: 0.3391, z: 0}
+  m_LocalScale: {x: 0.22076689, y: 0.22076689, z: 0.22076689}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 320642468}
@@ -18487,7 +18487,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 6
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 8a3ea6f8462d7e84e9abe222a33691d3, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 15cc8fa8c1870f34393f0a2bd83ed0a1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -20133,7 +20133,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6361469791640197008, guid: c09429a12a2d9954eb60e47400d6dce5, type: 3}
       propertyPath: m_Name
-      value: Scene Music Contoller
+      value: Scene Music Controller
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

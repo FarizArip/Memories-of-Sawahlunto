@@ -30,6 +30,7 @@ public class GameplayHUDController : MonoBehaviour
     private bool sceneAllowsHUD;
     private bool isPhotoCameraOpen;
     private bool isWorldMapOpen;
+    private bool isEpilogueCutsceneActive;
     public static GameplayHUDController Instance { get; private set; }
 
     private void Awake()
@@ -73,6 +74,12 @@ public class GameplayHUDController : MonoBehaviour
 
     private void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        // Reset status Epilogue ketika meninggalkan scene Hub.
+        if (scene.name != "Hub")
+        {
+            isEpilogueCutsceneActive = false;
+        }
+
         ApplySceneRules(scene);
     }
 
@@ -157,6 +164,7 @@ public class GameplayHUDController : MonoBehaviour
                 sceneAllowsHUD &&
                 !isPhotoCameraOpen &&
                 !isWorldMapOpen &&
+                !isEpilogueCutsceneActive &&
                 IsCurrentSceneFullHUD()
             );
         }
@@ -188,5 +196,11 @@ public class GameplayHUDController : MonoBehaviour
         {
             mapHint.SetActive(isVisible);
         }
+    }
+
+    public void SetEpilogueCutsceneActive(bool isActive)
+    {
+        isEpilogueCutsceneActive = isActive;
+        RefreshHUD();
     }
 }

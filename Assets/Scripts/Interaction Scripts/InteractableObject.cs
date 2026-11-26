@@ -94,6 +94,8 @@ public class InteractableObject : MonoBehaviour
         // langsung jalankan cutscene.
         if (storyCutsceneTrigger != null)
         {
+            HideInteractionIndicator();
+            PlayInteractionSound();
             storyCutsceneTrigger.PlayCutscene();
             return;
         }

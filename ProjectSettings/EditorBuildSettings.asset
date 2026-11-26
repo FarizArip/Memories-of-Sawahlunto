@@ -33,7 +33,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Map 4.unity
     guid: 7fb3e0335850ce9439ab2ff7ad857fe6
   - enabled: 1
-    path: Assets/Scenes/Epilogue.unity
+    path: Assets/Scenes/Credits.unity
     guid: e28686098477d114aa5b9b5b801d46ef
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

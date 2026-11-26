@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 3682626791253910473}
   - component: {fileID: 4507501316032325574}
   m_Layer: 0
-  m_Name: Scene Music Contoller
+  m_Name: Old Scene Music
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

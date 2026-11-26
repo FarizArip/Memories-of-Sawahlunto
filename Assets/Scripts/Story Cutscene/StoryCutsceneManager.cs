@@ -163,6 +163,21 @@ public class StoryCutsceneManager : MonoBehaviour
         currentCutsceneID = cutsceneID;
         IsCutsceneActive = true;
 
+        if (currentCutsceneID == "Epilog" &&
+        GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetEpilogueCutsceneActive(true);
+        }
+
+        // Gunakan BGM khusus untuk cutscene Epilogue.
+        if (currentCutsceneID == "Epilog" &&
+            AudioManager.Instance != null)
+        {
+            AudioManager.Instance.ChangeMusic(
+                AudioManager.SoundType.EpilogueMusic
+            );
+        }
+
         if (playerMovement != null)
         {
             playerMovement.SetMovementEnabled(false);
@@ -269,6 +284,12 @@ public class StoryCutsceneManager : MonoBehaviour
         }
         
         IsCutsceneActive = false;
+
+        if (currentCutsceneID == "Epilog" &&
+            GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetEpilogueCutsceneActive(false);
+        }
 
         if (cutscenePanel != null)
         {

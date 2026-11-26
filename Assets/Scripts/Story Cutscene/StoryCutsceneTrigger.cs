@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class StoryCutsceneTrigger : MonoBehaviour
@@ -6,6 +7,16 @@ public class StoryCutsceneTrigger : MonoBehaviour
 
     public void PlayCutscene()
     {
+        if (string.IsNullOrWhiteSpace(cutsceneID))
+        {
+            Debug.LogWarning(
+                "StoryCutsceneTrigger: Cutscene ID belum diisi.",
+                this
+            );
+
+            return;
+        }
+
         if (StoryCutsceneManager.Instance == null)
         {
             Debug.LogWarning(
@@ -15,8 +26,6 @@ public class StoryCutsceneTrigger : MonoBehaviour
             return;
         }
 
-        StoryCutsceneManager.Instance.StartCutscene(
-            cutsceneID
-        );
+        StoryCutsceneManager.Instance.StartCutscene(cutsceneID);
     }
 }
