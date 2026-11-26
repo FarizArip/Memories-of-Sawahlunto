@@ -35,6 +35,20 @@ public class QuestManager : MonoBehaviour
         }
     }
 
+    // Objective yang sedang aktif.
+    public QuestObjectiveData ActiveObjective
+    {
+        get
+        {
+            QuestData activeQuest = ActiveQuest;
+
+            if (activeQuest == null)
+                return null;
+
+            return GetNextIncompleteObjective(activeQuest);
+        }
+    }
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
