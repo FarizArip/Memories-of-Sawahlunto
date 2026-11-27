@@ -15,4 +15,26 @@ public class MainMenu : MonoBehaviour
     {
         Application.Quit();
     }
+
+    public void OpenCredits()
+    {
+        CreditsController.SkipOpeningOnNextLoad = true;
+
+        SceneManager.LoadScene("Credits");
+    }
+
+    public void OpenSettings()
+    {
+        SettingsAudioController settingsController =
+            FindFirstObjectByType<SettingsAudioController>();
+
+        if (settingsController != null)
+        {
+            settingsController.OpenSettings();
+        }
+        else
+        {
+            Debug.LogWarning("SettingsAudioController tidak ditemukan!");
+        }
+    }
 }

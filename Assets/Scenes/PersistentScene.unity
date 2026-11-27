@@ -3980,7 +3980,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Game Objective
+  m_text: Petunjuk Misi
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
   m_sharedMaterial: {fileID: -8586757457359775952, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
@@ -5249,16 +5249,21 @@ MonoBehaviour:
     objectiveID: 
     showAfterQuestID: 
     description: Bicara dengan Pak Itam
-  - objectiveType: 0
-    questID: MAP_1
-    objectiveID: NPC_Interaction_1
+  - objectiveType: 1
+    questID: MAP_4
+    objectiveID: Rian-Monolog-0
     showAfterQuestID: 
     description: Kunjungi Pasar Sawahlunto
   - objectiveType: 0
     questID: MAP_1
+    objectiveID: NPC_Interaction_1
+    showAfterQuestID: 
+    description: Bicara dengan warga sekitar
+  - objectiveType: 0
+    questID: MAP_1
     objectiveID: Hazard-Map1
     showAfterQuestID: 
-    description: Jelajahi Pasar Sawahlunto
+    description: Bicara dengan warga sekitar
   - objectiveType: 0
     questID: MAP_1
     objectiveID: NPC_Interaction_2
@@ -5344,6 +5349,66 @@ MonoBehaviour:
     objectiveID: 
     showAfterQuestID: MAP_2
     description: Kembali Ke Rumah Pak Itam
+  - objectiveType: 0
+    questID: MAP_3
+    objectiveID: DaLeman-1
+    showAfterQuestID: 
+    description: Kunjungi Danau Biru
+  - objectiveType: 0
+    questID: MAP_3
+    objectiveID: Platformer-Map3
+    showAfterQuestID: 
+    description: Kunjungi Titik Puncak Danau Biru
+  - objectiveType: 0
+    questID: MAP_3
+    objectiveID: Buyung-DanauBiru
+    showAfterQuestID: 
+    description: Temui Buyung di Titik Puncak Danau Biru
+  - objectiveType: 0
+    questID: MAP_3
+    objectiveID: Photo-Map3
+    showAfterQuestID: 
+    description: Potret Foto Danau Biru bersama Buyung
+  - objectiveType: 0
+    questID: MAP_3
+    objectiveID: Buyung-DanauBiru-2
+    showAfterQuestID: 
+    description: Berpamitan Dengan Buyung
+  - objectiveType: 1
+    questID: 
+    objectiveID: 
+    showAfterQuestID: MAP_3
+    description: Kembali ke Rumah Pak Itam
+  - objectiveType: 0
+    questID: MAP_4
+    objectiveID: PakAndi-1
+    showAfterQuestID: 
+    description: Kunjungi Puncak Cemara
+  - objectiveType: 0
+    questID: MAP_4
+    objectiveID: Rian-Monolog-2
+    showAfterQuestID: 
+    description: Pikirkan cara lain ke Puncak Cemara
+  - objectiveType: 0
+    questID: MAP_4
+    objectiveID: Stealth-Map4
+    showAfterQuestID: 
+    description: Gunakan Jalur Samping ke Puncak Cemara
+  - objectiveType: 0
+    questID: MAP_4
+    objectiveID: Uni-Marni-1
+    showAfterQuestID: 
+    description: Lanjutkan ke Puncak Cemara
+  - objectiveType: 0
+    questID: MAP_4
+    objectiveID: Photo-Map4
+    showAfterQuestID: 
+    description: Potret Foto Puncak Cemara
+  - objectiveType: 1
+    questID: 
+    objectiveID: 
+    showAfterQuestID: MAP_4
+    description: Kembali ke Rumah Pak Itam
 --- !u!1 &1613956832
 GameObject:
   m_ObjectHideFlags: 0
@@ -5429,7 +5494,19 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1193920510}
         m_TargetAssemblyTypeName: PauseManager, Assembly-CSharp
-        m_MethodName: ResumeGame
+        m_MethodName: CloseSettings
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1642170893}
+        m_TargetAssemblyTypeName: SettingsAudioController, Assembly-CSharp
+        m_MethodName: CloseSettings
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -5609,6 +5686,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SettingsAudioController
   masterVolumeSlider: {fileID: 1320059141}
+  settingsPanel: {fileID: 1073304394}
 --- !u!1 &1702756676
 GameObject:
   m_ObjectHideFlags: 0

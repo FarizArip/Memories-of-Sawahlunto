@@ -32,6 +32,11 @@ public class PhotoGalleryController : MonoBehaviour
         galleryPanel.SetActive(true);
         IsOpen = true;
 
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetPhotoGalleryOpen(true);
+        }
+
         if (playerMovement != null)
         {
             playerMovement.SetMovementEnabled(false);
@@ -45,6 +50,11 @@ public class PhotoGalleryController : MonoBehaviour
 
         galleryPanel.SetActive(false);
         IsOpen = false;
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetPhotoGalleryOpen(false);
+        }
 
         if (playerMovement != null)
         {

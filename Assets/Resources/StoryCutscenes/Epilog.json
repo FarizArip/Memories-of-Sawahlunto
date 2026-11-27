@@ -4,27 +4,27 @@
     {
       "speaker":"Pak Itam",
       "background":"Epilog 1",
-      "text":"Aduh... persis seperti yang saya kenang. Matahari tenggelam di balik bukit itu, tidak berubah sedikit pun."
+      "text":"Wah... persis seperti yang saya kenang. Matahari terbenam di balik bukit itu, tidak berubah sedikit pun."
     },
     {
       "speaker":"Rian",
       "background":"",
-      "text":"Saya juga sempat ketemu Uni Marni di sana, Pak. Katanya dia yang gantiin bapaknya jualan sup Silungkang di puncak."
+      "text":"Pemandangan matahari terbenam di Puncak Cemara indah banget pak. Saya tadi sempat ketemu Uni Marni di sana dan mencoba Sup Silungkang dagangannya. Uni cerita sekarang dia yang gantiin bapaknya jualan sup Silungkang di puncak."
     },
     {
       "speaker":"Pak Itam",
       "background":"",
-      "text":"Uni Marni... aduh, sudah dewasa ya dia. Rasanya baru kemarin saya lihat dia remaja, ikut bantu-bantu dekat tempat dagang bapaknya."
+      "text":"Uni Marni... wah sudah dewasa ya dia. Rasanya belum lama saya lihat dia remaja, ikut bantu-bantu dekat tempat dagang bapaknya waktu masih bugar."
     },
     {
       "speaker":"Rian",
       "background":"",
-      "text":"Pak... saya harus cerita sesuatu. Tadi saya sebenarnya naik lewat jalur nggak resmi, karena udah kelewat jam masuk. Uni Marni sempat marahin saya soal itu."
+      "text":"Tapi pak... saya harus cerita sesuatu. Tadi saya sebenarnya bukan naik lewat jalur utama, karena udah terlalu sore saya tidak diberi lewat sendirian. Sempat kena omel Uni Marni waktu saya sampai di puncak"
     },
     {
       "speaker":"Pak Itam",
       "background":"Epilog 2",
-      "text":"Astaga, Rian... jangan diulang lagi cara itu. Foto ini memang penting bagi bapak, tapi keselamatan kamu lebih penting lagi, dan jangan sampai karena itu kamu melanggar aturan."
+      "text":"Astaga, nak Rian. Jangan diulang lagi cara itu. Foto ini memang penting bagi bapak, tapi keselamatan kamu lebih diutamakan, dan jangan sampai karena itu kamu melanggar aturan."
     },
     {
       "speaker":"Rian",
@@ -34,7 +34,7 @@
     {
       "speaker":"Pak Itam",
       "background":"Epilog 3",
-      "text":"Lima tempat sudah lengkap, Rian. Kenangan saya dengan anak, kini tersimpan kembali yang baru."
+      "text":"Lima foto tempat sudah lengkap, Rian. Kenangan saya dengan anak, kini tersimpan kembali dengan suasana yang baru."
     },
     {
       "speaker":"Pak Itam",
@@ -44,7 +44,17 @@
     {
       "speaker":"Rian",
       "background":"",
-      "text":"Sama-sama, Pak. Semoga foto-foto dan pesan kenangannya bisa tersampaikan dengan baik."
+      "text":"Sama-sama, Pak. Semoga foto-foto dan pesan bapak bisa tersampaikan dengan baik."
+    },
+    {
+      "speaker":"Rian",
+      "background":"",
+      "text":"Kalau begitu, saya izin pamit ya pak."
+    },
+    {
+      "speaker":"Pak Itam",
+      "background":"",
+      "text":"Baik, nak. Sekali lagi terima kasih banyak sudah mau membantu saya dan hati-hati di jalan"
     },
     {
       "speaker":"Pak Itam",
@@ -54,7 +64,7 @@
     {
       "speaker":"Pak Itam",
       "background":"",
-      "text":"Semoga ini bisa menggerakkannya untuk kembali pulang."
+      "text":"Semoga ini bisa mengingatkannya tentang kenangan bahagianya disini dan memudahkannya untuk mau kembali pulang."
     },
     {
       "speaker":"Pak Itam",
@@ -64,7 +74,7 @@
     {
       "speaker":"Pak Itam",
       "background":"",
-      "text":"Bapak mau menceritakan kembali tempat tempat yang dulu sering kita datangi di Sawahlunto. Bapak juga ada foto-fotonya."
+      "text":"Bapak mau menceritakan kembali tempat tempat yang dulu sering kita datangi di Sawahlunto. Bapak juga ada foto-fotonya yang terbaru."
     }
   ]
 }

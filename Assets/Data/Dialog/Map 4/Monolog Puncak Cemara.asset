@@ -15,14 +15,15 @@ MonoBehaviour:
   defaultSpeakerName: Rian
   defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   dialogueLines:
-  - dialogueText: ...
+  - dialogueText: Haduh gimana ini...
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Nggak mungkin aku nunggu besok. Momen hari ini udah pas banget
       yang ingin Pak Itam lihat. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Hmm
+  - dialogueText: Hmm. Sepertinya ada jalan lain untuk ke atas, aku bisa lewat samping
+      aja deh.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Maaf pak satpam. Sekali ini saja. '

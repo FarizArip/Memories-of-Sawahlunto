@@ -7,6 +7,9 @@ public class SettingsAudioController : MonoBehaviour
     [Header("UI References")]
     [SerializeField] private Slider masterVolumeSlider;
 
+    [Header("Settings Panel")]
+    [SerializeField] private GameObject settingsPanel;
+
     private const string VolumeKey = "MasterVolume";
 
     private void Start()
@@ -38,5 +41,15 @@ public class SettingsAudioController : MonoBehaviour
         {
             masterVolumeSlider.onValueChanged.RemoveListener(SetMasterVolume);
         }
+    }
+
+    public void OpenSettings()
+    {
+        settingsPanel.SetActive(true);
+    }
+
+    public void CloseSettings()
+    {
+        settingsPanel.SetActive(false);
     }
 }

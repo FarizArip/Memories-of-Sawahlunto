@@ -15,7 +15,7 @@ public class GameplayHUDController : MonoBehaviour
     [SerializeField] private string[] pauseOnlySceneNames =
     {
         "Prologue",
-        "Epilogue"
+        "Credits"
     };
 
     [SerializeField] private string[] fullHUDSceneNames =
@@ -30,11 +30,12 @@ public class GameplayHUDController : MonoBehaviour
     private bool sceneAllowsHUD;
     private bool isPhotoCameraOpen;
     private bool isWorldMapOpen;
+    private bool isPhotoGalleryOpen;
+    private bool isJournalOpen;
     private bool isEpilogueCutsceneActive;
     public static GameplayHUDController Instance { get; private set; }
     private bool isDialogueActive;
     private bool isStoryCutsceneActive;
-    private bool isJournalOpen;
     private bool isHiddenObjectActive;
     private bool isArrangeObjectActive;
     private bool isHazardActive;
@@ -44,10 +45,12 @@ public class GameplayHUDController : MonoBehaviour
         get
         {
             return sceneAllowsHUD &&
+                SceneManager.GetActiveScene().name != "Credits" &&
                 !isDialogueActive &&
                 !isStoryCutsceneActive &&
                 !isJournalOpen &&
                 !isWorldMapOpen &&
+                !isPhotoGalleryOpen &&
                 !isHiddenObjectActive &&
                 !isArrangeObjectActive &&
                 !isHazardActive;
@@ -209,6 +212,11 @@ public class GameplayHUDController : MonoBehaviour
     {
         isWorldMapOpen = isOpen;
         RefreshHUD();
+    }
+
+    public void SetPhotoGalleryOpen(bool isOpen)
+    {
+        isPhotoGalleryOpen = isOpen;
     }
 
     public void SetMapHintVisible(bool isVisible)

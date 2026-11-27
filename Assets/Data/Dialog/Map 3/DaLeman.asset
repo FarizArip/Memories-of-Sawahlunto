@@ -18,7 +18,7 @@ MonoBehaviour:
   - dialogueText: Permisi Pak, jalan ini benar untuk ke Danau Biru ya?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Iya benar, nak. Kamu mau naik ke titik pandang danau? '
+  - dialogueText: 'Iya benar, nak. Kamu mau naik ke titik puncak untuk melihat danau? '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Iya pak. Saya dimintai tolong oleh Pak Itam untuk memotret foto
@@ -30,25 +30,22 @@ MonoBehaviour:
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Tapi hari ini langit sudah mendung dari pagi, kelihatannya nanti
-      akan turun hujan. Kalau hujan, tanahnya jadi licin kamu harus hati-hati ya.
+      akan turun hujan. Kalau hujan, banyak aliran air yang menurun dan rawan membuat
+      orang tergelincir.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Baik pak, saya akan menyusuri dengan hati-hati.
+  - dialogueText: Kalau nanti kamu naik dan ditengah jalan turun hujan, pelan-pelan
+      saja jalannya. Bisa berhenti sebentar untuk melihat situasi di depan dan pastikan
+      sudah aman dilewati.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Baik pak terima kasih sudah memperingatkan.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Bagus. Kalau di tengah perjalanan hujan turun, kamu jangan memaksa
-      jalan terus, berhenti dulu sebentar kalau perlu sebelum melanjutkan. '
+  - dialogueText: 'Baiklah, hati-hati di jalan ke atas nak. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Baik pak terima kasih.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Saya mau tanya pak. Danau Biru itu tempatnya seperti apa? Kenapa
-      bisa jadi salah satu tempat wisata disini?
-    speakerName: Rian
-    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Danau Biru itu tempatnya seperti apa pak? Kenapa bisa jadi salah
-      satu tempat wisata disini?
-    speakerName: 
-    portrait: {fileID: 0}
   miniCutscenes: []

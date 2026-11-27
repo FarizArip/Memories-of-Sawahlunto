@@ -18,49 +18,38 @@ public class CreditsController : MonoBehaviour
     [Header("Scene")]
     [SerializeField] private string mainMenuSceneName = "Main Menu";
 
+    public static bool SkipOpeningOnNextLoad;
+
     private void Start()
     {
-        openingPanel.SetActive(true);
-        creditsPanel.SetActive(false);
+        bool skipOpening = SkipOpeningOnNextLoad;
 
-        StartCoroutine(PlayCredits());
+        // Reset agar tidak terbawa ke kunjungan Credits berikutnya.
+        SkipOpeningOnNextLoad = false;
+
+        openingPanel.SetActive(!skipOpening);
+        creditsPanel.SetActive(skipOpening);
+
+        StartCoroutine(PlayCredits(skipOpening));
     }
 
-    private IEnumerator PlayCredits()
+    private IEnumerator PlayCredits(bool skipOpening)
     {
-        // Tampilkan pesan pembuka
-        yield return new WaitForSecondsRealtime(openingDuration);
+        if (!skipOpening)
+        {
+            // Tampilkan pesan pembuka
+            yield return new WaitForSecondsRealtime(openingDuration);
 
-        // Persiapkan ukuran UI
-        Canvas.ForceUpdateCanvases();
+            // Persiapkan ukuran UI
+            Canvas.ForceUpdateCanvases();
 
-        openingPanel.SetActive(false);
-        creditsPanel.SetActive(true);
-
-        // while (true)
-        // {
-        //     Vector2 position = creditsContent.anchoredPosition;
-
-        //     position.y += scrollSpeed * Time.unscaledDeltaTime;
-
-        //     creditsContent.anchoredPosition = position;
-
-        //     yield return null;
-
-        //     // Periksa apakah bagian bawah CreditsContent
-        //     // sudah melewati bagian atas Viewport.
-        //     Vector3[] corners = new Vector3[4];
-
-        //     creditsContent.GetWorldCorners(corners);
-
-        //     float contentBottom = corners[0].y;
-        //     float viewportTop = viewport.TransformPoint(
-        //         new Vector3(0, viewport.rect.height, 0)
-        //     ).y;
-
-        //     if (contentBottom > viewportTop)
-        //         break;
-        // }
+            openingPanel.SetActive(false);
+            creditsPanel.SetActive(true);
+        }
+        else
+        {
+            Canvas.ForceUpdateCanvases();
+        }
 
         Vector3[] contentCorners = new Vector3[4];
         Vector3[] viewportCorners = new Vector3[4];

@@ -18,8 +18,8 @@ MonoBehaviour:
   - dialogueText: Waduh, di depan ada satpam yang patroli.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Aku harus melewati mereka tanpa ketahuan. Dengan bersembunyi dibalik
-      semak-semak ini.
+  - dialogueText: Aku harus melewati mereka tanpa ketahuan dengan bersembunyi di
+      balik semak-semak ini.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

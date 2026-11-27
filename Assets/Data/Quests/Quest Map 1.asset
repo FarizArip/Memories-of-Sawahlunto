@@ -21,6 +21,10 @@ MonoBehaviour:
     objectiveDescription: Berbicara dengan Pak Itam untuk menerima quest
     objectiveType: 0
     targetID: Pak Itam NPC_MAP-1
+  - objectiveID: Rian-Monolog-0
+    objectiveDescription: 
+    objectiveType: 0
+    targetID: Monolog-Map1
   - objectiveID: NPC_Interaction_1
     objectiveDescription: Berinteraksi dengan Mak Uni
     objectiveType: 0
