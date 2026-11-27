@@ -5249,8 +5249,8 @@ MonoBehaviour:
     objectiveID: 
     showAfterQuestID: 
     description: Bicara dengan Pak Itam
-  - objectiveType: 1
-    questID: MAP_4
+  - objectiveType: 0
+    questID: MAP_1
     objectiveID: Rian-Monolog-0
     showAfterQuestID: 
     description: Kunjungi Pasar Sawahlunto
