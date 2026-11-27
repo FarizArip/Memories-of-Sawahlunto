@@ -18,7 +18,7 @@ MonoBehaviour:
   - dialogueText: Saya sudah menemukan semua barangnya pak.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Saya tadi menemukan peluit ini buat apa ya? '
+  - dialogueText: Peluit ini bentuknya agak unik, ini peluit untuk apa pak?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Ini peluit masinis, dulu biasa digunakan untuk memberi sinyal
@@ -29,41 +29,42 @@ MonoBehaviour:
       peluit ini, sampai sempat saya berikan peluit cadangan untuknya. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Wah, ternyata dulu stasiun pake peluit ya.
+  - dialogueText: Wah kedengeran seru
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Saya juga menemukan foto keluarga ini, kelihatannya seperti foto
-      Pak Itam dan yang disebelahnya ini anaknya? '
+      Pak Itam dan yang disebelahnya ini anaknya ya? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Iya benar. Kalau tidak salah foto itu waktu terakhir mereka berdua
-      naik kereta api bersama disini sebelum anaknya pergi merantau. '
+      naik kereta api bersama disini sebelum anaknya beranjak dewasa pergi merantau. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Kalau tidak salah lokomotif di foto itu jenis seri E1060. Saya
-      jadi teringat waktu lokomomotif itu masih beroperasi
+      jadi teringat waktu lokomotif itu masih beroperasi dan ditumpangi banyak orang
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Wah. Pak Itam belum pernah cerita soal ini pada saya '
+  - dialogueText: Wah begitu rupanya. Saya baru tau soal ini karena Pak Itam belum
+      menceritakannya.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Mungkin belum waktunya nak. Tapi karena kamu menemukan fotonya
-      coba berikan ke Pak Itam, mungkin dia mau menceritakannya. '
+      disini coba berikan ke Pak Itam, mungkin dia mau menceritakannya. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Baik Pak, akan saya berikan ke Pak Itam nanti.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Apa kamu masih ada yang perlu dilakukan? Hari sudah mulai gelap
+  - dialogueText: Oh iya, kamu masih ada yang perlu dilakukan? Hari sudah mulai gelap
       sebaiknya kamu cepat pulang saja kalau sudah selesai.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Saya masih perlu memotret foto area museum ini pak, dan saya juga
-      perlu menuliskannya di jurnal. Tidak akan lama.
+  - dialogueText: Saya masih perlu memotret foto area museum dan menulis jurnal pak.
+      Tidak akan lama kok.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Baiklah. Setelah selesai kamu segera pulang saja, saya mau istirahat
-      dulu
+  - dialogueText: Baiklah. Setelah selesai kamu segera pulang saja ya, saya mau istirahat
+      dulu.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Baik pak, terima kasih banyak.

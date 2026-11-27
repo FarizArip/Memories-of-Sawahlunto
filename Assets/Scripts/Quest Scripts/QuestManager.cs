@@ -49,6 +49,26 @@ public class QuestManager : MonoBehaviour
         }
     }
 
+    // Mengambil Quest ID terakhir yang berhasil diselesaikan.
+    public string LastCompletedQuestID
+    {
+        get
+        {
+            QuestSaveData data = SaveData;
+
+            if (data == null ||
+                data.completedQuestIDs == null ||
+                data.completedQuestIDs.Count == 0)
+            {
+                return null;
+            }
+
+            return data.completedQuestIDs[
+                data.completedQuestIDs.Count - 1
+            ];
+        }
+    }
+
     private void Awake()
     {
         if (Instance != null && Instance != this)

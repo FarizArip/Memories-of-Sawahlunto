@@ -545,6 +545,85 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 132541266}
   m_CullTransparentMesh: 1
+--- !u!1 &143516302
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 143516303}
+  - component: {fileID: 143516304}
+  - component: {fileID: 143516305}
+  m_Layer: 0
+  m_Name: Text Container
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &143516303
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 143516302}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1331817062}
+  - {fileID: 1427337706}
+  m_Father: {fileID: 450683187}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 276.37048, y: -71.509995}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &143516304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 143516302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.VerticalLayoutGroup
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 0
+    m_Bottom: 0
+  m_ChildAlignment: 3
+  m_Spacing: 1
+  m_ChildForceExpandWidth: 0
+  m_ChildForceExpandHeight: 0
+  m_ChildControlWidth: 1
+  m_ChildControlHeight: 1
+  m_ChildScaleWidth: 0
+  m_ChildScaleHeight: 0
+  m_ReverseArrangement: 0
+--- !u!114 &143516305
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 143516302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ContentSizeFitter
+  m_HorizontalFit: 2
+  m_VerticalFit: 2
 --- !u!1 &174899346
 GameObject:
   m_ObjectHideFlags: 0
@@ -962,6 +1041,8 @@ GameObject:
   - component: {fileID: 450683187}
   - component: {fileID: 450683189}
   - component: {fileID: 450683188}
+  - component: {fileID: 450683190}
+  - component: {fileID: 450683191}
   m_Layer: 0
   m_Name: Objective Tracker Panel
   m_TagString: Untagged
@@ -981,16 +1062,15 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1331817062}
-  - {fileID: 1427337706}
   - {fileID: 1851028308}
+  - {fileID: 143516303}
   m_Father: {fileID: 270860680}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -704.0531, y: 249}
-  m_SizeDelta: {x: -1408.106, y: -921.8717}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 0.0021972656, y: -237.93585}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
 --- !u!114 &450683188
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1004,14 +1084,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.5882353}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.6666667}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: -4317930710827227862, guid: f5c3e47b2bb1149438d4534f346104a9, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1029,6 +1109,46 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 450683186}
   m_CullTransparentMesh: 1
+--- !u!114 &450683190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450683186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.HorizontalLayoutGroup
+  m_Padding:
+    m_Left: 15
+    m_Right: 30
+    m_Top: 15
+    m_Bottom: 15
+  m_ChildAlignment: 3
+  m_Spacing: 5
+  m_ChildForceExpandWidth: 0
+  m_ChildForceExpandHeight: 0
+  m_ChildControlWidth: 1
+  m_ChildControlHeight: 1
+  m_ChildScaleWidth: 0
+  m_ChildScaleHeight: 0
+  m_ReverseArrangement: 0
+--- !u!114 &450683191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450683186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ContentSizeFitter
+  m_HorizontalFit: 2
+  m_VerticalFit: 2
 --- !u!1 &533768163
 GameObject:
   m_ObjectHideFlags: 0
@@ -3813,6 +3933,7 @@ GameObject:
   - component: {fileID: 1331817062}
   - component: {fileID: 1331817064}
   - component: {fileID: 1331817063}
+  - component: {fileID: 1331817065}
   m_Layer: 0
   m_Name: Objective Title
   m_TagString: Untagged
@@ -3827,17 +3948,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1331817061}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 450683187}
+  m_Father: {fileID: 143516303}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 69, y: 42.8}
-  m_SizeDelta: {x: 378.9765, y: 50}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1331817063
 MonoBehaviour:
@@ -3939,6 +4060,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1331817061}
   m_CullTransparentMesh: 1
+--- !u!114 &1331817065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1331817061}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: -1
+  m_MinHeight: -1
+  m_PreferredWidth: 344.13
+  m_PreferredHeight: 60.01
+  m_FlexibleWidth: -1
+  m_FlexibleHeight: -1
+  m_LayoutPriority: 1
 --- !u!1 &1366830170
 GameObject:
   m_ObjectHideFlags: 0
@@ -4348,6 +4489,7 @@ GameObject:
   - component: {fileID: 1427337706}
   - component: {fileID: 1427337708}
   - component: {fileID: 1427337707}
+  - component: {fileID: 1427337709}
   m_Layer: 0
   m_Name: Objective Text
   m_TagString: Untagged
@@ -4362,17 +4504,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1427337705}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 450683187}
+  m_Father: {fileID: 143516303}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 68.99998, y: -29.1}
-  m_SizeDelta: {x: 378.9765, y: 50}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1427337707
 MonoBehaviour:
@@ -4438,7 +4580,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -4474,6 +4616,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1427337705}
   m_CullTransparentMesh: 1
+--- !u!114 &1427337709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1427337705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: -1
+  m_MinHeight: -1
+  m_PreferredWidth: -1
+  m_PreferredHeight: 52.01
+  m_FlexibleWidth: -1
+  m_FlexibleHeight: -1
+  m_LayoutPriority: 1
 --- !u!1 &1459626739
 GameObject:
   m_ObjectHideFlags: 0
@@ -5035,6 +5197,153 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1588143184}
   m_CullTransparentMesh: 1
+--- !u!1 &1602181334
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1602181335}
+  - component: {fileID: 1602181336}
+  m_Layer: 0
+  m_Name: Objective Tracker Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1602181335
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602181334}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 925.712, y: 565.63135, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1702756677}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1602181336
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602181334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93196adbb6dd05d41a8bac2a058ded8f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuestObjectiveTracker
+  trackerPanel: {fileID: 450683186}
+  objectiveText: {fileID: 1427337707}
+  objectiveDescriptions:
+  - objectiveType: 1
+    questID: 
+    objectiveID: 
+    showAfterQuestID: 
+    description: Bicara dengan Pak Itam
+  - objectiveType: 0
+    questID: MAP_1
+    objectiveID: NPC_Interaction_1
+    showAfterQuestID: 
+    description: Kunjungi Pasar Sawahlunto
+  - objectiveType: 0
+    questID: MAP_1
+    objectiveID: Hazard-Map1
+    showAfterQuestID: 
+    description: Jelajahi Pasar Sawahlunto
+  - objectiveType: 0
+    questID: MAP_1
+    objectiveID: NPC_Interaction_2
+    showAfterQuestID: 
+    description: 'Temui Buyung '
+  - objectiveType: 0
+    questID: MAP_1
+    objectiveID: Photo-Map1
+    showAfterQuestID: 
+    description: Potret Foto Suasana Pasar Sawahlunto
+  - objectiveType: 1
+    questID: 
+    objectiveID: 
+    showAfterQuestID: MAP_1
+    description: Kembali ke Rumah Pak Itam
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Pak-Fikri-0
+    showAfterQuestID: 
+    description: Kunjungi Museum Goedang Ransoem
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Pak-Fikri-1
+    showAfterQuestID: 
+    description: Ikuti Pak Fikri ke dalam Museum
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Find-Object-1
+    showAfterQuestID: 
+    description: Temukan Ke-5 Barang Sejarah Museum
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Object-Found
+    showAfterQuestID: 
+    description: Laporkan Pada Pak Fikri
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Arrange-Object
+    showAfterQuestID: 
+    description: Letakkan Barang Sejarah di Lemari Pajangan
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Photo-Map2-1
+    showAfterQuestID: 
+    description: Potret Foto Lemari Pajangan
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Pak-Fikri-2
+    showAfterQuestID: 
+    description: Laporkan Pada Pak Fikri
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Pak-Fikri-3
+    showAfterQuestID: 
+    description: Berpamitan dengan Pak Fikri
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Rian-Monolog-1
+    showAfterQuestID: 
+    description: Kunjungi Museum Kereta Api
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Uda Pras-1
+    showAfterQuestID: 
+    description: Temui Uda Pras
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Find-Object-2
+    showAfterQuestID: 
+    description: Temmukan Barang Yang Diminta Uda Pras
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Uda Pras-2
+    showAfterQuestID: 
+    description: Laporkan Pada Uda Pras
+  - objectiveType: 0
+    questID: MAP_2
+    objectiveID: Photo-Map2-2
+    showAfterQuestID: 
+    description: Potret Foto Interior Museum Kereta Api
+  - objectiveType: 1
+    questID: 
+    objectiveID: 
+    showAfterQuestID: MAP_2
+    description: Kembali Ke Rumah Pak Itam
 --- !u!1 &1613956832
 GameObject:
   m_ObjectHideFlags: 0
@@ -5334,6 +5643,7 @@ Transform:
   - {fileID: 1090033462}
   - {fileID: 7844063876549644118}
   - {fileID: 1642170892}
+  - {fileID: 1602181335}
   m_Father: {fileID: 1537262141}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1740430448
@@ -5990,8 +6300,9 @@ GameObject:
   - component: {fileID: 1851028308}
   - component: {fileID: 1851028310}
   - component: {fileID: 1851028309}
+  - component: {fileID: 1851028311}
   m_Layer: 0
-  m_Name: Image
+  m_Name: Indicator Image
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6011,10 +6322,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 450683187}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -170.49, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1851028309
 MonoBehaviour:
@@ -6054,6 +6365,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1851028307}
   m_CullTransparentMesh: 1
+--- !u!114 &1851028311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1851028307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: 84
+  m_MinHeight: 77.5
+  m_PreferredWidth: 84.3055
+  m_PreferredHeight: 78
+  m_FlexibleWidth: -1
+  m_FlexibleHeight: -1
+  m_LayoutPriority: 1
 --- !u!1 &1852789132
 GameObject:
   m_ObjectHideFlags: 0

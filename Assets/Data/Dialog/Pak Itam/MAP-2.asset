@@ -41,8 +41,8 @@ MonoBehaviour:
       berdekatan jadi kamu tidak perlu berjalan jauh setelah mengunjungi yang pertama.
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
-  - dialogueText: Ada cerita dan sejarah lain disana. Agak berbeda dengan pasar yang
-      kamu datangi sebelumnya.
+  - dialogueText: Keduanya terletak di Kota Sawahlunto, ada cerita dan sejarah lain
+      disana. Agak berbeda dengan pasar yang kamu datangi sebelumnya.
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
   - dialogueText: Kedua museum itu memajang benda-benda bersejarah yang saya ingat

@@ -34,6 +34,11 @@ public class FindObjectController : MonoBehaviour
         {
             playerMovement.SetMovementEnabled(true);
         }
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetHiddenObjectActive(false);
+        }
     }
 
     public void RegisterFoundItem()
@@ -119,6 +124,11 @@ public class FindObjectController : MonoBehaviour
             finishPanel.SetActive(false);
         }
 
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetHiddenObjectActive(false);
+        }
+
         if (playerMovement != null)
         {
             playerMovement.SetMovementEnabled(true);
@@ -155,6 +165,11 @@ public class FindObjectController : MonoBehaviour
 
         // Membuka panel pencarian.
         FindObjectPanel.SetActive(true);
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetHiddenObjectActive(true);
+        }
 
         // Mengunci movement Player.
         if (movementLockRoutine != null)

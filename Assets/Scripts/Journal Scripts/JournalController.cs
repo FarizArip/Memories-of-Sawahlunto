@@ -82,6 +82,12 @@ public class JournalController : MonoBehaviour
         }
 
         IsJournalOpen = false;
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetJournalOpen(false);
+        }
+        
         RestorePlayerMovement();
     }
 
@@ -133,6 +139,11 @@ public class JournalController : MonoBehaviour
         journalPanel.SetActive(true);
         IsJournalOpen = true;
 
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetJournalOpen(true);
+        }
+
         if (typewriterEffect != null)
         {
             typewriterEffect.Play(journalContentText, AudioManager.SoundType.JournalWriting);
@@ -176,6 +187,11 @@ public class JournalController : MonoBehaviour
         }
 
         IsJournalOpen = false;
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetJournalOpen(false);
+        }
 
         RestorePlayerMovement();
 

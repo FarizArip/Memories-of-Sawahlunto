@@ -163,6 +163,11 @@ public class StoryCutsceneManager : MonoBehaviour
         currentCutsceneID = cutsceneID;
         IsCutsceneActive = true;
 
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetStoryCutsceneActive(true);
+        }
+
         if (currentCutsceneID == "Epilog" &&
         GameplayHUDController.Instance != null)
         {
@@ -284,6 +289,11 @@ public class StoryCutsceneManager : MonoBehaviour
         }
         
         IsCutsceneActive = false;
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetStoryCutsceneActive(false);
+        }
 
         if (currentCutsceneID == "Epilog" &&
             GameplayHUDController.Instance != null)

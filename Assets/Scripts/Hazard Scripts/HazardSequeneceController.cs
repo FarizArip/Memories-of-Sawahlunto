@@ -95,6 +95,11 @@ public class HazardSequenceController : MonoBehaviour
         {
             sequenceRespawnController.OnRespawnComplete -= HandleRespawnComplete;
         }
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetHazardActive(false);
+        }
     }
 
     public void StartHazardSequence()
@@ -129,6 +134,11 @@ public class HazardSequenceController : MonoBehaviour
         }
 
         isHazardActive = true;
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetHazardActive(true);
+        }
 
         // Mulai sequence:
         // simpan posisi Player dan pindahkan ke Hazard Start Point
@@ -335,6 +345,11 @@ public class HazardSequenceController : MonoBehaviour
                     "atau Hazard Objective ID belum diisi."
                 );
             }
+        }
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetHazardActive(false);
         }
 
         gameplayCompleteCoroutine = null;

@@ -44,6 +44,12 @@ public class PuzzleManager : MonoBehaviour
             return;
 
         puzzleActive = true;
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetArrangeObjectActive(true);
+        }
+
         correctObjects = 0;
         currentPuzzle = puzzle;
 
@@ -123,6 +129,11 @@ public class PuzzleManager : MonoBehaviour
 
         puzzleCompletePanel.SetActive(false);
         puzzlePanel.SetActive(false);
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetArrangeObjectActive(false);
+        }
 
         if (playerMovement != null)
         {

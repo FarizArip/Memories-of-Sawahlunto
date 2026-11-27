@@ -32,6 +32,27 @@ public class GameplayHUDController : MonoBehaviour
     private bool isWorldMapOpen;
     private bool isEpilogueCutsceneActive;
     public static GameplayHUDController Instance { get; private set; }
+    private bool isDialogueActive;
+    private bool isStoryCutsceneActive;
+    private bool isJournalOpen;
+    private bool isHiddenObjectActive;
+    private bool isArrangeObjectActive;
+    private bool isHazardActive;
+
+    public bool IsQuestTrackerAllowed
+    {
+        get
+        {
+            return sceneAllowsHUD &&
+                !isDialogueActive &&
+                !isStoryCutsceneActive &&
+                !isJournalOpen &&
+                !isWorldMapOpen &&
+                !isHiddenObjectActive &&
+                !isArrangeObjectActive &&
+                !isHazardActive;
+        }
+    }
 
     private void Awake()
     {
@@ -202,5 +223,35 @@ public class GameplayHUDController : MonoBehaviour
     {
         isEpilogueCutsceneActive = isActive;
         RefreshHUD();
+    }
+
+    public void SetDialogueActive(bool isActive)
+    {
+        isDialogueActive = isActive;
+    }
+
+    public void SetStoryCutsceneActive(bool isActive)
+    {
+        isStoryCutsceneActive = isActive;
+    }
+
+    public void SetJournalOpen(bool isOpen)
+    {
+        isJournalOpen = isOpen;
+    }
+
+    public void SetHiddenObjectActive(bool isActive)
+    {
+        isHiddenObjectActive = isActive;
+    }
+
+    public void SetArrangeObjectActive(bool isActive)
+    {
+        isArrangeObjectActive = isActive;
+    }
+
+    public void SetHazardActive(bool isActive)
+    {
+        isHazardActive = isActive;
     }
 }

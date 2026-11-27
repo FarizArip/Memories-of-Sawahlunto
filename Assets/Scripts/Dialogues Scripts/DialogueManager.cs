@@ -86,7 +86,13 @@ public class DialogueManager : MonoBehaviour
         }   
         
         dialogueFinishedCallback = onFinished;
+
         IsDialogueActive = true;
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetDialogueActive(true);
+        }
 
         if (playerMovement != null)
         {
@@ -297,6 +303,11 @@ public class DialogueManager : MonoBehaviour
         isAfterDialogueCutsceneActive = false;
 
         IsDialogueActive = false;
+
+        if (GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetDialogueActive(false);
+        }
 
         dialoguePanel.SetActive(false);
 
