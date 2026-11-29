@@ -1678,7 +1678,7 @@ Camera:
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0.00052083336
-    y: 0.0009259259
+    y: 0
     width: 0.76250005
     height: 0.35
   near clip plane: 0.3
@@ -2248,7 +2248,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1975698175
 RectTransform:
   m_ObjectHideFlags: 0

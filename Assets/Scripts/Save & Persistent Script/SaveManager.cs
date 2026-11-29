@@ -56,6 +56,8 @@ public class SaveManager : MonoBehaviour
             // Simpan JSON ke penyimpanan lokal.
             File.WriteAllText(SaveFilePath, json);
 
+            Debug.Log("Lokasi save: " + SaveFilePath);
+            Debug.Log("File ada setelah save: " + File.Exists(SaveFilePath));
             Debug.Log("Progress quest berhasil disimpan.");
         }
         catch (Exception exception)
@@ -70,6 +72,9 @@ public class SaveManager : MonoBehaviour
     {
         try
         {
+            Debug.Log("Lokasi load: " + SaveFilePath);
+            Debug.Log("File ditemukan saat load: " + File.Exists(SaveFilePath));
+            
             // Jika belum ada file save, mulai dengan data kosong.
             if (!File.Exists(SaveFilePath))
             {
