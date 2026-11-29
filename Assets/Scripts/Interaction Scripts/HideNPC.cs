@@ -4,6 +4,16 @@ using UnityEngine;
 
 public class HideNPCAfterObjective : MonoBehaviour
 {
+    public enum HideCondition
+    {
+        ObjectiveCompleted,
+        EpilogueCompleted
+    }
+
+    [Header("Hide Condition")]
+    [SerializeField] private HideCondition hideCondition =
+        HideCondition.ObjectiveCompleted;
+
     [Header("Quest Integration")]
     [SerializeField] private string objectiveID = "";
 
@@ -12,6 +22,17 @@ public class HideNPCAfterObjective : MonoBehaviour
 
     private void OnEnable()
     {
+        // Mode Epilogue tidak membutuhkan QuestManager.
+        if (hideCondition == HideCondition.EpilogueCompleted)
+        {
+            initializationRoutine = StartCoroutine(
+                WaitForEpilogueStatus()
+            );
+
+            return;
+        }
+
+        // Mekanisme Objective lama tetap dipertahankan.
         if (string.IsNullOrEmpty(objectiveID))
         {
             Debug.LogWarning("Objective ID belum diisi!", this);
@@ -25,21 +46,34 @@ public class HideNPCAfterObjective : MonoBehaviour
 
     private IEnumerator WaitForQuestManager()
     {
-        // Menunggu sampai QuestManager tersedia.
         while (QuestManager.Instance == null)
         {
             yield return null;
         }
 
-        // Mendaftarkan event.
         QuestManager.Instance.OnObjectiveCompleted +=
             HandleObjectiveCompleted;
 
         isSubscribed = true;
         initializationRoutine = null;
 
-        // Memeriksa progress yang sudah tersimpan.
         if (QuestManager.Instance.HasCompletedObjective(objectiveID))
+        {
+            HideNPC();
+        }
+    }
+
+    private IEnumerator WaitForEpilogueStatus()
+    {
+        while (SaveManager.Instance == null ||
+               SaveManager.Instance.CurrentData == null)
+        {
+            yield return null;
+        }
+
+        initializationRoutine = null;
+
+        if (SaveManager.Instance.CurrentData.hasCompletedEpilogue)
         {
             HideNPC();
         }
@@ -64,11 +98,6 @@ public class HideNPCAfterObjective : MonoBehaviour
 
     private void HandleObjectiveCompleted(string completedObjectiveID)
     {
-        Debug.Log(
-            "Objective event diterima: " + completedObjectiveID,
-            this
-        );
-
         if (completedObjectiveID == objectiveID)
         {
             HideNPC();
@@ -77,11 +106,6 @@ public class HideNPCAfterObjective : MonoBehaviour
 
     private void HideNPC()
     {
-        Debug.Log(
-            "NPC menghilang karena objective selesai: " + objectiveID,
-            this
-        );
-
         gameObject.SetActive(false);
     }
 }

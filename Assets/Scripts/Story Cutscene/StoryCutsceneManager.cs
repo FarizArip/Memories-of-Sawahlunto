@@ -281,6 +281,34 @@ public class StoryCutsceneManager : MonoBehaviour
             }
         }
 
+        // Simpan status jika cutscene yang baru selesai adalah Epilog.
+        if (currentCutsceneID == "Epilog")
+        {
+            if (SaveManager.Instance != null &&
+                SaveManager.Instance.CurrentData != null)
+            {
+                SaveManager.Instance.CurrentData.hasCompletedEpilogue = true;
+
+                SaveManager.Instance.SaveProgress();
+
+                Debug.Log("Epilog berhasil disimpan sebagai selesai.");
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "StoryCutsceneManager: SaveManager tidak ditemukan. " +
+                    "Status Epilog tidak dapat disimpan."
+                );
+            }
+        }
+
+        // Matikan status HUD Epilogue sebelum ID dikosongkan.
+        if (currentCutsceneID == "Epilog" &&
+            GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.SetEpilogueCutsceneActive(false);
+        }
+
         currentCutsceneID = "";
         
         if (typewriterEffect != null)

@@ -22,22 +22,22 @@ MonoBehaviour:
   - id: Prolog 1
     sprite: {fileID: 21300000, guid: b21aa7c815bce684a960cc0d30de20a8, type: 3}
   - id: Prolog 2
-    sprite: {fileID: 21300000, guid: 806a80cad86db4845a11b572c7472845, type: 3}
+    sprite: {fileID: 21300000, guid: bb539251d4dadcb4c9a7a272e88ea709, type: 3}
   - id: Prolog 3
     sprite: {fileID: 21300000, guid: bdb64a4db914218469cc82e44b2ec6e3, type: 3}
   - id: Prolog 4
     sprite: {fileID: 21300000, guid: e17154d8d7c56bf4cbe9842d34c8b366, type: 3}
   - id: Prolog 5
-    sprite: {fileID: 21300000, guid: 9fd6cfe9d072171418a7a9e181f98e53, type: 3}
+    sprite: {fileID: 21300000, guid: 303ab20de7af46d438b80d745f8429d0, type: 3}
   - id: Prolog 6
     sprite: {fileID: 21300000, guid: 2b6613efa37a83049a670f3eeb597212, type: 3}
   - id: Epilog 1
-    sprite: {fileID: 21300000, guid: cc8ccd37d6fcae14da523a634e8eaecf, type: 3}
+    sprite: {fileID: 21300000, guid: 65deb5d614d31b2459542fd418b1fc1c, type: 3}
   - id: Epilog 2
-    sprite: {fileID: 21300000, guid: 8f3d75fdd1d2db0449af3d5ea1347e65, type: 3}
+    sprite: {fileID: 21300000, guid: edb0f29ac42d3f545bf27c94ac91d498, type: 3}
   - id: Epilog 3
-    sprite: {fileID: 21300000, guid: 94b195e3926f5fa46931a7ef69bd0e95, type: 3}
+    sprite: {fileID: 21300000, guid: 4583f6e8b83a0bd49bdedce23e76e1d0, type: 3}
   - id: Epilog 4
-    sprite: {fileID: 21300000, guid: 9f576a16458a8cf44b8480167b3fda72, type: 3}
+    sprite: {fileID: 21300000, guid: 623bb2b1bf5bfd242b0d353095863b57, type: 3}
   - id: Epilog 5
-    sprite: {fileID: 21300000, guid: 16f0dfe62cd79b148a2bc59d502320d6, type: 3}
+    sprite: {fileID: 21300000, guid: a96db90890a6b344e99e8e9edb6367a0, type: 3}

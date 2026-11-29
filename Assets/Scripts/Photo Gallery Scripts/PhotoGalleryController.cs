@@ -1,4 +1,4 @@
-
+using TMPro;
 using UnityEngine;
 
 public class PhotoGalleryController : MonoBehaviour
@@ -8,6 +8,10 @@ public class PhotoGalleryController : MonoBehaviour
 
     [Header("Player")]
     [SerializeField] private PlayerMovement playerMovement;
+
+    [Header("Photo Counter")]
+    [SerializeField] private TMP_Text photoCountText;
+    [SerializeField] private PhotoGallerySlot[] photoSlots;
 
     public bool IsOpen { get; private set; }
 
@@ -30,6 +34,7 @@ public class PhotoGalleryController : MonoBehaviour
         }
 
         galleryPanel.SetActive(true);
+        RefreshPhotoCount();
         IsOpen = true;
 
         if (GameplayHUDController.Instance != null)
@@ -59,6 +64,33 @@ public class PhotoGalleryController : MonoBehaviour
         if (playerMovement != null)
         {
             playerMovement.SetMovementEnabled(true);
+        }
+    }
+
+    private void RefreshPhotoCount()
+    {
+        int unlockedCount = 0;
+        int totalCount = 0;
+
+        if (photoSlots != null)
+        {
+            foreach (PhotoGallerySlot slot in photoSlots)
+            {
+                if (slot == null)
+                    continue;
+
+                totalCount++;
+
+                slot.RefreshSlot();
+
+                if (slot.IsUnlocked)
+                    unlockedCount++;
+            }
+        }
+
+        if (photoCountText != null)
+        {
+            photoCountText.text = $"Koleksi Foto {unlockedCount}/{totalCount}";
         }
     }
 }

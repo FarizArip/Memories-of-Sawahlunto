@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8f3d75fdd1d2db0449af3d5ea1347e65
+guid: 4583f6e8b83a0bd49bdedce23e76e1d0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7869857643730520092
-    second: Ending 2_0
+      213: -6081993679603709601
+    second: Revisi_Map4 Ending 3_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,11 +96,24 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Ending 2_0
+      name: Revisi_Map4 Ending 3_0
       rect:
         serializedVersion: 2
         x: 0
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4e7bc885b26a8c290800000000000000
-      internalID: -7869857643730520092
+      spriteID: f59cc01e8fa689ba0800000000000000
+      internalID: -6081993679603709601
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Ending 2_0: -7869857643730520092
+      Revisi_Map4 Ending 3_0: -6081993679603709601
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

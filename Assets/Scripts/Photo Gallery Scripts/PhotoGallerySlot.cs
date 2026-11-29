@@ -17,14 +17,19 @@ public class PhotoGallerySlot : MonoBehaviour
         RefreshSlot();
     }
 
+    public bool IsUnlocked
+    {
+        get
+        {
+            return QuestManager.Instance != null &&
+                !string.IsNullOrEmpty(objectiveID) &&
+                QuestManager.Instance.HasCompletedObjective(objectiveID);
+        }
+    }
+
     public void RefreshSlot()
     {
-        bool isUnlocked =
-            QuestManager.Instance != null &&
-            !string.IsNullOrEmpty(objectiveID) &&
-            QuestManager.Instance.HasCompletedObjective(objectiveID);
-
-        SetUnlocked(isUnlocked);
+        SetUnlocked(IsUnlocked);
     }
     
     public void SetUnlocked(bool isUnlocked)

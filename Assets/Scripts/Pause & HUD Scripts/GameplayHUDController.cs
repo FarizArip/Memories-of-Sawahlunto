@@ -44,8 +44,14 @@ public class GameplayHUDController : MonoBehaviour
     {
         get
         {
+            bool epilogueCompleted =
+                SaveManager.Instance != null &&
+                SaveManager.Instance.CurrentData != null &&
+                SaveManager.Instance.CurrentData.hasCompletedEpilogue;
+
             return sceneAllowsHUD &&
                 SceneManager.GetActiveScene().name != "Credits" &&
+                !epilogueCompleted &&
                 !isDialogueActive &&
                 !isStoryCutsceneActive &&
                 !isJournalOpen &&

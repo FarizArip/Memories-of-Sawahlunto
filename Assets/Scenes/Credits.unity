@@ -157,12 +157,13 @@ RectTransform:
   - {fileID: 1887955024}
   - {fileID: 637704586}
   - {fileID: 238533032}
+  - {fileID: 1711085071}
   m_Father: {fileID: 630041055}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -1529.325}
-  m_SizeDelta: {x: 0, y: 3058.5586}
+  m_AnchoredPosition: {x: 0, y: -1717.0825}
+  m_SizeDelta: {x: 0, y: 3434.0737}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &219709404
 GameObject:
@@ -198,7 +199,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 520, y: -533.0001}
+  m_AnchoredPosition: {x: 520, y: -709.0001}
   m_SizeDelta: {x: 800.2064, y: 242.73}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &219709406
@@ -339,7 +340,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -1218}
+  m_AnchoredPosition: {x: 0, y: -1394}
   m_SizeDelta: {x: 902.5346, y: 242.73}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &238533033
@@ -706,7 +707,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 418}
+  m_AnchoredPosition: {x: 0, y: 587}
   m_SizeDelta: {x: 1286.8186, y: 242.73}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &637704587
@@ -843,7 +844,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -490, y: -533.0001}
+  m_AnchoredPosition: {x: -490, y: -709.0001}
   m_SizeDelta: {x: 687.8038, y: 242.73}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &725560744
@@ -984,7 +985,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.00012207, y: 238}
+  m_AnchoredPosition: {x: -3.1287e-10, y: 49}
   m_SizeDelta: {x: 869.5168, y: 117.4694}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &937747013
@@ -1121,7 +1122,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.00018311, y: 61}
+  m_AnchoredPosition: {x: 0.00018311, y: -115}
   m_SizeDelta: {x: 869.5168, y: 117.4694}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1036717656
@@ -1821,6 +1822,81 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &1711085070
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1711085071}
+  - component: {fileID: 1711085073}
+  - component: {fileID: 1711085072}
+  m_Layer: 5
+  m_Name: Logo PNJ
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1711085071
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711085070}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 171819599}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.000015259, y: 285}
+  m_SizeDelta: {x: 302.6044, y: 302.6044}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1711085072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711085070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: ed51f9046e8d75943b2d09cf0254d5c0, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1711085073
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711085070}
+  m_CullTransparentMesh: 1
 --- !u!1 &1806669764
 GameObject:
   m_ObjectHideFlags: 0
@@ -1855,7 +1931,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 448, y: -1449.0002}
+  m_AnchoredPosition: {x: 448, y: -1625.0002}
   m_SizeDelta: {x: 626.7503, y: 242.73}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1806669766
@@ -2045,7 +2121,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -264}
+  m_AnchoredPosition: {x: 0, y: -440}
   m_SizeDelta: {x: 1148.263, y: 242.73}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1887955025
@@ -2182,7 +2258,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -854.0001}
+  m_AnchoredPosition: {x: 0, y: -1030.0001}
   m_SizeDelta: {x: 771.2636, y: 242.73}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1914763183
@@ -2599,7 +2675,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -401, y: -1449}
+  m_AnchoredPosition: {x: -401, y: -1625}
   m_SizeDelta: {x: 626.7503, y: 242.73}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2021081335
