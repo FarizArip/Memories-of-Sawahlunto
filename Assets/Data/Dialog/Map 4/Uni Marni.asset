@@ -46,8 +46,8 @@ MonoBehaviour:
   - dialogueText: 'Jadi Uni yang gantiin bapak Uni jualan disini? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Iya, sudah hampir 10 tahun saya disini. Sejak bapak sudah tidak
-      sanggup naik lagi karena usia. '
+  - dialogueText: 'Iya, sudah hampir 5 tahun saya disini gantiin bapak. Sejak bapak
+      sudah tidak sanggup naik lagi karena usia. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Tapi dek. Kamu gaboleh nekat lewat jalur samping lagi, bahaya
@@ -62,10 +62,59 @@ MonoBehaviour:
   - dialogueText: 'Iya uni. Maaf saya janji nggak akan ngulangin '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Yasudah, kamu mau nyoba makan Sup Silungkang dek?
-    speakerName: 
-    portrait: {fileID: 0}
-  - dialogueText: Wah, mau ni. Terima kasih banyak.
+  - dialogueText: 'Omong-omong ni, gimana sejarahnya Puncak Cemara ini sebelum menjadi
+      tempat wisata? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  miniCutscenes: []
+  - dialogueText: 'Dulunya jalur ke sini itu jalur untuk transportasi hasil pertambangan.
+      Transportasi untuk mengantar batu bara dan hasil tambang lainnya untuk didistribusikan. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Kemudian setelah ditata dan dialihkan menjadi tempat wisata ini
+      menjadi tempat yang cocok untuk melihat pemandangan panorama Kota Sawahlunto. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Wah, ternyata dulunya ini jalur transportasi tambang yang dialihkan
+      menjadi tempat wisata ya. '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Betul, cukup banyak orang yang datang untuk menyaksikan pemandangan
+      matahari terbit, tenggelam, atau sekedar melihat panorama Kota Sawahlunto dari
+      atas.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Begitu rupanya, ternyata mirip seperti danau biru ya sama-sama
+      dulunya tempat yang berkaitan dengan pertambangan.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Oh iya ni, saya juga mau beli Sup Silungkangnya satu ya. Saya penasaran
+      rasanya seperti apa karena diceritakan oleh Pak Itam.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Oke tunggu sebentar ya.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: ...
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Ini supnya dek sudah jadi.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Wah kelihatannya enak banget
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Tentu saja dong. Kamu cobain saja, perpaduan rasa kaldu yang gurih
+      ditambah racikan bumbu alami dan bawang goreng yang renyah. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Wahh, terima kasih ni, akan saya langsung coba ya hehe
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Silakan dek
+    speakerName: 
+    portrait: {fileID: 0}
+  miniCutscenes:
+  - image: {fileID: 21300000, guid: 2fa7aee757323514b9450c1c33c078a7, type: 3}
+    displayMode: 0
+    startLineIndex: 21
+    endLineIndex: 24

@@ -7,7 +7,8 @@ public class HideNPCAfterObjective : MonoBehaviour
     public enum HideCondition
     {
         ObjectiveCompleted,
-        EpilogueCompleted
+        EpilogueCompleted,
+        PrologueCompleted
     }
 
     [Header("Hide Condition")]
@@ -25,10 +26,13 @@ public class HideNPCAfterObjective : MonoBehaviour
         // Mode Epilogue tidak membutuhkan QuestManager.
         if (hideCondition == HideCondition.EpilogueCompleted)
         {
-            initializationRoutine = StartCoroutine(
-                WaitForEpilogueStatus()
-            );
+            initializationRoutine = StartCoroutine(WaitForEpilogueStatus());
+            return;
+        }
 
+        if (hideCondition == HideCondition.PrologueCompleted)
+        {
+            initializationRoutine = StartCoroutine(WaitForPrologueStatus());
             return;
         }
 
@@ -77,6 +81,18 @@ public class HideNPCAfterObjective : MonoBehaviour
         {
             HideNPC();
         }
+    }
+
+    private IEnumerator WaitForPrologueStatus()
+    {
+        while (SaveManager.Instance == null ||
+            SaveManager.Instance.CurrentData == null)
+            yield return null;
+
+        initializationRoutine = null;
+
+        if (SaveManager.Instance.CurrentData.hasCompletedPrologue)
+            HideNPC();
     }
 
     private void OnDisable()

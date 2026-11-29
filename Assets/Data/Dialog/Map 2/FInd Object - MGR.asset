@@ -15,8 +15,22 @@ MonoBehaviour:
   defaultSpeakerName: Pak Fikri
   defaultPortrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   dialogueLines:
-  - dialogueText: Disini ruangannya nak Rian. Untuk barang bersejarah di Museum ini
-      ada 5 tetapi tidak semuanya dipajang pada satu tempat.
+  - dialogueText: Disini ruangannya nak.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Ini ruangan apa pak?
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Ini ruangan dapur, tempat memasak beras untuk konsumsi para pekerja
+      tambang. Ruangannya luas dan tungkunya besar agar bisa memasak beras dalam
+      jumlah banyak sekaligus. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Wah, ternyata dulunya ini tempat memasak ya.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Betul. Kemudian untuk barang bersejarah di Museum ini ada 5 tetapi
+      tidak semuanya dipajang pada satu tempat.
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   - dialogueText: 'Kelima barang tersebut adalah: Centong Nasi, Foto Juru Masak,

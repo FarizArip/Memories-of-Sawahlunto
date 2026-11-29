@@ -102,9 +102,19 @@
       "text":"Iya, aku juga masih inget. Pak Itam yang sering anter aku sekolah tiap Ibu lembur, sampai yang bawain jajan pas aku ulang tahun waktu itu Ibu lagi nggak bisa hadir."
     },
     {
-      "speaker":"",
+      "speaker":"Ibu Rian",
       "background":"Prolog 4",
-      "text":"(Suara telepon rumah berdering)"
+      "text":"Benar. Ibu sangat terbantu waktu itu karena Pak Itam-"
+    },
+    {
+      "speaker":"Rian",
+      "background":"Prolog 4",
+      "text":"Biar aku saja yang angkat teleponnya bu."
+    },
+    {
+      "speaker":"Ibu Rian",
+      "background":"Prolog 4",
+      "text":"Terima kasih nak."
     },
     {
       "speaker":"Pak Itam",
@@ -114,7 +124,7 @@
     {
       "speaker":"Rian",
       "background":"",
-      "text":"Iya pak ini Rian, ada apa yaa menelpon."
+      "text":"Iya pak ini Rian, ada apa menelepon?"
     },
     {
       "speaker":"Pak Itam",
@@ -124,7 +134,7 @@
     {
       "speaker":"Pak Itam",
       "background":"",
-      "text":"Apakah kamu bersedia nak? saya punya kamera yang bisa kamu gunakan."
+      "text":"Apakah kamu bisa nak? saya punya kamera yang bisa kamu gunakan."
     },
     {
       "speaker":"Rian",
@@ -164,7 +174,7 @@
     {
       "speaker":"Ibu Rian",
       "background":"",
-      "text":"Lima tahun ya... pantesan Pak Itam sering ngelamun sendiri di teras. Semoga aja usaha kamu bisa bikin anaknya kepikiran buat pulang."
+      "text":"Lima tahun ya... pantesan Pak Itam sering ngelamun sendiri di teras. Semoga aja usaha kamu bisa bikin anaknya mau kembali pulang."
     },
     {
       "speaker":"Rian",
@@ -174,12 +184,17 @@
     {
       "speaker":"Rian",
       "background":"Prolog 6",
-      "text":"Pagi, Pak Itam! Siap, saya udah siap berangkat hari ini."
+      "text":"Pagi, Pak Itam! Saya udah siap berangkat hari ini."
     },
     {
       "speaker":"Pak Itam",
       "background":"",
       "text":"Pagi, Rian. Masuklah dulu, ada yang mau bapak sampaikan sebelum kamu berangkat"
+    },
+    {
+      "speaker":"Rian",
+      "background":"",
+      "text":"Baik pak"
     }
   ]
 }

@@ -36,6 +36,10 @@ MonoBehaviour:
     objectiveDescription: Testing stealth mode
     objectiveType: 0
     targetID: Sup-Silungkang
+  - objectiveID: Uni-Marni-2
+    objectiveDescription: Testing stealth mode
+    objectiveType: 0
+    targetID: Sup-Silungkang-2
   - objectiveID: Photo-Map4
     objectiveDescription: Testing stealth mode
     objectiveType: 2

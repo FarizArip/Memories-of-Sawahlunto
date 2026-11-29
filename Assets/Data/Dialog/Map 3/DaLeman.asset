@@ -42,7 +42,32 @@ MonoBehaviour:
   - dialogueText: Baik pak terima kasih sudah memperingatkan.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Baiklah, hati-hati di jalan ke atas nak. '
+  - dialogueText: Oh iya pak, Danau Biru itu memangnya tempat seperti apa? Kenapa
+      bisa jadi tempat wisata di Sawahlunto?
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Pertanyaan bagus. Dulunya danau ini merupakan bekas galian pertambangan,
+      kemudian seiring waktu menampung air hujan hingga terbentuk lah Danau Biru
+      yang sekarang. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Wah, ternyata dulunya bekas galian tambang.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Betul, selain itu yang membuat Danau Biru ini unik adalah warna
+      airnya yang biru kehijauan. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Hal ini disebabkan karena pantulan cahaya matahari dengan bebatuan
+      dan struktur mineral di dasar danau. Membuat gradasi warna biru dan hijau yang
+      kontras. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Wah, saya jadi makin penasaran mau lihat secara langsung. Terima
+      kasih pak, saya akan lanjut berangkat.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Baiklah, hati-hati di jalan ke sana nak. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Baik pak terima kasih.

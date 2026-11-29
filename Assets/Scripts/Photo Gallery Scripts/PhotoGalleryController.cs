@@ -93,4 +93,27 @@ public class PhotoGalleryController : MonoBehaviour
             photoCountText.text = $"Koleksi Foto {unlockedCount}/{totalCount}";
         }
     }
+
+    private void OnEnable()
+    {
+        if (QuestManager.Instance != null)
+        {
+            QuestManager.Instance.OnObjectiveCompleted += HandleObjectiveCompleted;
+        }
+
+        RefreshPhotoCount();
+    }
+
+    private void OnDisable()
+    {
+        if (QuestManager.Instance != null)
+        {
+            QuestManager.Instance.OnObjectiveCompleted -= HandleObjectiveCompleted;
+        }
+    }
+
+    private void HandleObjectiveCompleted(string completedObjectiveID)
+    {
+        RefreshPhotoCount();
+    }
 }

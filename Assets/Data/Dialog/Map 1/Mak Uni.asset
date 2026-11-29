@@ -23,8 +23,8 @@ MonoBehaviour:
       foto pasar ini.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Pak Itam? Aduh... sudah lama sekali saya tidak dengar nama itu.
-      Dia teman lama saya, sama-sama besar disini dulu.
+  - dialogueText: Pak Itam? Wah, sudah lama sekali saya tidak dengar nama itu. Dia
+      teman lama saya, sama-sama besar disini dulu.
     speakerName: Mak Uni
     portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
   - dialogueText: Beneran, Mak? Pak Itam sering cerita soal pasar ini, tapi nggak
@@ -46,14 +46,21 @@ MonoBehaviour:
   - dialogueText: Ini buat kamu, coba lah.
     speakerName: Mak Uni
     portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
+  - dialogueText: Wah, ini kue apa mak?
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: 'Ini namanya Kue Pinyaram, camilan khas minangkabau yang populer
+      di Sawahlunto ini. Kamu coba saja, ini enak loh. '
+    speakerName: 
+    portrait: {fileID: 0}
   - dialogueText: 'Tidak biasa saya kasih gratis ke sembarang orang. Tapi karena
       kamu sudah membantu Pak Itam lain ceritanya. '
     speakerName: Mak Uni
     portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
-  - dialogueText: Wah, makasih banyak, Mak.
+  - dialogueText: Kuenya enak banget, makasih banyak mak.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Sama-sama, nak Rian.
+  - dialogueText: Sama-sama, nak.
     speakerName: Mak Uni
     portrait: {fileID: -2665001689762991379, guid: 745de23ab45a19b44855247ac9c5285c, type: 3}
   miniCutscenes:

@@ -248,6 +248,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Object-Found
 --- !u!1 &8495180
 GameObject:
@@ -1031,6 +1032,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Find-Object-2
 --- !u!114 &72166930
 MonoBehaviour:
@@ -2471,6 +2473,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Find-Object-2
 --- !u!1 &326034549
 GameObject:
@@ -3173,6 +3176,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Find-Object-1
 --- !u!61 &395033571
 BoxCollider2D:
@@ -3691,6 +3695,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Find-Object-1
 --- !u!1 &491716159
 GameObject:
@@ -4583,7 +4588,7 @@ Transform:
   m_GameObject: {fileID: 620948087}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.5, y: 1.00534, z: 0}
+  m_LocalPosition: {x: 6, y: 1.00534, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4744,6 +4749,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Pak-Fikri-2
 --- !u!1 &645042997
 GameObject:
@@ -5043,6 +5049,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Find-Object-1
 --- !u!1 &659289220
 GameObject:
@@ -5138,6 +5145,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Arrange-Object
 --- !u!114 &665415467
 MonoBehaviour:
@@ -5563,6 +5571,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Find-Object-2
 --- !u!1001 &748166282
 PrefabInstance:
@@ -7462,6 +7471,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Uda Pras-2
 --- !u!61 &1108970179
 BoxCollider2D:
@@ -8189,6 +8199,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Rian-Monolog-1
 --- !u!95 &1174202394
 Animator:
@@ -9637,6 +9648,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Pak-Fikri-1
 --- !u!95 &1340625290
 Animator:
@@ -11942,6 +11954,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Pak-Fikri-2
 --- !u!1 &1581840437
 GameObject:
@@ -12886,6 +12899,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Pak-Fikri-0
 --- !u!1 &1698069220
 GameObject:
@@ -13339,6 +13353,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: PakItam-Quest3
 --- !u!114 &1749898528
 MonoBehaviour:
@@ -13506,6 +13521,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Find-Object-1
 --- !u!114 &1751808494
 MonoBehaviour:
@@ -15217,6 +15233,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Find-Object-2
 --- !u!114 &1965046586
 MonoBehaviour:
@@ -15601,6 +15618,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Pak-Fikri-1
 --- !u!1 &2021874181
 GameObject:
@@ -15693,6 +15711,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Uda Pras-1
 --- !u!1 &2044057871
 GameObject:
@@ -16024,6 +16043,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Rian-Monolog-1
 --- !u!114 &2065564058
 MonoBehaviour:
@@ -16232,7 +16252,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4933370330064480872, guid: 20eb102de9e6e5d4c9406be178a8a205, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 31.5
+      value: 32
       objectReference: {fileID: 0}
     - target: {fileID: 4933370330064480872, guid: 20eb102de9e6e5d4c9406be178a8a205, type: 3}
       propertyPath: m_LocalPosition.y
@@ -16715,6 +16735,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
   objectiveID: Find-Object-1
 --- !u!95 &2107859578
 Animator:
