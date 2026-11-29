@@ -22,7 +22,7 @@ MonoBehaviour:
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Nama saya Rian pak. Saya dimintai tolong oleh Pak Itam tetangga
-      saya untuk mengunjungi beberapa tempat. '
+      saya untuk mengunjungi museum ini dan mencari barang bersejarah yang ada disini. '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: Pak Itam juga meminta saya untuk mengambil gambar dan menuliskan
@@ -37,12 +37,47 @@ MonoBehaviour:
       itu kalau dengar suara kereta api dan melihat kebulan asap kereta itu.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Iya, Pak. Beliau meminta saya cari beberapa barang di sini juga,
-      katanya masih ada yang beliau ingad ada disini dari dulu.
+  - dialogueText: Wah begitu rupanya.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Ohh iya benar. Tapi ruangannya bukan disini tapi dalam peron. Saya
-      bukakan pintunya ini setelah itu kita  masuk.
+  - dialogueText: Oh iya pak, saya penasaran Museum Kereta Api ini dulunya stasiun
+      ya?
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Betul sekali. Museum ini dulunya stasiun kereta yang mengangkut
+      hasil tambang untuk didistribusikan.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Stasiun ini dibangun khusus sebagai titik akhir jalur rel untuk
+      mengangkut hasil tambang baru bara. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Wah, ternyata begitu ceritanya.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Lalu bagaimana bisa dijadikan museum seperti sekarang pak?
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Nah, jadi setelah puluhan tahun beroperasi hasil tambang yang diperoleh
+      semakin sedikit dan akhirnya habis.
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: 'Akibatnya jadi semakin sedikit kereta yang beroperasi melalui
+      stasiun ini. Oleh karena itu untuk menjaga sejarah dari stasiun ini, akhirnya
+      dialihfungsikan menjadi museum. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Wahh berarti stasiun ini menyimpan banyak sekali sejarah ya.
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Betul sekali. Selanjutnya kamu mau mulai mencari barang sejarahnya?
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Boleh pak, lebih cepat mulai lebih baik
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Baiklah, tapi ruangannya bukan disini, ruangannya di dalam peron.
+      Saya bukakan pintunya setelah itu kita  masuk.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Baik pak.

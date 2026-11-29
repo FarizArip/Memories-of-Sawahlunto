@@ -1789,6 +1789,7 @@ GameObject:
   m_Component:
   - component: {fileID: 249702224}
   - component: {fileID: 249702225}
+  - component: {fileID: 249702226}
   m_Layer: 0
   m_Name: Movement Limit
   m_TagString: Untagged
@@ -1804,12 +1805,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 249702223}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.2, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 6.076029, y: -0.031008499, z: 0}
+  m_LocalScale: {x: -15.906978, y: 15.906978, z: 15.906978}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 665415464}
+  m_Father: {fileID: 356029352}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &249702225
 BoxCollider2D:
@@ -1857,6 +1858,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.2, y: 0.5}
   m_EdgeRadius: 0
+--- !u!114 &249702226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 249702223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e90bfeef5a2061419b18ebf742e65a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HideNPCAfterObjective
+  hideCondition: 0
+  objectiveID: Photo-Map2-1
 --- !u!1 &264383561
 GameObject:
   m_ObjectHideFlags: 0
@@ -2815,6 +2830,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 582801404}
+  - {fileID: 249702224}
   - {fileID: 862345474}
   m_Father: {fileID: 1698069221}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -5129,7 +5145,6 @@ Transform:
   m_Children:
   - {fileID: 8495181}
   - {fileID: 332674245}
-  - {fileID: 249702224}
   - {fileID: 254298}
   m_Father: {fileID: 1698069221}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -9980,7 +9995,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8312975470630988408, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -92.960106
+      value: -91.877
       objectReference: {fileID: 0}
     - target: {fileID: 8312975470630988408, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
       propertyPath: m_LocalPosition.y
@@ -16252,7 +16267,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4933370330064480872, guid: 20eb102de9e6e5d4c9406be178a8a205, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 32
+      value: 32.2
       objectReference: {fileID: 0}
     - target: {fileID: 4933370330064480872, guid: 20eb102de9e6e5d4c9406be178a8a205, type: 3}
       propertyPath: m_LocalPosition.y
