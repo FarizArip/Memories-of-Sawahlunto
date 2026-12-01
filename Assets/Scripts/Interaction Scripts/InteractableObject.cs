@@ -49,6 +49,12 @@ public class InteractableObject : MonoBehaviour
 
     public void Interact()
     {
+        // Kunci interaksi selama Find Hidden Object terbuka.
+        if (FindObjectController.IsPuzzleOpen)
+        {
+            return;
+        }
+        
         if (DialogueManager.Instance != null &&
             DialogueManager.Instance.IsDialogueActive)
         {

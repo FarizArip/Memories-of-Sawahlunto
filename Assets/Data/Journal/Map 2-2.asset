@@ -13,6 +13,8 @@ MonoBehaviour:
   m_Name: Map 2-2
   m_EditorClassIdentifier: Assembly-CSharp::JournalData
   journalTitle: Museum Kereta Api
-  journalContent: Ada foto yang kayaknya penting banget buat Pak Itam, tapi belum
-    pernah dia ceritain ke saya. Mungkin bukan tugas saya buat tanya duluan biar
-    dia yang cerita kalau sudah siap.
+  journalContent: "Ternyata dulunya ini stasiun yang cukup padat. Dan begitu banyak
+    cerita dan sejarah selama berdirinya stasiun ini hingga menjadi museum seperti
+    sekarang. \n\nAku juga menemukan foto yang kayaknya penting banget buat Pak Itam,
+    tapi beliau belum pernah cerita. Mungkin jika aku berikan foto ini ke Pak Itam
+    maka beliau akan mau untuk menceritakannya."

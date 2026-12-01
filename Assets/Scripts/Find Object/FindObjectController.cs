@@ -21,6 +21,7 @@ public class FindObjectController : MonoBehaviour
     private int foundItems = 0;
     private bool puzzleCompleted = false;
     private Coroutine movementLockRoutine;
+    public static bool IsPuzzleOpen { get; private set; }
 
     private void OnDisable()
     {
@@ -39,6 +40,8 @@ public class FindObjectController : MonoBehaviour
         {
             GameplayHUDController.Instance.SetHiddenObjectActive(false);
         }
+
+        IsPuzzleOpen = false;
     }
 
     public void RegisterFoundItem()
@@ -119,6 +122,8 @@ public class FindObjectController : MonoBehaviour
             FindObjectPanel.SetActive(false);
         }
 
+        IsPuzzleOpen = false;
+
         if (finishPanel != null)
         {
             finishPanel.SetActive(false);
@@ -162,6 +167,8 @@ public class FindObjectController : MonoBehaviour
             );
             return;
         }
+
+        IsPuzzleOpen = true;
 
         // Membuka panel pencarian.
         FindObjectPanel.SetActive(true);
