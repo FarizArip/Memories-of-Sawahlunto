@@ -452,7 +452,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 4.1875
+  orthographic size: 1.0572916
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -745,6 +745,22 @@ PrefabInstance:
     - target: {fileID: 7402256103343775124, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9194488232959981903, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9194488232959981903, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 9194488232959981903, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
+    - target: {fileID: 9194488232959981903, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
+      propertyPath: m_ReferencePixelsPerUnit
+      value: 64
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

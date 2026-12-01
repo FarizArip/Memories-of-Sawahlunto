@@ -2434,6 +2434,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9194488232959981903, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9194488232959981903, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 9194488232959981903, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
+    - target: {fileID: 9194488232959981903, guid: 022bf308003d74e4c9c1339df0e6b384, type: 3}
+      propertyPath: m_ReferencePixelsPerUnit
+      value: 64
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2603,6 +2619,22 @@ PrefabInstance:
     - target: {fileID: 1276394958866332358, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
       propertyPath: m_SortingOrder
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1932118954103732683, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1932118954103732683, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 1932118954103732683, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
+    - target: {fileID: 1932118954103732683, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
+      propertyPath: m_ReferencePixelsPerUnit
+      value: 64
       objectReference: {fileID: 0}
     - target: {fileID: 2845472398175356548, guid: b778ea909c814a048ab164b72b2b9eef, type: 3}
       propertyPath: m_Pivot.x
@@ -3128,10 +3160,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
-  m_ReferencePixelsPerUnit: 100
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 64
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -3373,6 +3405,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 372381086}
     m_Modifications:
+    - target: {fileID: 1393686694197298639, guid: a65021c802d7b4c48aba768e4c42022a, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1393686694197298639, guid: a65021c802d7b4c48aba768e4c42022a, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 1393686694197298639, guid: a65021c802d7b4c48aba768e4c42022a, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
+    - target: {fileID: 1393686694197298639, guid: a65021c802d7b4c48aba768e4c42022a, type: 3}
+      propertyPath: m_ReferencePixelsPerUnit
+      value: 64
+      objectReference: {fileID: 0}
     - target: {fileID: 8253923360694875100, guid: a65021c802d7b4c48aba768e4c42022a, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -5200,6 +5248,22 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5746597013067798456, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5746597013067798456, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 5746597013067798456, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
+    - target: {fileID: 5746597013067798456, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
+      propertyPath: m_ReferencePixelsPerUnit
+      value: 64
+      objectReference: {fileID: 0}
     - target: {fileID: 5759009334496794542, guid: 546d7f1a524d5ad49b300b28b7bf7dae, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -5422,6 +5486,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Next Day Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 6054245430854162523, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6888336567094259950, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
       propertyPath: m_fontSize
       value: 200
@@ -5429,6 +5497,26 @@ PrefabInstance:
     - target: {fileID: 6888336567094259950, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
       propertyPath: m_fontSizeBase
       value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 7492575451411757981, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9029366807248560618, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9029366807248560618, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 9029366807248560618, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
+    - target: {fileID: 9029366807248560618, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
+      propertyPath: m_ReferencePixelsPerUnit
+      value: 64
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
