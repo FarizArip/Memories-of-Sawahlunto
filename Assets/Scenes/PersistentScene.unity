@@ -5633,7 +5633,7 @@ MonoBehaviour:
     questID: MAP_2
     objectiveID: Object-Found
     showAfterQuestID: 
-    description: Laporkan Pada Pak Fikri
+    description: Temui Pak Fikri
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Arrange-Object
@@ -5648,7 +5648,7 @@ MonoBehaviour:
     questID: MAP_2
     objectiveID: Pak-Fikri-2
     showAfterQuestID: 
-    description: Laporkan Pada Pak Fikri
+    description: Temui Pak Fikri
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Pak-Fikri-3
@@ -5668,12 +5668,12 @@ MonoBehaviour:
     questID: MAP_2
     objectiveID: Find-Object-2
     showAfterQuestID: 
-    description: Temmukan Barang Yang Diminta Uda Pras
+    description: Temukan barang yang diminta Uda Pras
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Uda Pras-2
     showAfterQuestID: 
-    description: Laporkan Pada Uda Pras
+    description: Temui Uda Pras
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Photo-Map2-2
@@ -5683,7 +5683,7 @@ MonoBehaviour:
     questID: 
     objectiveID: 
     showAfterQuestID: MAP_2
-    description: Kembali Ke Rumah Pak Itam
+    description: Kembali ke Rumah Pak Itam
   - objectiveType: 0
     questID: MAP_3
     objectiveID: DaLeman-1
@@ -5691,14 +5691,19 @@ MonoBehaviour:
     description: Kunjungi Danau Biru
   - objectiveType: 0
     questID: MAP_3
+    objectiveID: Start-hujan
+    showAfterQuestID: 
+    description: Berangkat menuju titik pandang Danau Biru
+  - objectiveType: 0
+    questID: MAP_3
     objectiveID: Platformer-Map3
     showAfterQuestID: 
-    description: Kunjungi Titik Puncak Danau Biru
+    description: Lewati rintangan dan berteduh
   - objectiveType: 0
     questID: MAP_3
     objectiveID: Buyung-DanauBiru
     showAfterQuestID: 
-    description: Temui Buyung di Titik Puncak Danau Biru
+    description: Lanjutkan menuju titik pandang Danau Biru
   - objectiveType: 0
     questID: MAP_3
     objectiveID: Photo-Map3

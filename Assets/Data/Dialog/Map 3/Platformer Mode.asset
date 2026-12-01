@@ -19,7 +19,7 @@ MonoBehaviour:
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Mana sudah mulai hujan juga, harus ekstra hati-hati kalau ada air
-      mengalir aku bisa terdorong.
+      mengalir aku bisa tergelincir dan jatuh.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

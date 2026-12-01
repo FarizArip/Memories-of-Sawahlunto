@@ -93,11 +93,5 @@ public class ActivateObjectAfterObjective : MonoBehaviour
         }
 
         objectToActivate.SetActive(true);
-
-        Debug.Log(
-            "GameObject berhasil diaktifkan setelah objective selesai: " +
-            objectiveID,
-            this
-        );
     }
 }

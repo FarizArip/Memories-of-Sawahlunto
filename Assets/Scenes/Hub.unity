@@ -3041,7 +3041,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8312975470630988408, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.641
+      value: -0.669
       objectReference: {fileID: 0}
     - target: {fileID: 8312975470630988408, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5421,6 +5421,14 @@ PrefabInstance:
     - target: {fileID: 4453719405990549444, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
       propertyPath: m_Name
       value: Next Day Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888336567094259950, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
+      propertyPath: m_fontSize
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888336567094259950, guid: 50e76160f7cd3e643991dac679c505d3, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 200
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

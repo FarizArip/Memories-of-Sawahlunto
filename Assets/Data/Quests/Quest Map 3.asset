@@ -24,10 +24,18 @@ MonoBehaviour:
     objectiveDescription: Gameplay platformer
     objectiveType: 0
     targetID: DaLeman-Opening
+  - objectiveID: Start-hujan
+    objectiveDescription: Gameplay platformer
+    objectiveType: 0
+    targetID: Rian-hujan
   - objectiveID: Platformer-Map3
     objectiveDescription: Gameplay platformer
     objectiveType: 3
     targetID: Platformer-Mode
+  - objectiveID: Rian-teduh
+    objectiveDescription: Gameplay platformer
+    objectiveType: 0
+    targetID: Pendopo-teduh
   - objectiveID: Buyung-DanauBiru
     objectiveDescription: Gameplay platformer
     objectiveType: 0
