@@ -68,6 +68,30 @@ public class SaveManager : MonoBehaviour
         }
     }
 
+    public void DeleteProgress()
+    {
+        try
+        {
+            if (File.Exists(SaveFilePath))
+            {
+                File.Delete(SaveFilePath);
+                Debug.Log("File progress berhasil dihapus.");
+            }
+            else
+            {
+                Debug.Log("File progress tidak ditemukan.");
+            }
+        }
+        catch (Exception exception)
+        {
+            Debug.LogError(
+                "Gagal menghapus progress: " + exception.Message
+            );
+
+            throw;
+        }
+    }
+
     public void LoadProgress()
     {
         try

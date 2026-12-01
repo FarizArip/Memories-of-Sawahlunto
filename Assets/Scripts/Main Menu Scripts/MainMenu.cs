@@ -10,10 +10,16 @@ public class MainMenu : MonoBehaviour
     [Header("Quit Game UI")]
     [SerializeField] private GameObject quitGamePanel;
 
+    [Header("Reset Progress UI")]
+    [SerializeField] private GameObject resetProgressPanel;
+
     private void Start()
     {
         if (quitGamePanel != null)
             quitGamePanel.SetActive(false);
+        
+        if (resetProgressPanel != null)
+        resetProgressPanel.SetActive(false);
     }
 
     public void PlayGame()
@@ -31,6 +37,18 @@ public class MainMenu : MonoBehaviour
     {
         if (quitGamePanel != null)
             quitGamePanel.SetActive(false);
+    }
+
+    public void OpenResetProgressPanel()
+    {
+        if (resetProgressPanel != null)
+            resetProgressPanel.SetActive(true);
+    }
+
+    public void CloseResetProgressPanel()
+    {
+        if (resetProgressPanel != null)
+            resetProgressPanel.SetActive(false);
     }
 
     public void QuitGame()
