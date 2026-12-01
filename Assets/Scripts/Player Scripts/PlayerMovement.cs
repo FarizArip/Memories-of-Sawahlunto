@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections.Generic;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -17,6 +18,10 @@ public class PlayerMovement : MonoBehaviour
     private bool movementEnabled = true;
     public bool IsMovementEnabled => movementEnabled;
     private SpriteRenderer spriteRenderer;
+    private HashSet<Collider2D> groundColliders =
+    new HashSet<Collider2D>();
+
+    private const float groundNormalThreshold = 0.5f;
 
     private void Awake()
     {
@@ -105,23 +110,85 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    // private void OnCollisionEnter2D(Collision2D collision)
+    // {
+    //     if (collision.gameObject.CompareTag("Ground"))
+    //     {
+    //         isGrounded = true;
+    //         animator.SetBool("IsGrounded", true);
+    //     }
+    // }
+
+    // private void OnCollisionExit2D(Collision2D collision)
+    // {
+    //     if (collision.gameObject.CompareTag("Ground"))
+    //     {
+    //         isGrounded = false;
+    //         animator.SetBool("IsGrounded", false);
+    //     }
+    // }
+
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Ground"))
-        {
-            isGrounded = true;
-            animator.SetBool("IsGrounded", true);
-        }
+        UpdateGroundContact(collision);
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        UpdateGroundContact(collision);
     }
 
     private void OnCollisionExit2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Ground"))
+        if (collision.collider.CompareTag("Ground"))
         {
-            isGrounded = false;
-            animator.SetBool("IsGrounded", false);
+            groundColliders.Remove(collision.collider);
+            RefreshGroundedState();
         }
     }
+
+    private void UpdateGroundContact(Collision2D collision)
+    {
+        if (!collision.collider.CompareTag("Ground"))
+            return;
+
+        bool hasGroundContact = false;
+
+        // Jangan menganggap player grounded ketika sedang naik.
+        if (rb.linearVelocity.y <= 0.05f)
+        {
+            for (int i = 0; i < collision.contactCount; i++)
+            {
+                ContactPoint2D contact = collision.GetContact(i);
+
+                // Hanya kontak dari arah atas yang dianggap pijakan.
+                if (contact.normal.y > groundNormalThreshold)
+                {
+                    hasGroundContact = true;
+                    break;
+                }
+            }
+        }
+
+        if (hasGroundContact)
+        {
+            groundColliders.Add(collision.collider);
+        }
+        else
+        {
+            groundColliders.Remove(collision.collider);
+        }
+
+        RefreshGroundedState();
+    }
+
+    private void RefreshGroundedState()
+    {
+        isGrounded = groundColliders.Count > 0;
+
+        animator.SetBool("IsGrounded", isGrounded);
+    }
+
 
     public void SetMovementEnabled(bool enabled)
     {

@@ -2621,7 +2621,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &238031254
 Transform:
   m_ObjectHideFlags: 0
@@ -2631,7 +2631,7 @@ Transform:
   m_GameObject: {fileID: 238031253}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 21.8, y: -0.15, z: 0}
+  m_LocalPosition: {x: 21.7, y: -1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6607,7 +6607,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &675767256
 Transform:
   m_ObjectHideFlags: 0
@@ -7432,7 +7432,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &762110612
 Transform:
   m_ObjectHideFlags: 0
@@ -7719,7 +7719,7 @@ Transform:
   m_GameObject: {fileID: 825877383}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.7, y: 0, z: 0}
+  m_LocalPosition: {x: 0.7, y: 0.5, z: 0}
   m_LocalScale: {x: 1.5931178, y: 1.5931178, z: 1.5931178}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7769,7 +7769,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.1, y: 0.5}
+  m_Size: {x: 0.1, y: 2}
   m_EdgeRadius: 0
 --- !u!1001 &841047995
 PrefabInstance:
@@ -7854,6 +7854,10 @@ PrefabInstance:
     - target: {fileID: 6579640356632565975, guid: 33120cceed885214b94ff4844c09f207, type: 3}
       propertyPath: m_Name
       value: Wave - 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6579640356632565975, guid: 33120cceed885214b94ff4844c09f207, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7806296589928077854, guid: 33120cceed885214b94ff4844c09f207, type: 3}
       propertyPath: m_SortingOrder
@@ -9137,7 +9141,7 @@ Transform:
   m_GameObject: {fileID: 986245289}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.104, y: -0.1, z: 0}
+  m_LocalPosition: {x: -2.132, y: -0.1, z: 0}
   m_LocalScale: {x: 0.09675473, y: 0.80427873, z: 0.80427873}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14654,7 +14658,7 @@ Transform:
   m_GameObject: {fileID: 1536727505}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 38.9, y: -1, z: 0}
+  m_LocalPosition: {x: 38.9, y: -0.92, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14704,7 +14708,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1, y: 1.5}
   m_EdgeRadius: 0
 --- !u!1 &1552261363
 GameObject:
@@ -15915,7 +15919,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2, y: 2}
+  m_Size: {x: 2, y: 2.5}
   m_EdgeRadius: 0
 --- !u!4 &1653089809
 Transform:
@@ -15926,7 +15930,7 @@ Transform:
   m_GameObject: {fileID: 1653089807}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -6.1415024, y: -1.3773501, z: 0}
+  m_LocalPosition: {x: -6.1415024, y: -0.8, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -18247,6 +18251,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player - Map 3
       objectReference: {fileID: 0}
+    - target: {fileID: 1662027098262532182, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 6200000, guid: 2f7abcc61f24e9a449f06c5549266eb1, type: 2}
     - target: {fileID: 5897021172825861164, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
       propertyPath: jumpForce
       value: 7

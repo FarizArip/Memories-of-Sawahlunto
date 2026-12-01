@@ -12587,7 +12587,7 @@ Transform:
   m_GameObject: {fileID: 1578740339}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 22.5, y: 1.25, z: 0}
+  m_LocalPosition: {x: 22.5, y: 1.6, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12637,7 +12637,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1, y: 2}
   m_EdgeRadius: 0
 --- !u!4 &1602797658 stripped
 Transform:
@@ -16584,7 +16584,7 @@ Transform:
   m_GameObject: {fileID: 2092761328}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.5, y: 1.25, z: 0}
+  m_LocalPosition: {x: 8.5, y: 1.6, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16634,7 +16634,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1, y: 2}
   m_EdgeRadius: 0
 --- !u!1001 &2092855892
 PrefabInstance:
@@ -18130,6 +18130,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player Map 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1662027098262532182, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 6200000, guid: 2f7abcc61f24e9a449f06c5549266eb1, type: 2}
     - target: {fileID: 8312975470630988408, guid: 5c0477521b5549b4697c08c11ef423a3, type: 3}
       propertyPath: m_LocalPosition.x
       value: -73.16
