@@ -268,4 +268,18 @@ public class GameplayHUDController : MonoBehaviour
     {
         isHazardActive = isActive;
     }
+
+    public void ToggleMap()
+    {
+        WorldMapController target = FindFirstObjectByType<WorldMapController>();
+
+        if (target != null)
+        {
+            target.ToggleMap();
+        }
+        else
+        {
+            Debug.LogWarning("WorldMapController not found in the current scene.");
+        }
+    }
 }

@@ -49,8 +49,8 @@ MonoBehaviour:
   - dialogueText: Wah, ini kue apa mak?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Ini namanya Kue Pinyaram, camilan khas minangkabau yang populer
-      di Sawahlunto ini. Kamu coba saja, ini enak loh. '
+  - dialogueText: "Ini namanya Kue Pinyaram, camilan khas M\tinangkabau yang populer
+      di Sawahlunto ini. Kamu coba saja, ini enak loh. "
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Tidak biasa saya kasih gratis ke sembarang orang. Tapi karena

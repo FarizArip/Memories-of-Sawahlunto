@@ -22,7 +22,7 @@ MonoBehaviour:
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Tapi apa benar ada kerbau yang lepas disini? Padahal suasananya
-      tenang-tenang aja
+      tenang-tenang aja.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

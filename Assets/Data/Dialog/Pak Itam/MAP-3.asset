@@ -22,21 +22,21 @@ MonoBehaviour:
   - dialogueText: 'Pagi nak Rian. Terima kasih sudah datang. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Untuk tempat selanjutnya saya ingin kamu mengunjungi danau biru.  '
+  - dialogueText: 'Untuk tempat selanjutnya saya ingin kamu mengunjungi Danau Biru.  '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Danau biru ini tempat yang cukup luas, saya dan anak saya dulu
+  - dialogueText: 'Danau Biru ini tempat yang cukup luas, saya dan anak saya dulu
       cukup sering ke sana sebelum dia berangkat merantau. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Tolong kamu ambil gambar suasana danau biru yang sekarang, saya
-      ingin tahu bagaimana kondisinya
+  - dialogueText: Tolong kamu ambil gambar suasana Danau Biru yang sekarang, saya
+      ingin tahu bagaimana kondisinya.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Baik pak, saya akan segera berangkat.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Terima kasih nak Rian. Hati-hati di jalan
+  - dialogueText: Terima kasih nak Rian. Hati-hati di jalan.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes:

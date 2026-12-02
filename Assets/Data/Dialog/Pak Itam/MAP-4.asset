@@ -56,7 +56,7 @@ MonoBehaviour:
   - dialogueText: Baik pak. Saya akan segera ke sana.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Terima kasih, nak Rian. Tetap hati-hati di jalan
+  - dialogueText: Terima kasih, nak Rian. Tetap hati-hati di jalan.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes:

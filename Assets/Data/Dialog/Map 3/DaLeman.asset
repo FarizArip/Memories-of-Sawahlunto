@@ -22,8 +22,8 @@ MonoBehaviour:
       dari atas? '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Iya pak. Saya dimintai tolong oleh Pak Itam untuk memotret foto
-      Danau Biru '
+  - dialogueText: Iya pak. Saya dimintai tolong oleh Pak Itam untuk memotret foto
+      Danau Biru.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Boleh saja silakan nak. Ikuti saja jalan di depan ini dan mulai
