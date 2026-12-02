@@ -18,8 +18,10 @@ MonoBehaviour:
   - dialogueText: Waduh, di depan ada satpam yang patroli.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Aku harus melewati mereka tanpa ketahuan dengan bersembunyi di
+  - dialogueText: 'Aku harus melewati mereka tanpa ketahuan dengan bersembunyi di
       balik semak-semak ini.
+
+      <i>(Gunakan tombol <b>[C]</b> untuk jongkok)</i>'
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

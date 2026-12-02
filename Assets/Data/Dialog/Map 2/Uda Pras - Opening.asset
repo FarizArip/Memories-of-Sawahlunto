@@ -18,7 +18,7 @@ MonoBehaviour:
   - dialogueText: Permisi pak, maaf tiba tiba masuk.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Ga apa apa, kamu darimana dan kenapa datang ke sini nak?
+  - dialogueText: Gak apa apa, kamu darimana dan kenapa datang ke sini nak?
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Nama saya Rian pak. Saya dimintai tolong oleh Pak Itam tetangga

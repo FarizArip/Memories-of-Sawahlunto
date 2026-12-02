@@ -19,7 +19,7 @@ MonoBehaviour:
     speakerName: Buyung
     portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   - dialogueText: ...Persis kayak yang diceritain Mak Uni tadi. Di pasar ini ada
-      kerbau yang sering lepas
+      kerbau yang sering lepas.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Widih bang, itu kamera beneran ya? Buat apa? '

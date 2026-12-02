@@ -22,8 +22,8 @@ MonoBehaviour:
   - dialogueText: Apakah bapak tau soal foto ini?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Wah, foto ini. Sudah lama sekali saya kira sudah hilang dan ga
-      akan ketemu lagi
+  - dialogueText: Wah, foto ini. Sudah lama sekali saya kira sudah hilang dan gak
+      akan ketemu lagi.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Pak Uda Pras yang memberi tahu saya untuk memberikan foto itu
@@ -38,8 +38,8 @@ MonoBehaviour:
       pulang lagi sampai sekarang.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Terima kasih nak Rian. Saya ga nyangka kenangan dari masa itu
-      masih ada hingga sekarang '
+  - dialogueText: Terima kasih nak Rian. Saya gak nyangka kenangan dari masa itu
+      masih ada hingga sekarang .
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Sama sama pak. Apakah masih ada tempat lagi yang perlu saya kunjungi?

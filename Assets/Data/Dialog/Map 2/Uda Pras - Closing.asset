@@ -29,7 +29,7 @@ MonoBehaviour:
       peluit ini, sampai sempat saya berikan peluit cadangan untuknya. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Wah kedengeran seru
+  - dialogueText: Wah kedengeran seru.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Saya juga menemukan foto keluarga ini, kelihatannya seperti foto
@@ -40,8 +40,9 @@ MonoBehaviour:
       naik kereta api bersama disini sebelum anaknya beranjak dewasa pergi merantau. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Kalau tidak salah lokomotif di foto itu jenis seri E1060. Saya
-      jadi teringat waktu lokomotif itu masih beroperasi dan ditumpangi banyak orang
+  - dialogueText: Kalau tidak salah lokomotif di foto itu jenis seri E1060. Beberapa
+      tahun lalu, lokomotif itu sempat diperbaiki hingga sekarang masih ditumpangi
+      banyak orang.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Wah begitu rupanya. Saya baru tau soal ini karena Pak Itam belum

@@ -29,7 +29,7 @@ MonoBehaviour:
   - dialogueText: Apa kamu mau keluar? Saya akan bukakan pintunya.
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
-  - dialogueText: Boleh pak. Saya memang akan berangkat menuju tujuan saya selanjutnya
+  - dialogueText: Boleh pak. Saya memang akan berangkat menuju tujuan saya selanjutnya.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: Oke. Ayo kita keluar dari pintu ini saja.

@@ -15,7 +15,7 @@ MonoBehaviour:
   defaultSpeakerName: Rian
   defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   dialogueLines:
-  - dialogueText: Oke aku sudah memotret foto dan menuliskan jurnal
+  - dialogueText: Oke aku sudah memotret foto dan menuliskan jurnal.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Lebih baik segera berangkat ke Museum Kereta Api sebelum gelap.

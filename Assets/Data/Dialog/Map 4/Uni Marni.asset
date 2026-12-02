@@ -26,7 +26,7 @@ MonoBehaviour:
       sudah jam segini jarak pandang sekitar kurang jelas karena gelap. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Saya tau, uni. Tapi, saya cuma pingin banget melihat pemdandangan
+  - dialogueText: 'Saya tau, Uni. Tapi, saya cuma pingin banget melihat pemdandangan
       matahari terbenam hari ini. Karena saya juga diminta Pak Itam untuk memotretnya. '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
@@ -34,7 +34,7 @@ MonoBehaviour:
       itu kan? '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Iya ni. Saya diminta tolong untuk memotret foto tempat-tempat
+  - dialogueText: 'Iya Ni. Saya diminta tolong untuk memotret foto tempat-tempat
       kenangannya bersama anaknya. Untuk nanti dikumpulkan dan diberikan pada anaknya
       yang sudah lama merantau. '
     speakerName: Rian
@@ -59,10 +59,10 @@ MonoBehaviour:
       sendirian. Jangan diulangi lagi ya. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Iya uni. Maaf saya janji nggak akan ngulangin '
+  - dialogueText: Iya Uni. Maaf saya janji nggak akan ngulangin.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Omong-omong ni, gimana sejarahnya Puncak Cemara ini sebelum menjadi
+  - dialogueText: 'Omong-omong Ni, gimana sejarahnya Puncak Cemara ini sebelum menjadi
       tempat wisata? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
@@ -87,7 +87,7 @@ MonoBehaviour:
       dulunya tempat yang berkaitan dengan pertambangan.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Oh iya ni, saya juga mau beli Sup Silungkangnya satu ya. Saya penasaran
+  - dialogueText: Oh iya Ni, saya juga mau beli Sup Silungkangnya satu ya. Saya penasaran
       rasanya seperti apa karena diceritakan oleh Pak Itam.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
@@ -107,10 +107,10 @@ MonoBehaviour:
       ditambah racikan bumbu alami dan bawang goreng yang renyah. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Wahh, terima kasih ni, akan saya langsung coba ya hehe
+  - dialogueText: Wahh, terima kasih Ni, akan saya langsung coba ya hehe.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Silakan dek
+  - dialogueText: Silakan dek.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes:
