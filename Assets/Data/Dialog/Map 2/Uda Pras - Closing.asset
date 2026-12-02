@@ -49,7 +49,7 @@ MonoBehaviour:
       menceritakannya.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Mungkin belum waktunya nak. Tapi karena kamu menemukan fotonya
+  - dialogueText: 'Mungkin belum waktunya Nak. Tapi karena kamu menemukan fotonya
       disini coba berikan ke Pak Itam, mungkin dia mau menceritakannya. '
     speakerName: 
     portrait: {fileID: 0}
@@ -60,7 +60,7 @@ MonoBehaviour:
       sebaiknya kamu cepat pulang saja kalau sudah selesai.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Saya masih perlu memotret foto area museum dan menulis jurnal pak.
+  - dialogueText: Saya masih perlu memotret foto area museum dan menulis jurnal Pak.
       Tidak akan lama kok.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
@@ -68,7 +68,7 @@ MonoBehaviour:
       dulu.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Baik pak, terima kasih banyak.
+  - dialogueText: Baik Pak, terima kasih banyak.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   miniCutscenes:

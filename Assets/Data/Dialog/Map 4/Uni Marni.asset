@@ -22,7 +22,7 @@ MonoBehaviour:
   - dialogueText: Ehh... Saya lewat jalur samping Ni, maaf.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Ya ampun, dek. Itu jalur lewat sisi bukit kan? Bahaya itu kalau
+  - dialogueText: 'Ya ampun, Dek. Itu jalur lewat sisi bukit kan? Bahaya itu kalau
       sudah jam segini jarak pandang sekitar kurang jelas karena gelap. '
     speakerName: 
     portrait: {fileID: 0}
@@ -50,7 +50,7 @@ MonoBehaviour:
       sudah tidak sanggup naik lagi karena usia. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Tapi dek. Kamu gaboleh nekat lewat jalur samping lagi, bahaya
+  - dialogueText: 'Tapi Dek. Kamu gaboleh nekat lewat jalur samping lagi, bahaya
       itu. Lain kali kalau memang ada keperluan penting, jelaskan aja sama Pak Andi
       baik-baik. '
     speakerName: 
@@ -110,7 +110,7 @@ MonoBehaviour:
   - dialogueText: Wahh, terima kasih Ni, akan saya langsung coba ya hehe.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Silakan dek.
+  - dialogueText: Silakan Dek.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes:

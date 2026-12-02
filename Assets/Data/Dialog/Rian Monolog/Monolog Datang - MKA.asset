@@ -15,7 +15,7 @@ MonoBehaviour:
   defaultSpeakerName: Rian
   defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   dialogueLines:
-  - dialogueText: Wah, ternyata ini Museum Kereta Api, kelihatannya kayak stasium
+  - dialogueText: Wah, ternyata ini Museum Kereta Api, kelihatannya kayak stasiun
       kereta tapi gaya bangunannya seperti zaman Belanda.
     speakerName: 
     portrait: {fileID: 0}

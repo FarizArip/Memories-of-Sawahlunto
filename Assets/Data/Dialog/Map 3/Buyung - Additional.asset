@@ -15,7 +15,7 @@ MonoBehaviour:
   defaultSpeakerName: Rian
   defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   dialogueLines:
-  - dialogueText: Gimana bang hasil fotonya? Aku mau lihat dong
+  - dialogueText: Gimana Bang hasil fotonya? Aku mau lihat dong
     speakerName: Buyung
     portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   - dialogueText: Hehe, kalo aku yang foto pasti bagus. Tunggu sebentar.
@@ -24,7 +24,7 @@ MonoBehaviour:
   - dialogueText: Ini hasil fotonya, gimana menurutmu?
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Wahh. Keren banget hasilnya bang! Bahkan layanganku juga masuk
+  - dialogueText: Wahh. Keren banget hasilnya Bang! Bahkan layanganku juga masuk
       foto.
     speakerName: Buyung
     portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
@@ -35,7 +35,7 @@ MonoBehaviour:
       fotonya.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Oke bang, hati-hati dijalan pulang ya!
+  - dialogueText: Oke Bang, hati-hati dijalan pulang ya!
     speakerName: Buyung
     portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   miniCutscenes:

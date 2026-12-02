@@ -29,7 +29,7 @@ MonoBehaviour:
   - dialogueText: Di depan sini. Saya buka dulu kuncinya baru kita masuk.
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
-  - dialogueText: Baik pak.
+  - dialogueText: Baik Pak.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

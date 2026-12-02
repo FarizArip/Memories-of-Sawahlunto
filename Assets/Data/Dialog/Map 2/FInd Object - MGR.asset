@@ -15,10 +15,10 @@ MonoBehaviour:
   defaultSpeakerName: Pak Fikri
   defaultPortrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   dialogueLines:
-  - dialogueText: Disini ruangannya nak.
+  - dialogueText: Disini ruangannya Nak.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Ini ruangan apa pak?
+  - dialogueText: Ini ruangan apa Pak?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Ini ruangan dapur, tempat memasak beras untuk konsumsi para pekerja
@@ -41,7 +41,7 @@ MonoBehaviour:
       berhasil menemukannya berikan kepada saya.
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
-  - dialogueText: Baik, pak. Akan saya carikan kelima barang bersejarah itu.
+  - dialogueText: Baik, Pak. Akan saya carikan kelima barang bersejarah itu.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   miniCutscenes: []
