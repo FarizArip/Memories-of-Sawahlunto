@@ -15,11 +15,11 @@ MonoBehaviour:
   defaultSpeakerName: Pak Itam
   defaultPortrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
   dialogueLines:
-  - dialogueText: Permisi pak itam, saya sudah mendatangi kedua museumnya. Tapi saya
+  - dialogueText: Permisi Pak Itam, saya sudah mendatangi kedua museumnya. Tapi saya
       menemukan foto ini waktu mencari barang.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Apakah bapak tau soal foto ini?
+  - dialogueText: Apakah Bapak tau soal foto ini?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: Wah, foto ini. Sudah lama sekali saya kira sudah hilang dan gak
@@ -38,21 +38,21 @@ MonoBehaviour:
       pulang lagi sampai sekarang.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Terima kasih nak Rian. Saya gak nyangka kenangan dari masa itu
+  - dialogueText: Terima kasih Nak Rian. Saya gak nyangka kenangan dari masa itu
       masih ada hingga sekarang .
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Sama sama pak. Apakah masih ada tempat lagi yang perlu saya kunjungi?
+  - dialogueText: Sama sama Pak. Apakah masih ada tempat lagi yang perlu saya kunjungi?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Masih ada nak. Tetapi karena hari ini sudah mau gelap kita lanjutkan
+  - dialogueText: 'Masih ada Nak. Tetapi karena hari ini sudah mau gelap kita lanjutkan
       besok saja. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Baik pak. Saya izin pamit untuk hari ini.
+  - dialogueText: Baik Pak. Saya izin pamit untuk hari ini.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Baik nak. Terima kasih untuk hari ini.
+  - dialogueText: Baik Nak. Terima kasih untuk hari ini.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes:

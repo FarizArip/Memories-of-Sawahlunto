@@ -25,7 +25,7 @@ MonoBehaviour:
       dulu.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Ohh baik dek hati-hati ya.
+  - dialogueText: Ohh baik Dek hati-hati ya.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

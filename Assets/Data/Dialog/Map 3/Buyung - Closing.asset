@@ -32,7 +32,7 @@ MonoBehaviour:
       seperti ini suasana yang selalu diingat Pak Itam. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Oiya Buyung, mau aku foto ga dari sini? Ayo aku foto.
+  - dialogueText: Oiya Buyung, mau aku foto gak dari sini? Ayo aku foto.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Mau dong, ayok.

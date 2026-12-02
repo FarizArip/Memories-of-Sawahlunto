@@ -15,13 +15,13 @@ MonoBehaviour:
   defaultSpeakerName: Uda Pras
   defaultPortrait: {fileID: 21300000, guid: 9bec55120a2bfba4ba72fc370c7e9d07, type: 3}
   dialogueLines:
-  - dialogueText: Permisi pak, maaf tiba tiba masuk.
+  - dialogueText: Permisi Pak, maaf tiba tiba masuk.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Gak apa apa, kamu darimana dan kenapa datang ke sini nak?
+  - dialogueText: Gak apa apa, kamu darimana dan kenapa datang ke sini Nak?
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Nama saya Rian pak. Saya dimintai tolong oleh Pak Itam tetangga
+  - dialogueText: 'Nama saya Rian, Pak. Saya dimintai tolong oleh Pak Itam tetangga
       saya untuk mengunjungi museum ini dan mencari barang bersejarah yang ada disini. '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
@@ -40,7 +40,7 @@ MonoBehaviour:
   - dialogueText: Wah begitu rupanya.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Oh iya pak, saya penasaran Museum Kereta Api ini dulunya stasiun
+  - dialogueText: Oh iya Pak, saya penasaran Museum Kereta Api ini dulunya stasiun
       ya?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
@@ -55,7 +55,7 @@ MonoBehaviour:
   - dialogueText: Wah, ternyata begitu ceritanya.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Lalu bagaimana bisa dijadikan museum seperti sekarang pak?
+  - dialogueText: Lalu bagaimana bisa dijadikan museum seperti sekarang Pak?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: Nah, jadi setelah puluhan tahun beroperasi hasil tambang yang diperoleh
@@ -73,14 +73,14 @@ MonoBehaviour:
   - dialogueText: Betul sekali. Selanjutnya kamu mau mulai mencari barang sejarahnya?
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Boleh pak, lebih cepat mulai lebih baik
+  - dialogueText: Boleh Pak, lebih cepat mulai lebih baik
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: Baiklah, tapi ruangannya bukan disini, ruangannya di dalam peron.
-      Saya bukakan pintunya setelah itu kita  masuk.
+      Saya bukakan pintunya setelah itu kita masuk.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Baik pak.
+  - dialogueText: Baik Pak.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   miniCutscenes: []

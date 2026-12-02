@@ -15,14 +15,14 @@ MonoBehaviour:
   defaultSpeakerName: Buyung
   defaultPortrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   dialogueLines:
-  - dialogueText: Hadeh untung ga ada yang kenapa-kenapa.
+  - dialogueText: Hadeh untung gak ada yang kenapa-kenapa.
     speakerName: Buyung
     portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   - dialogueText: ...Persis kayak yang diceritain Mak Uni tadi. Di pasar ini ada
       kerbau yang sering lepas.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Widih bang, itu kamera beneran ya? Buat apa? '
+  - dialogueText: 'Widih Bang, itu kamera beneran ya? Buat apa? '
     speakerName: Buyung
     portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   - dialogueText: 'Iya, buat motret pemandangan dan suasana pasar ini. '

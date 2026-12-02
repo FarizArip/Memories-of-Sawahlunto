@@ -18,14 +18,14 @@ MonoBehaviour:
   - dialogueText: 'Permisi, Pak. Saya mau naik ke puncak atas boleh tidak? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Kamu sendirian dek? Ga ada yang nemenin?
+  - dialogueText: Kamu sendirian Dek? Ga ada yang nemenin?
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Iya, pak. Saya cuma mau memotret foto matahari tenggelam dan membeli
+  - dialogueText: 'Iya, Pak. Saya cuma mau memotret foto matahari tenggelam dan membeli
       Sup Silungkang diatas. Sebentar aja. '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Waduh, maaf dek. Kalau udah jam segini anak dibawah umur dilarang
+  - dialogueText: 'Waduh, maaf Dek. Kalau udah jam segini anak dibawah umur dilarang
       masuk sendirian tanpa pendamping.  '
     speakerName: 
     portrait: {fileID: 0}
@@ -33,11 +33,11 @@ MonoBehaviour:
       rawan tergelincir saat melewatinya.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Tapi, pak. Hari ini suasananya sudah pas dan sebentar lagi matahari
+  - dialogueText: 'Tapi, Pak. Hari ini suasananya sudah pas dan sebentar lagi matahari
       tenggelam.  '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Aturan tetap aturan dek. Saya gabisa kasih lewat buat yang mau
+  - dialogueText: 'Aturan tetap aturan Dek. Saya gabisa kasih lewat buat yang mau
       naik sendirian apalagi dibawah umur kayak kamu. Kalau mau naik harus ada orang
       dewasa yang nemenin. '
     speakerName: 

@@ -30,7 +30,7 @@ MonoBehaviour:
       saya kenal Bapak.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Terima kasih, nak Rian. Sebetulnya ini baru tempat pertama. masih
+  - dialogueText: Terima kasih, Nak Rian. Sebetulnya ini baru tempat pertama. masih
       ada yang lain lagi, kalau kamu tidak keberatan.
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
@@ -49,13 +49,13 @@ MonoBehaviour:
       betul. Saya penasaran bagaimana kondisinya sekarang.
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
-  - dialogueText: Baik pak, saya selanjutnya akan berangkat ke sana.
+  - dialogueText: Baik Pak, saya selanjutnya akan berangkat ke sana.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Terima kasih, nak Rian. Tetap jaga diri dan hati-hati di jalan.
+  - dialogueText: Terima kasih, Nak Rian. Tetap jaga diri dan hati-hati di jalan.
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
-  - dialogueText: Baik pak.
+  - dialogueText: Baik Pak.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   miniCutscenes:

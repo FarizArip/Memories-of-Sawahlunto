@@ -18,7 +18,7 @@ MonoBehaviour:
   - dialogueText: Permisi Pak, jalan ini benar untuk ke Danau Biru ya?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Iya benar, nak. Kamu mau naik ke titik pandang untuk melihat danau
+  - dialogueText: 'Iya benar, Nak. Kamu mau naik ke titik pandang untuk melihat danau
       dari atas? '
     speakerName: 
     portrait: {fileID: 0}
@@ -40,10 +40,10 @@ MonoBehaviour:
       sudah aman dilewati.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Baik pak terima kasih sudah memperingatkan.
+  - dialogueText: Baik Pak terima kasih sudah memperingatkan.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Oh iya pak, Danau Biru itu memangnya tempat seperti apa? Kenapa
+  - dialogueText: Oh iya Pak, Danau Biru itu memangnya tempat seperti apa? Kenapa
       bisa jadi tempat wisata di Sawahlunto?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
@@ -65,13 +65,13 @@ MonoBehaviour:
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Wah, saya jadi makin penasaran mau lihat secara langsung. Terima
-      kasih pak, saya akan lanjut berangkat.
+      kasih Pak, saya akan lanjut berangkat.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Baiklah, hati-hati di jalan ke sana nak. '
+  - dialogueText: 'Baiklah, hati-hati di jalan ke sana Nak. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Baik pak terima kasih.
+  - dialogueText: Baik Pak terima kasih.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   miniCutscenes: []
