@@ -5672,7 +5672,7 @@ MonoBehaviour:
     questID: MAP_1
     objectiveID: Rian-Monolog-0
     showAfterQuestID: 
-    description: Kunjungi Pasar Sawahlunto
+    description: (Buka Map) - Kunjungi Pasar Sawahlunto
   - objectiveType: 0
     questID: MAP_1
     objectiveID: NPC_Interaction_1
@@ -5682,7 +5682,7 @@ MonoBehaviour:
     questID: MAP_1
     objectiveID: Hazard-Map1
     showAfterQuestID: 
-    description: Bicara dengan warga sekitar
+    description: Cari tau keributan di depan
   - objectiveType: 0
     questID: MAP_1
     objectiveID: NPC_Interaction_2

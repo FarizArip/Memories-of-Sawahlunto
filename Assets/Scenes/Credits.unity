@@ -222,11 +222,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Muhammad Fariz Fadhilah
+  m_text: '<color=yellow>MUHAMMAD FARIZ FADHILAH
 
-    Character Designer
+    </color>Character Designer
 
-    UI Designer'
+    UI
+    Designer'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
   m_sharedMaterial: {fileID: -8586757457359775952, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
@@ -730,7 +731,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Penanggung Jawab Projek
+  m_text: Penanggung Jawab Proyek
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
   m_sharedMaterial: {fileID: -8586757457359775952, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
@@ -867,9 +868,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Demas Azka Fayadi
+  m_text: '<color=yellow>DEMAS AZKA FAYADI
 
-    Project Manager
+    <color=white>Project Manager
 
     Programmer'
   m_isRightToLeft: 0
@@ -1008,7 +1009,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Politeknik Negeri Jakarta
+  m_text: POLITEKNIK NEGERI JAKARTA
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
   m_sharedMaterial: {fileID: -8586757457359775952, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
@@ -1145,9 +1146,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Ade Rahma Yuly, S.Kom., M.Ds.
+  m_text: '<color=yellow>ADE RAHMA YULY, S.Kom., M.Ds.
 
-    Project PIC'
+    <color=white>Project
+    PIC
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
   m_sharedMaterial: {fileID: -8586757457359775952, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
@@ -1840,9 +1844,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Omori & JC Sounds
+  m_text: '<color=yellow>OMORI & JC SOUNDS
 
-    Game Sound Effects'
+    </color>Game Sound Effects'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
   m_sharedMaterial: {fileID: -8586757457359775952, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
@@ -1970,8 +1974,8 @@ MonoBehaviour:
   creditsPanel: {fileID: 1992595767}
   viewport: {fileID: 630041055}
   creditsContent: {fileID: 171819599}
-  openingDuration: 4
-  scrollSpeed: 50
+  openingDuration: 4.5
+  scrollSpeed: 100
   mainMenuSceneName: MainMenu
 --- !u!1 &1887955023
 GameObject:
@@ -2167,9 +2171,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Felix Tinus Husada Siahaan
+  m_text: '<color=yellow>FELIX TINUS HUSADA SIAHAAN
 
-    Game Art Director
+    <color=white>Game Art Director
 
     Scriptwriter'
   m_isRightToLeft: 0
@@ -2445,9 +2449,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Half Mist Band
+  m_text: '<color=yellow>HALF MIST BAND
 
-    Music Composer'
+    </color>Music Composer'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
   m_sharedMaterial: {fileID: -8586757457359775952, guid: 88f91c785d1c864459b89a284c9df4ca, type: 2}
