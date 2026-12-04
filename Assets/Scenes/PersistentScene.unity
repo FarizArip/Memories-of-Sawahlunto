@@ -1342,7 +1342,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.0021972656, y: -237.93585}
+  m_AnchoredPosition: {x: 0, y: -195}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &450683188
@@ -5697,17 +5697,17 @@ MonoBehaviour:
     questID: 
     objectiveID: 
     showAfterQuestID: MAP_1
-    description: Kembali ke Rumah Pak Itam
+    description: (Buka Map) - Kembali ke Rumah Pak Itam
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Pak-Fikri-0
     showAfterQuestID: 
-    description: Kunjungi Museum Goedang Ransoem
+    description: (Buka Map) - Kunjungi Museum Goedang Ransoem
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Pak-Fikri-1
     showAfterQuestID: 
-    description: Ikuti Pak Fikri ke dalam Museum
+    description: Temui Pak Fikri di dalam Museum
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Find-Object-1
@@ -5767,12 +5767,12 @@ MonoBehaviour:
     questID: 
     objectiveID: 
     showAfterQuestID: MAP_2
-    description: Kembali ke Rumah Pak Itam
+    description: (Buka Map) - Kembali ke Rumah Pak Itam
   - objectiveType: 0
     questID: MAP_3
     objectiveID: DaLeman-1
     showAfterQuestID: 
-    description: Kunjungi Danau Biru
+    description: (Buka Map) - Kunjungi Danau Biru
   - objectiveType: 0
     questID: MAP_3
     objectiveID: Start-hujan
@@ -5782,7 +5782,7 @@ MonoBehaviour:
     questID: MAP_3
     objectiveID: Platformer-Map3
     showAfterQuestID: 
-    description: Lewati rintangan dan berteduh
+    description: Lewati rintangan dan temukan tempat berteduh
   - objectiveType: 0
     questID: MAP_3
     objectiveID: Buyung-DanauBiru
@@ -5802,12 +5802,12 @@ MonoBehaviour:
     questID: 
     objectiveID: 
     showAfterQuestID: MAP_3
-    description: Kembali ke Rumah Pak Itam
+    description: (Buka Map) - Kembali ke Rumah Pak Itam
   - objectiveType: 0
     questID: MAP_4
     objectiveID: PakAndi-1
     showAfterQuestID: 
-    description: Kunjungi Puncak Cemara
+    description: (Buka Map) - Kunjungi Puncak Cemara
   - objectiveType: 0
     questID: MAP_4
     objectiveID: Rian-Monolog-2
@@ -5815,9 +5815,14 @@ MonoBehaviour:
     description: Pikirkan cara lain ke Puncak Cemara
   - objectiveType: 0
     questID: MAP_4
+    objectiveID: Stealth-Pointer
+    showAfterQuestID: 
+    description: Lewati pos penjaga dan menuju Jalur Samping
+  - objectiveType: 0
+    questID: MAP_4
     objectiveID: Stealth-Map4
     showAfterQuestID: 
-    description: Gunakan Jalur Samping ke Puncak Cemara
+    description: Lewati patroli satpam
   - objectiveType: 0
     questID: MAP_4
     objectiveID: Uni-Marni-1
@@ -5837,7 +5842,7 @@ MonoBehaviour:
     questID: 
     objectiveID: 
     showAfterQuestID: MAP_4
-    description: Kembali ke Rumah Pak Itam
+    description: (Buka Map) - Kembali ke Rumah Pak Itam
 --- !u!1 &1613956832
 GameObject:
   m_ObjectHideFlags: 0

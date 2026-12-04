@@ -1975,7 +1975,7 @@ MonoBehaviour:
   viewport: {fileID: 630041055}
   creditsContent: {fileID: 171819599}
   openingDuration: 4.5
-  scrollSpeed: 100
+  scrollSpeed: 120
   mainMenuSceneName: MainMenu
 --- !u!1 &1887955023
 GameObject:
