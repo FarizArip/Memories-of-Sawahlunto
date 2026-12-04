@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Memories-of-Sawahlunto.slnx"
+    "dotnet.defaultSolution": "Memories of Sawahlunto.slnx"
 }
