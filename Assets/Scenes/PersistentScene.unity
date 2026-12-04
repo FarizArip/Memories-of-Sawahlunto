@@ -5682,17 +5682,17 @@ MonoBehaviour:
     questID: MAP_1
     objectiveID: Hazard-Map1
     showAfterQuestID: 
-    description: Cari tau keributan di depan
+    description: Cari tahu keributan di depan
   - objectiveType: 0
     questID: MAP_1
     objectiveID: NPC_Interaction_2
     showAfterQuestID: 
-    description: 'Temui Buyung '
+    description: 'Temui anak kecil tadi '
   - objectiveType: 0
     questID: MAP_1
     objectiveID: Photo-Map1
     showAfterQuestID: 
-    description: Potret Foto Suasana Pasar Sawahlunto
+    description: Potret foto suasana Pasar Sawahlunto
   - objectiveType: 1
     questID: 
     objectiveID: 
@@ -5707,12 +5707,12 @@ MonoBehaviour:
     questID: MAP_2
     objectiveID: Pak-Fikri-1
     showAfterQuestID: 
-    description: Temui Pak Fikri di dalam Museum
+    description: Temui Pak Fikri di dalam museum
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Find-Object-1
     showAfterQuestID: 
-    description: Temukan Ke-5 Barang Sejarah Museum
+    description: Temukan kelima barang sejarah museum
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Object-Found
@@ -5722,12 +5722,12 @@ MonoBehaviour:
     questID: MAP_2
     objectiveID: Arrange-Object
     showAfterQuestID: 
-    description: Letakkan Barang Sejarah di Lemari Pajangan
+    description: Letakkan barang sejarah di lemari pajangan
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Photo-Map2-1
     showAfterQuestID: 
-    description: Potret Foto Lemari Pajangan
+    description: Potret foto lemari pajangan
   - objectiveType: 0
     questID: MAP_2
     objectiveID: Pak-Fikri-2
@@ -5762,7 +5762,7 @@ MonoBehaviour:
     questID: MAP_2
     objectiveID: Photo-Map2-2
     showAfterQuestID: 
-    description: Potret Foto Interior Museum Kereta Api
+    description: Potret foto interior Museum Kereta Api
   - objectiveType: 1
     questID: 
     objectiveID: 
@@ -5792,12 +5792,12 @@ MonoBehaviour:
     questID: MAP_3
     objectiveID: Photo-Map3
     showAfterQuestID: 
-    description: Potret Foto Danau Biru bersama Buyung
+    description: Potret foto Danau Biru bersama Buyung
   - objectiveType: 0
     questID: MAP_3
     objectiveID: Buyung-DanauBiru-2
     showAfterQuestID: 
-    description: Berpamitan Dengan Buyung
+    description: Berpamitan dengan Buyung
   - objectiveType: 1
     questID: 
     objectiveID: 
@@ -5817,7 +5817,7 @@ MonoBehaviour:
     questID: MAP_4
     objectiveID: Stealth-Pointer
     showAfterQuestID: 
-    description: Lewati pos penjaga dan menuju Jalur Samping
+    description: Lewati pos penjaga dan menuju jalur samping
   - objectiveType: 0
     questID: MAP_4
     objectiveID: Stealth-Map4
@@ -5837,7 +5837,7 @@ MonoBehaviour:
     questID: MAP_4
     objectiveID: Photo-Map4
     showAfterQuestID: 
-    description: Potret Foto Puncak Cemara
+    description: Potret foto Puncak Cemara
   - objectiveType: 1
     questID: 
     objectiveID: 
