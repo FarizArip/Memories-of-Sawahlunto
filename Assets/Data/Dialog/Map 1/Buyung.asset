@@ -16,19 +16,25 @@ MonoBehaviour:
   defaultPortrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   dialogueLines:
   - dialogueText: Hadeh untung gak ada yang kenapa-kenapa.
-    speakerName: Buyung
+    speakerName: Anak Kecil
     portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   - dialogueText: ...Persis kayak yang diceritain Mak Uni tadi. Di pasar ini ada
       kerbau yang sering lepas.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Widih Bang, itu kamera beneran ya? Buat apa? '
-    speakerName: Buyung
+    speakerName: Anak Kecil
     portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   - dialogueText: 'Iya, buat motret pemandangan dan suasana pasar ini. '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Katanya kamu suka main sama kerbau itu ya?
+  - dialogueText: 'Omong-omong, nama kamu siapa Dek? '
+    speakerName: Rian
+    portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
+  - dialogueText: Nama aku Buyung, Bang!
+    speakerName: Buyung
+    portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
+  - dialogueText: Owalah, kamu suka main sama kerbau itu ya?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: Hehe, iya! Dia lucu kok, cuma suka kabur aja kalau di deket banyak

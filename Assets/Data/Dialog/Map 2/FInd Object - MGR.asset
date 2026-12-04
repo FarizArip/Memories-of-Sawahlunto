@@ -38,7 +38,8 @@ MonoBehaviour:
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   - dialogueText: Khusus untuk Kartu Ransum memiliki tempatnya sendiri, kalau kamu
-      berhasil menemukannya berikan kepada saya.
+      berhasil menemukannya berikan kepada saya. Nanti saya berada dekat dengan lemari
+      <i>display</i>.
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   - dialogueText: Baik, Pak. Akan saya carikan kelima barang bersejarah itu.

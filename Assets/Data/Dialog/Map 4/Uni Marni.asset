@@ -15,16 +15,16 @@ MonoBehaviour:
   defaultSpeakerName: Uni Marni
   defaultPortrait: {fileID: 21300000, guid: 04c71863661c41a4f846148d23373990, type: 3}
   dialogueLines:
-  - dialogueText: 'Hey! Dek! Kamu naik darimana? Gak mungkin Pak Andi dibawah ngasih
+  - dialogueText: 'Hey! Dek! Kamu naik dari mana? Gak mungkin Pak Andi dibawah ngasih
       lewat anak anak jam segini. '
-    speakerName: 
+    speakerName: Pedagang Lokal
     portrait: {fileID: 0}
   - dialogueText: Ehh... Saya lewat jalur samping Ni, maaf.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Ya ampun, Dek. Itu jalur lewat sisi bukit kan? Bahaya itu kalau
       sudah jam segini jarak pandang sekitar kurang jelas karena gelap. '
-    speakerName: 
+    speakerName: Pedagang Lokal
     portrait: {fileID: 0}
   - dialogueText: 'Saya tau, Uni. Tapi, saya cuma pingin banget melihat pemdandangan
       matahari terbenam hari ini. Karena saya juga diminta Pak Itam untuk memotretnya. '
@@ -32,7 +32,7 @@ MonoBehaviour:
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Loh, Pak Itam? Dia bapak yang tinggal di daerah dekat kaki gunung
       itu kan? '
-    speakerName: 
+    speakerName: Pedagang Lokal
     portrait: {fileID: 0}
   - dialogueText: 'Iya Ni. Saya diminta tolong untuk memotret foto tempat-tempat
       kenangannya bersama anaknya. Untuk nanti dikumpulkan dan diberikan pada anaknya
@@ -40,7 +40,8 @@ MonoBehaviour:
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Ohh gitu. Dulu bapak saya yang jualan sup disini dan saya ikut
-      bantu. Dulu sering liat Pak Itam dan anaknya datang sore sore membeli sup. '
+      bantu. Dulu sering liat Pak Itam dan anaknya datang sore sore membeli sup.
+      Kalau sebut nama saya pasti kenal dia, Uni Marni. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Jadi Uni yang gantiin bapak Uni jualan disini? '
@@ -55,23 +56,23 @@ MonoBehaviour:
       baik-baik. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Atau bisa ajak orang dewasa yang nemenin supaya setidaknya ga
+  - dialogueText: 'Atau bisa ajak orang dewasa yang nemenin supaya setidaknya gak
       sendirian. Jangan diulangi lagi ya. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Iya Uni. Maaf saya janji nggak akan ngulangin.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Omong-omong Ni, gimana sejarahnya Puncak Cemara ini sebelum menjadi
-      tempat wisata? '
+  - dialogueText: 'Omong-omong Ni, penasaran juga hehe, gimana sejarahnya Puncak
+      Cemara ini sebelum menjadi tempat wisata? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Dulunya jalur ke sini itu jalur untuk transportasi hasil pertambangan.
       Transportasi untuk mengantar batu bara dan hasil tambang lainnya untuk didistribusikan. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Kemudian setelah ditata dan dialihkan menjadi tempat wisata ini
-      menjadi tempat yang cocok untuk melihat pemandangan panorama Kota Sawahlunto. '
+  - dialogueText: 'Kemudian setelah ditata dan dialihkan menjadi tempat wisata ini,
+      jadi tempat yang cocok untuk melihat pemandangan panorama Kota Sawahlunto. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Wah, ternyata dulunya ini jalur transportasi tambang yang dialihkan
@@ -79,7 +80,7 @@ MonoBehaviour:
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: Betul, cukup banyak orang yang datang untuk menyaksikan pemandangan
-      matahari terbit, tenggelam, atau sekedar melihat panorama Kota Sawahlunto dari
+      matahari terbit, tenggelam, atau sekadar melihat panorama Kota Sawahlunto dari
       atas.
     speakerName: 
     portrait: {fileID: 0}
@@ -87,7 +88,7 @@ MonoBehaviour:
       dulunya tempat yang berkaitan dengan pertambangan.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Oh iya Ni, saya juga mau beli Sup Silungkangnya satu ya. Saya penasaran
+  - dialogueText: Oh iya Ni, saya juga mau beli sup Silungkangnya satu ya. Saya penasaran
       rasanya seperti apa karena diceritakan oleh Pak Itam.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}

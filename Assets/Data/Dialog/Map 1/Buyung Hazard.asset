@@ -16,7 +16,7 @@ MonoBehaviour:
   defaultPortrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   dialogueLines:
   - dialogueText: 'Awas! ada anak kerbau yang lepas! '
-    speakerName: Buyung
+    speakerName: Anak Kecil
     portrait: {fileID: 185190797056964593, guid: ee355f2632c201f45be697f35c057fdf, type: 3}
   - dialogueText: 'Waduh! Beneran ada kerbau lepas gawat nih aku harus menghindarinya!
 

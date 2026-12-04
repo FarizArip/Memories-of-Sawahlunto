@@ -18,7 +18,7 @@ MonoBehaviour:
   - dialogueText: Wah ternyata ini jalan yang harus di lewati untuk ke titik puncak.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Harus hati hati agar tidak terjatuh.
+  - dialogueText: Duh ingat kata-kata Pak Leman, harus hati-hati agar tidak terjatuh.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

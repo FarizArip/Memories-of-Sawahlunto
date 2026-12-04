@@ -20,6 +20,6 @@ MonoBehaviour:
     portrait: {fileID: 0}
   - dialogueText: Kamu ngapain nak. Tumben ada orang lain yang datang ke stasiun
       yang sudah lama kosong ini.
-    speakerName: Uda Pras
+    speakerName: Satpam Museum Kereta Api
     portrait: {fileID: 21300000, guid: 9bec55120a2bfba4ba72fc370c7e9d07, type: 3}
   miniCutscenes: []

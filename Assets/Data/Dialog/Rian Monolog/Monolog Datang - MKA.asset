@@ -22,7 +22,7 @@ MonoBehaviour:
   - dialogueText: Jaraknya juga tidak terlalu jauh dari Museum Goedang Ransoem tadi.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Kata Pak Fikri biasanya ada Pak Uda Pras yang berjaga disini. Mungkin
+  - dialogueText: Kata Pak Fikri biasanya ada Uda Pras yang berjaga disini. Mungkin
       dia ada di dalam, lebih baik aku segera masuk.
     speakerName: 
     portrait: {fileID: 0}

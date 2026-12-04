@@ -49,8 +49,8 @@ MonoBehaviour:
       yang saya ingin kamu memotret fotonya. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Saya dan anak saya dulu sangat suka kesana untuk menyaksikan suasana
-      matahari tenggelam dan menyantap Sup Silungkang yang dijual disana. '
+  - dialogueText: 'Saya dan anak saya dulu sangat suka ke sana untuk menyaksikan
+      suasana matahari tenggelam dan menyantap sup Silungkang yang dijual disana. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Baik Pak. Saya akan segera ke sana.

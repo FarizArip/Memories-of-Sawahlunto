@@ -15,7 +15,7 @@ MonoBehaviour:
   defaultSpeakerName: Da Leman
   defaultPortrait: {fileID: 21300000, guid: 4c3f146aa5155e741b41915fd56f8b5d, type: 3}
   dialogueLines:
-  - dialogueText: Permisi Pak, jalan ini benar untuk ke Danau Biru ya?
+  - dialogueText: Permisi Pak Leman, jalan ini benar untuk ke Danau Biru ya?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Iya benar, Nak. Kamu mau naik ke titik pandang untuk melihat danau
@@ -26,7 +26,7 @@ MonoBehaviour:
       Danau Biru.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Boleh saja silakan nak. Ikuti saja jalan di depan ini dan mulai
+  - dialogueText: 'Boleh saja silakan Nak. Ikuti saja jalan di depan ini dan mulai
       naik menuju titik pandang danaunya di atas. '
     speakerName: 
     portrait: {fileID: 0}
@@ -43,8 +43,8 @@ MonoBehaviour:
   - dialogueText: Baik Pak terima kasih sudah memperingatkan.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Oh iya Pak, Danau Biru itu memangnya tempat seperti apa? Kenapa
-      bisa jadi tempat wisata di Sawahlunto?
+  - dialogueText: Oh iya Pak, penasaran saja, Danau Biru itu memangnya dulu tempat
+      apa? Kenapa bisa jadi tempat wisata di Sawahlunto?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Pertanyaan bagus. Dulunya danau ini merupakan bekas galian pertambangan,
@@ -59,8 +59,8 @@ MonoBehaviour:
       airnya yang biru kehijauan. '
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Hal ini disebabkan karena pantulan cahaya matahari dengan bebatuan
-      dan struktur mineral di dasar danau. Membuat gradasi warna biru dan hijau yang
+  - dialogueText: 'Hal ini terjadi karena pantulan cahaya matahari dengan bebatuan
+      dan struktur mineral di dasar danau. Bikin gradasi warna biru dan hijau yang
       kontras. '
     speakerName: 
     portrait: {fileID: 0}

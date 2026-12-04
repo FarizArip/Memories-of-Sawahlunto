@@ -15,11 +15,11 @@ MonoBehaviour:
   defaultSpeakerName: Rian
   defaultPortrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   dialogueLines:
-  - dialogueText: Waduh, di depan ada satpam yang patroli.
+  - dialogueText: Waduh, di depan ada dua satpam yang patroli.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: 'Aku harus melewati mereka tanpa ketahuan dengan bersembunyi di
-      balik semak-semak ini.
+      balik semak-semak.
 
       <i>(Gunakan tombol <b>[C]</b> untuk jongkok)</i>'
     speakerName: 

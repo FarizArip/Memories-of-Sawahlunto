@@ -18,28 +18,32 @@ MonoBehaviour:
   - dialogueText: 'Permisi, Pak. Saya mau naik ke puncak atas boleh tidak? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Kamu sendirian Dek? Ga ada yang nemenin?
-    speakerName: 
+  - dialogueText: Kamu sendirian Dek? Gak ada yang nemenin?
+    speakerName: Satpam Puncak Cemara
     portrait: {fileID: 0}
   - dialogueText: 'Iya, Pak. Saya cuma mau memotret foto matahari tenggelam dan membeli
-      Sup Silungkang diatas. Sebentar aja. '
+      sup Silungkang di atas. Sebentar aja. '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Waduh, maaf Dek. Kalau udah jam segini anak dibawah umur dilarang
+  - dialogueText: 'Waduh, maaf Dek. Kalau udah jam segini anak di bawah umur dilarang
       masuk sendirian tanpa pendamping.  '
-    speakerName: 
+    speakerName: Satpam Puncak Cemara
     portrait: {fileID: 0}
   - dialogueText: Karena jalannya sudah mulai gelap dan tadi baru habis hujan jadi
       rawan tergelincir saat melewatinya.
-    speakerName: 
+    speakerName: Satpam Puncak Cemara
     portrait: {fileID: 0}
   - dialogueText: 'Tapi, Pak. Hari ini suasananya sudah pas dan sebentar lagi matahari
       tenggelam.  '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: 'Aturan tetap aturan Dek. Saya gabisa kasih lewat buat yang mau
-      naik sendirian apalagi dibawah umur kayak kamu. Kalau mau naik harus ada orang
+  - dialogueText: 'Aturan tetap aturan Dek. Saya gak bisa kasih lewat buat yang mau
+      naik sendirian apalagi di bawah umur kayak kamu. Kalau mau naik harus ada orang
       dewasa yang nemenin. '
+    speakerName: 
+    portrait: {fileID: 0}
+  - dialogueText: Demi keselamatan dan kebaikan semua ya Dek. ini permohonan dari
+      saya langsung, Pak Andi.
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

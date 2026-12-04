@@ -43,7 +43,10 @@ MonoBehaviour:
       yang lepas kalau sedang apes.
     speakerName: Pak Itam
     portrait: {fileID: -5841418504334329237, guid: 07347334927fb30499d73ce5e943a748, type: 3}
-  - dialogueText: Siap, Pak. Saya berangkat sekarang.
+  - dialogueText: 'Siap, Pak. Saya berangkat sekarang.
+
+      <i>(Gunakan tombol
+      <b>[M]</b> untuk membuka Map)</i>'
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   miniCutscenes:

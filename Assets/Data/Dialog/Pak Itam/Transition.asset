@@ -26,8 +26,7 @@ MonoBehaviour:
       akan ketemu lagi.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Pak Uda Pras yang memberi tahu saya untuk memberikan foto itu
-      ke bapak. '
+  - dialogueText: 'Uda Pras yang memberi tahu saya untuk memberikan foto itu ke bapak. '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Foto ini, waktu terakhir saya dan anak saya berdua naik kereta
