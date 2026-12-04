@@ -35,7 +35,7 @@ MonoBehaviour:
       sesuai pada tempatnya ya.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Baik pak.
+  - dialogueText: Baik Pak.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   miniCutscenes: []

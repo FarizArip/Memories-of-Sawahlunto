@@ -26,7 +26,7 @@ MonoBehaviour:
       aja deh.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: 'Maaf pak satpam. Sekali ini saja. '
+  - dialogueText: 'Maaf pak Andi. Sekali ini saja. '
     speakerName: 
     portrait: {fileID: 0}
   miniCutscenes: []

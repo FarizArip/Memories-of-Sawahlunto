@@ -20,7 +20,7 @@ MonoBehaviour:
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Wah, ada tamu. Sudah lama sekali tidak ada orang yang datang ke
       sini selain saya sendiri. '
-    speakerName: Pak Fikri
+    speakerName: Satpam Museum Goedang Ransoem
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   - dialogueText: 'Selamat sore, Pak. Saya Rian diminta Pak Itam untuk lihat-lihat
       dan mengambil foto museum ini. '
@@ -28,14 +28,15 @@ MonoBehaviour:
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Museum ini sebenarnya sudah lama tidak dirawat, banyak barang
       sudah berserakan dan tidak tersusun rapi di tempatnya lagi. '
-    speakerName: Pak Fikri
+    speakerName: Satpam Museum Goedang Ransoem
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   - dialogueText: 'Kebetulan, Pak. Pak Itam cerita ke saya kalau dulu ada beberapa
       barang bersejarah yang pernah dipajang di sini yang dia ingat betul. Boleh
-      saya coba carikan sekalian? '
+      saya coba carikan sekalian Pak ...? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Tentu boleh, saya akan sangat terbantu. Ayo kita masuk dulu.
+  - dialogueText: Pak Fikri ya, dan tentu boleh, saya akan sangat terbantu. Ayo kita
+      masuk dulu.
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}
   - dialogueText: Baik, Pak.

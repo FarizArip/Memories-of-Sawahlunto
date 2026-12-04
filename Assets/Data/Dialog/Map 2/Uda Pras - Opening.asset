@@ -18,8 +18,8 @@ MonoBehaviour:
   - dialogueText: Permisi Pak, maaf tiba tiba masuk.
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Gak apa apa, kamu darimana dan kenapa datang ke sini Nak?
-    speakerName: 
+  - dialogueText: Gak apa apa, kamu dari mana dan kenapa datang ke sini Nak?
+    speakerName: Satpam Museum Kereta Api
     portrait: {fileID: 0}
   - dialogueText: 'Nama saya Rian, Pak. Saya dimintai tolong oleh Pak Itam tetangga
       saya untuk mengunjungi museum ini dan mencari barang bersejarah yang ada disini. '
@@ -30,18 +30,19 @@ MonoBehaviour:
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: 'Pak Itam? Wah, sudah lama saya tidak bertemu. Dia teman lama saya
-      sejak muda dulu. '
+      sejak muda dulu. Pasti masih kenal dia Uda Pras. '
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Sering sekali dia membawa anaknya ke sini, menangis terus anak
       itu kalau dengar suara kereta api dan melihat kebulan asap kereta itu.
     speakerName: 
     portrait: {fileID: 0}
-  - dialogueText: Wah begitu rupanya.
+  - dialogueText: 'Wah begitu rupanya. Saya juga tadi diarahkan ketemu Bapak kalau
+      sudah di Museum Kereta Api. '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Oh iya Pak, saya penasaran Museum Kereta Api ini dulunya stasiun
-      ya?
+  - dialogueText: Oh iya Pak, saya penasaran, kalau gak salah  Museum Kereta Api
+      ini dulunya stasiun ya?
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
   - dialogueText: Betul sekali. Museum ini dulunya stasiun kereta yang mengangkut
@@ -76,8 +77,8 @@ MonoBehaviour:
   - dialogueText: Boleh Pak, lebih cepat mulai lebih baik
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Baiklah, tapi ruangannya bukan disini, ruangannya di dalam peron.
-      Saya bukakan pintunya setelah itu kita masuk.
+  - dialogueText: Baiklah, barang-barangnya ada di gerbong nonaktif, berada di belakang
+      pintu ini. Saya bukakan pintunya setelah itu kita masuk.
     speakerName: 
     portrait: {fileID: 0}
   - dialogueText: Baik Pak.
