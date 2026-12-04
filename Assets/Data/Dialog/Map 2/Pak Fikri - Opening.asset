@@ -35,7 +35,7 @@ MonoBehaviour:
       saya coba carikan sekalian Pak ...? '
     speakerName: Rian
     portrait: {fileID: 2764882289140141094, guid: e6245ea2b3aed284f9d7f7491cca2ebf, type: 3}
-  - dialogueText: Pak Fikri ya, dan tentu boleh, saya akan sangat terbantu. Ayo kita
+  - dialogueText: Pak Fikri. Ya tentu boleh, saya akan sangat terbantu. Ayo kita
       masuk dulu.
     speakerName: Pak Fikri
     portrait: {fileID: 21300000, guid: 3131f99e494e9674e8dfdf66d08bb18a, type: 3}

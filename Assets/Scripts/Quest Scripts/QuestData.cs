@@ -20,18 +20,13 @@ public class QuestObjectiveData
     [SerializeField]
     private string objectiveID;
 
-    [SerializeField, TextArea(1, 3)]
-    private string objectiveDescription;
-
     [SerializeField]
     private QuestObjectiveType objectiveType;
 
-    [Tooltip("ID target yang akan dihubungkan ke gameplay nantinya.")]
     [SerializeField]
     private string targetID;
 
     public string ObjectiveID => objectiveID;
-    public string ObjectiveDescription => objectiveDescription;
     public QuestObjectiveType ObjectiveType => objectiveType;
     public string TargetID => targetID;
 }
@@ -51,9 +46,6 @@ public class QuestData : ScriptableObject
     [SerializeField]
     private string questTitle;
 
-    [SerializeField, TextArea(2, 5)]
-    private string description;
-
     [Header("Quest Objectives")]
 
     [SerializeField]
@@ -61,6 +53,5 @@ public class QuestData : ScriptableObject
 
     public string QuestID => questID;
     public string QuestTitle => questTitle;
-    public string Description => description;
     public QuestObjectiveData[] Objectives => objectives;
 }
