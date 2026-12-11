@@ -1,0 +1,242 @@
+================================================================================
+THIRD-PARTY ASSETS, ATTRIBUTION, AND LICENSES
+Project: Memories of Sawahlunto
+Developers: Game Wisata - TMD 5B, Politeknik Negeri Jakarta
+================================================================================
+
+Dokumen ini memuat daftar atribusi pembuat aset pihak ketiga serta ketentuan
+lisensi terbuka (CC0 1.0, CC BY 3.0/4.0, dan SIL Open Font
+License 1.1) yang digunakan dalam pengembangan game "Memories of Sawahlunto".
+
+--------------------------------------------------------------------------------
+1. DAFTAR ATRIBUSI & PEMBUAT ASET
+--------------------------------------------------------------------------------
+
+[A. KONSEP KARAKTER]
+- Aset       : Konsep Desain Awal Karakter "Pak Itam"
+- Pembuat    : Ade Rahma Yuly, S.Kom., M.Ds. (PIC / Mitra Proyek Kota Sawahlunto)
+- Lisensi    : Izin Penggunaan Proyek Edukasi & Promosi Wisata Sawahlunto
+
+[B. AUDIO - MUSIK LATAR (BGM)]
+- Aset       : Musik Latar Prolog & Epilog ("Half Mist")
+- Pembuat    : Half Mist
+- Lisensi    : Creative Commons Attribution (CC BY) / Lisensi Atribusi Terbuka
+- Catatan    : Digunakan sebagai latar musik emosional pada scene Cutscene
+               Intro dan Ending.
+
+- Aset       : Musik Latar Utama (Sentimental Dream Pop)
+- Pembuat    : Felix Tinus Husada Siahaan (Sada) - Diproduksi menggunakan BandLab
+- Lisensi    : Karya Orisinal Tim Pengembang
+
+[C. AUDIO - EFEK SUARA (SFX) & AMBIENCE]
+- Aset       : SFX Interaksi notifikasi puzzle, suara tombol UI)
+- Pembuat    : Para Kontributor Komunitas Freesound.org & Pixabay Sound Effects
+               (Dikurasi dan disunting oleh Felix Tinus Husada Siahaan)
+- Lisensi    : Creative Commons Zero (CC0 1.0 Universal)
+
+- Aset       : SFX Pengeluaran kamera (Camera_Cekrek)
+- Pembuat    : OwlishMedia (Opengameart.org)
+- Lisensi    : Creative Commons Zero (CC0 1.0 Universal)
+
+- Aset       : SFX Pemotretan foto (Camera_Shutter)
+- Pembuat    : themightyglider / OwlishMedia (Merupakan gabungan; Opengameart.org)
+- Lisensi    : Creative Commons Zero (CC0 1.0 Universal)
+
+- Aset       : SFX Langkah kaki di dalam ruang (Rian_Walk_Indoors)
+- Pembuat    : JC Sounds (Opengameart.org)
+- Lisensi    : Creative Commons Attribution (CC BY 4.0)
+
+- Aset       : SFX Langkah kaki di luar ruang (Rian_Walk_Outdoors)
+- Pembuat    : qubodup / Fantozzi (Opengameart.org)
+- Lisensi    : Creative Commons Zero (CC0 1.0 Universal)
+
+- Aset       : Ambience Hujan (Ambience_Hujan)
+- Pembuat    : Kresiek the Furry (Opengameart.org)
+- Lisensi    : Creative Commons Zero (CC0 1.0 Universal)
+
+- Aset       : SFX Rian terbawa genangan air (Rian_Hit_Air)
+- Pembuat    : rubberduck (Opengameart.org)
+- Lisensi    : Creative Commons Zero (CC0 1.0 Universal)
+
+- Aset       : SFX Penulisan jurnal (Jurnal)
+- Pembuat    : NachtmahrTV (Freesound.org)
+- Lisensi    : Creative Commons Zero (CC0 1.0 Universal)
+
+- Aset       : SFX Lompat dan darat
+- Pembuat    : yd (Opengameart.org)
+- Lisensi    : Creative Commons Zero (CC0 1.0 Universal)
+
+[D. TIPOGRAFI (FONTS)]
+- Aset       : Jersey 20 (Jersey20-Regular.ttf)
+- Pembuat    : Sarah Cadigan-Fried (via Google Fonts)
+- Lisensi    : SIL Open Font License, Version 1.1
+
+- Aset       : Jacquard 24 (Jacquard24-Regular.ttf)
+- Pembuat    : Sarah Cadigan-Fried (via Google Fonts)
+- Lisensi    : SIL Open Font License, Version 1.1
+
+- Aset       : Geist Pixel (GeistPixel.ttf)
+- Pembuat    : Andrés Briganti / Evil Rabbit / Guillermo Rauch (via Google Fonts)
+- Lisensi    : SIL Open Font License, Version 1.1
+
+- Aset       : Handjet (Handjet-Regular.ttf)
+- Pembuat    : David Březina / Rosetta Type Foundry (via Google Fonts)
+- Lisensi    : SIL Open Font License, Version 1.1
+
+--------------------------------------------------------------------------------
+2. TEKS LISENSI TERKAIT
+--------------------------------------------------------------------------------
+
+================================================================================
+A. CREATIVE COMMONS ZERO (CC0 1.0 UNIVERSAL) - PUBLIC DOMAIN DEDICATION
+================================================================================
+
+Statement of Purpose
+
+The laws of most jurisdictions throughout the world automatically confer
+exclusive Copyright and Related Rights (defined below) upon the creator and
+subsequent owner(s) (each and all, an "owner") of an original work of
+authorship and/or a database (each, a "Work").
+
+Certain owners wish to permanently relinquish those rights to a Work for the
+purpose of contributing to a commons of creative, cultural and scientific
+works ("Commons") that the public can reliably and without fear of later
+claims of infringement build upon, modify, incorporate in other works, reuse
+and redistribute as freely as possible in any form whatsoever and for any
+purposes, including without limitation commercial purposes.
+
+1. Copyright and Related Rights. A Work made available under CC0 may be
+protected by copyright and related or neighboring rights ("Copyright and
+Related Rights").
+
+2. Waiver. To the greatest extent permitted by, but not in contravention of,
+applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and
+unconditionally waives, abandons, and surrenders all of Affirmer's Copyright
+and Related Rights and associated claims and causes of action, whether now
+known or unknown (including existing as well as future claims and causes of
+action), in the Work (i) in all territories worldwide, (ii) for the maximum
+duration provided by applicable law or treaty (including future time
+extensions), (iii) in any current or future medium and for any number of
+copies, and (iv) for any purpose whatsoever, including without limitation
+commercial, advertising or promotional purposes (the "Waiver").
+
+3. Public License Fallback. Should any part of the Waiver for any reason be
+judged legally invalid or ineffective under applicable law, then the Waiver
+shall be preserved to the maximum extent permitted taking into account
+Affirmer's express Statement of Purpose.
+
+4. Limitations and Disclaimers.
+a. No trademark or patent rights held by Affirmer are waived, abandoned,
+   surrendered, licensed or otherwise affected by this document.
+b. Affirmer offers the Work as-is and makes no representations or warranties
+   of any kind concerning the Work, express, implied, statutory or otherwise,
+   including without limitation warranties of title, merchantability, fitness
+   for a particular purpose, non infringement, or the absence of latent or
+   other defects, accuracy, or the present or absence of errors, whether or
+   not discoverable, all to the greatest extent permissible under applicable
+   law.
+
+Full legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+================================================================================
+B. CREATIVE COMMONS ATTRIBUTION 4.0 INTERNATIONAL (CC BY 4.0)
+================================================================================
+
+By exercising the Licensed Rights (defined below), You accept and agree to be
+bound by the terms and conditions of this Creative Commons Attribution 4.0
+International Public License ("Public License").
+
+Section 1 – Definitions.
+a. Adapted Material means material subject to Copyright and Related Rights that
+   is derived from or based upon the Licensed Material and in which the
+   Licensed Material is translated, altered, arranged, transformed, or
+   otherwise modified in a manner requiring permission under the Copyright and
+   Related Rights held by the Licensor.
+b. Licensed Material means the artistic or literary work, database, or other
+   material to which the Licensor applied this Public License.
+
+Section 2 – Scope.
+a. License grant. Subject to the terms and conditions of this Public License,
+   the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable,
+   non-exclusive, irrevocable license to exercise the Licensed Rights in the
+   Licensed Material to:
+   1. reproduce and Share the Licensed Material, in whole or in part; and
+   2. produce, reproduce, and Share Adapted Material.
+
+Section 3 – License Conditions.
+Your exercise of the Licensed Rights is expressly made subject to the
+following conditions:
+a. Attribution.
+   1. If You Share the Licensed Material (including in modified form), You
+      must:
+      A. retain the following if it is supplied by the Licensor with the
+         Licensed Material:
+         i.   identification of the creator(s) of the Licensed Material and
+              any others designated to receive attribution, in any reasonable
+              manner requested by the Licensor;
+         ii.  a copyright notice;
+         iii. a notice that refers to this Public License;
+         iv.  a notice that refers to the disclaimer of warranties;
+         v.   a URI or hyperlink to the Licensed Material to the extent
+              reasonably practicable;
+      B. indicate if You modified the Licensed Material and retain an
+         indication of any previous modifications; and
+      C. indicate the Licensed Material is licensed under this Public
+         License, and include the text of, or the URI or hyperlink to, this
+         Public License.
+
+Section 5 – Disclaimer of Warranties and Limitation of Liability.
+Unless otherwise separately undertaken by the Licensor, to the extent possible,
+the Licensor offers the Licensed Material as-is and as-available, and makes
+no representations or warranties of any kind concerning the Licensed Material.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+================================================================================
+C. SIL OPEN FONT LICENSE (OFL), VERSION 1.1
+================================================================================
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the Font Software, to use, study, copy, merge, embed, modify, redistribute,
+and sell modified and unmodified copies of the Font Software, subject to the
+following conditions:
+
+1) Neither the Font Software nor any of its individual components, in Original
+or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy contains
+the above copyright notice and this license. These can be included either as
+stand-alone text files, human-readable headers or in the appropriate machine-
+readable metadata fields within text or binary files as long as those fields
+can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font Name(s)
+unless explicit written permission is granted by the corresponding Copyright
+Holder.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any Modified
+Version, except to acknowledge the contribution(s) of the Copyright Holder(s)
+and the Author(s) or with their explicit written permission.
+
+5) The Font Software, modified or unmodified, in part or in whole, must be
+distributed entirely under this license, and must not be distributed under
+any other license.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,
+TRADEMARK, OR OTHER RIGHT.
+
+Full license text: https://scripts.sil.org/OFL
+================================================================================
