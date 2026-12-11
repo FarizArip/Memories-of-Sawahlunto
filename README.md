@@ -80,6 +80,23 @@ Kunjungi halaman resmi game di Itch.io dan klik **Run Game**:
 
 ---
 
+## 🎖️ Kredit Aset & Atribusi Lisensi
+
+Proyek ini menggunakan aset pendukung eksternal berlisensi terbuka (*CC0*, *CC BY*, dan *SIL Open Font License*). Rincian teks lisensi lengkap dapat dilihat pada berkas [`LICENSES.txt`](LICENSES.txt).
+
+| Kategori | Nama Aset / Komponen | Pembuat / Sumber | Lisensi | Keterangan Penggunaan |
+| :--- | :--- | :--- | :--- | :--- |
+| **Konsep Visual** | Konsep Awal Karakter **Pak Itam** | **Ade Rahma Yuly, S.Kom., M.Ds.** (PIC / Mitra Proyek Kota Sawahlunto) | Izin Penggunaan Proyek | Acuan desain wajah dan gaya visual karakter utama/NPC. |
+| **Audio (BGM)** | Musik Latar Prolog & Epilog (*Half Mist*) | **Half Mist** | CC BY / Lisensi Terbuka | Musik instrumental latar untuk adegan *Cutscene* Intro dan Ending. |
+| **Audio (BGM)** | Musik Latar Utama (Sentimental Dreamy Pop) | **Felix Tinus Husada Siahaan (Sada)** (via BandLab) | Hak Cipta Tim / Proyek | Komposisi orisinal untuk eksplorasi Map 1–4 dan Hub Rumah Pak Itam. |
+| **Audio (SFX & Ambience)** | Efek Suara Interaksi & Lingkungan (Kamera, Peluit Kereta, Kerbau, Hujan/Angin, Semak, Langkah Kaki) | Kontributor Komunitas **Freesound.org** & **Opengameart.org** (Atribusi lengkap dalam licenses.txt) | CC0 1.0 / CC BY 4.0 | Digunakan untuk umpan balik interaksi dan suasana alami tiap destinasi. |
+| **Tipografi (Font)** | **Jersey 20** | **Sarah Cadigan-Fried** (Google Fonts) | SIL Open Font License 1.1 | Teks judul menu utama dan elemen antarmuka utama. |
+| **Tipografi (Font)** | **Geist Pixel** | **Andrés Briganti / Evil Rabbit / Guillermo Rauch** (Google Fonts) | SIL Open Font License 1.1 | Teks kotak dialog karakter dan terjemahan Bahasa Tansi. |
+| **Tipografi (Font)** | **Handjet** | **David Březina / Rosetta** (Google Fonts) | SIL Open Font License 1.1 | Teks catatan refleksi Rian di dalam buku jurnal. |
+| **Tipografi (Font)** | **Jacquard 24** | **Sarah Cadigan-Fried** (Google Fonts) | SIL Open Font License 1.1 | Elemen tipografi dekoratif pada logo judul permainan. |
+
+---
+
 <p align="center">
   Dibuat dengan ❤️ untuk memperkenalkan keindahan sejarah dan budaya <b>Kota Sawahlunto</b>.
 </p>
