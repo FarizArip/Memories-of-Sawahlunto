@@ -1,5 +1,5 @@
 
-# 📸 <span style="color:gold">Memories of Sawahlunto</span>
+# 📸 Memories of Sawahlunto
 
 > *"Sebuah perjalanan menyusuri jejak kenangan di Kota Kuali demi mencari satu alasan untuk pulang."*
 
@@ -13,12 +13,12 @@
 ## ✨ Fitur Utama
 
 * **4 Destinasi Ikonik & Variasi Mekanik:**
-  1. **Map 1 — Pasar Sawahlunto:** Eksplorasi suasana pasar pagi, *platforming* ringan melewati gerobak dan kerbau, serta interaksi kuliner lokal (*Kue Pinyaram*) bersama **Mak Uni** dan **Buyung**.
+  1. **Map 1 — Pasar Sawahlunto:** Eksplorasi suasana pasar pagi, *platforming* ringan melewati kerbau, serta interaksi kuliner lokal (*kue pinyaram*) bersama **Mak Uni** dan **Buyung**.
   2. **Map 2 — Kota Tua (Museum Goedang Ransoem & Stasiun Kereta Api):** Teka-teki *Hidden Object* dan penataan *Drag & Drop* vitrin artefak sejarah (dapur umum 3.900 kg beras/hari & lokomotif uap legendaris **E1060 "Mak Itam"**) bersama **Pak Fikri** dan **Uda Pras**.
-  3. **Map 3 — Danau Biru:** *Precision platforming* menelusuri jalur bekas tambang terbuka di tengah hujan, menghindari tanah retak/lumpur, dan mendorong rintangan kayu.
-  4. **Map 4 — Puncak Cemara:** Mekanik *Stealth* sederhana (bersembunyi di balik semak dan melempar kerikil pengalih perhatian) melewati penjagaan **Pak Andi** untuk memotret matahari terbenam di balik **Bukit Polan** serta mencicipi **Sup Silungkang** buatan **Uni Marni**.
+  3. **Map 3 — Danau Biru:** *Precision platforming* menelusuri jalur bekas tambang terbuka di tengah hujan, menghindari kejatuhan tinggi, dan melompati ombak genangan air.
+  4. **Map 4 — Puncak Cemara:** Mekanik *Stealth* sederhana (bersembunyi di balik semak) melewati penjagaan **Pak Andi** untuk memotret matahari terbenam di balik **Bukit Polan** serta mencicipi **sup Silungkang** buatan **Uni Marni**.
 * **Sistem Kamera & Jurnal Memori:** Mengabadikan 5 foto memori utama di *Photo Spot* setiap area, mencatat refleksi otomatis ke dalam jurnal, dan memperbarui galeri dinding di rumah Pak Itam (*Hub*).
-* **Visual & Audio Lokal:** Gaya *pixel art* dengan palet warna *earthy tone* (resolusi referensi $320 \times 180$ piksel, PPU 64) yang dipadukan dengan musik latar etnik Minang (**Talempong**) dan melodi sentimental.
+* **Visual & Audio Lokal:** Gaya *pixel art* dengan palet warna *earthy tone* (resolusi referensi $320 \times 180$ piksel, PPU 64) yang dipadukan dengan musik latar melodi sentimental *dreamy pop*.
 * **Penyimpanan Otomatis (*Auto-Save*):** Progres permainan, foto, dan catatan jurnal tersimpan otomatis menggunakan format JSON ke `IndexedDB` (WebGL).
 
 ---
@@ -27,19 +27,22 @@
 
 | Input / Tombol | Fungsi / Aksi |
 | :--- | :--- |
-| `W` `A` `S` `D` / `Klik Kiri Mouse` | Bergerak & navigasi karakter |
-| `Spasi` | Melompat (*Platforming*) & melanjutkan dialog / *cutscene* |
-| `E` / `Klik Kiri Mouse` | Berinteraksi dengan NPC / objek & mengambil foto di *Photo Spot* |
-| `C` | Jongkok / bersembunyi di balik semak (*Stealth Mode*) |
+| `A` `D` / `←` `→` | Bergerak & navigasi karakter |
+| `Spasi` / `↑` | Melompat (*Platforming*) & melanjutkan dialog / *cutscene* |
+| `E` | Berinteraksi dengan NPC / objek & mengambil foto di *Photo Spot* |
+| `Klik Kiri Mouse` | Berinteraksi dengan puzzle |
+| `E` | Berinteraksi dengan NPC / objek & mengambil foto di *Photo Spot* |
+| `C` / `S` / `↓` | Jongkok / bersembunyi di balik semak (*Stealth Mode*) |
 | `Esc` | Membuka menu *Pause* & pengaturan audio/tampilan |
+| `M` | Membuka peta Sawahlunto |
 
 ---
 
 ## 🛠️ Teknologi & Arsitektur Proyek
 
-* **Game Engine:** Unity 2D (Target Build: WebGL / HTML5)
+* **Game Engine:** Unity 2D Ver. 6.3 LTS (Target Build: WebGL / HTML5)
 * **Resolusi & Kamera:** Rasio aspek `16:9` (1920x1080 display), kalibrasi *Pixel Perfect Camera* (PPU 64, kanvas UI $320 \times 180$ piksel, *9-Slice UI*).
-* **Sistem Data & Dialog:** Mesin dialog berbasis JSON dengan dukungan *subtitle* ganda (Bahasa Tansi & Bahasa Indonesia) serta manajemen *mini-cutscene*.
+* **Sistem Data & Dialog:** Mesin dialog berbasis JSON dengan dukungan *subtitle* ganda (Bahasa Inggris (untuk ke depannya) & Bahasa Indonesia) serta manajemen *mini-cutscene*.
 * **Desain UI/UX & Aset Visual:** Figma (11 *wireframe* layar), Aseprite / Pixel Editor (sprite 24 FPS, *tilemap* modular 128 px), tipografi *Jersey 20*, *Geist Pixel*, dan *Handjet*.
 * **Audio Engineering:** BandLab (komposisi BGM  & *sentimental instrumental*) serta penyuntingan SFX/Ambience berlisensi terbuka.
 
